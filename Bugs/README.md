@@ -37,7 +37,7 @@ open ─▶ in_progress ─▶ fixed ─▶ verified
 
 **严重度**：`S1` 会话不可用/数据丢失/安全；`S2` 主要功能不可用且无绕过；`S3` 局部影响或有绕过；`S4` 外观或轻微问题。
 
-**ADR 判定**：`pending / no_adr / linked` 与 `adr_refs` 的规则见根 README 第 5 节；终态不得为 `pending`。
+**ADR 判定**：`pending / no_adr / linked` 与 `adr_refs` 的规则见根目录 [`WORKFLOW.md`](../WORKFLOW.md) 第 5 节；终态不得为 `pending`。
 
 ## 3. 正文要求
 
@@ -50,7 +50,7 @@ open ─▶ in_progress ─▶ fixed ─▶ verified
 - **无法稳定复现**：保持 `open` 并写清缺失信息；只有明确不修时才设 `wontfix` 并说明原因，不能假装验证。
 - **重开**：同一根因复发时，状态改回 `open`，在原文件追加时间线，不新建重复 Bug。
 - **新根因/新失败场景**：当天新建 Bug，`regression_of` 指向原 Bug，并在两个文件的时间线互相链接。
-- **涉及 GNOME/Mutter/Shell 内部改动或长期补丁**：按根 README 第 5 节完成 ADR 判定，不能只在 Bug 里写“权衡”。
+- **涉及 GNOME/Mutter/Shell 内部改动或长期补丁**：按根目录 [`WORKFLOW.md`](../WORKFLOW.md) 第 5 节完成 ADR 判定，不能只在 Bug 里写“权衡”。
 
 ## 5. 开工 / 收工自检
 

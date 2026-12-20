@@ -37,7 +37,7 @@ proposed → accepted → in_progress → implemented → verified
 
 **优先级**：`P0` 必须立即做；`P1` 当前迭代；`P2` 排期；`P3` 可延后。
 
-**ADR 判定**：`pending / no_adr / linked` 与 `adr_refs` 的规则见根 README 第 5 节；终态不得为 `pending`。
+**ADR 判定**：`pending / no_adr / linked` 与 `adr_refs` 的规则见根目录 [`WORKFLOW.md`](../WORKFLOW.md) 第 5 节；终态不得为 `pending`。
 
 ## 3. 规范怎么写才算可验收
 
@@ -65,7 +65,7 @@ proposed → accepted → in_progress → implemented → verified
 - **视觉/交互类必须有证据**：至少覆盖默认态与关键状态、明暗主题、焦点、缩放；只有文字声明不算验证。
 - **实现后发现需要改范围**：先更新交互/视觉/验收标准，再继续实现，并在时间线说明变更；不要悄悄降低验收标准。
 - **放弃**：设为 `dropped`，写清原因；不要删除文件或复用 ID。
-- **涉及 GNOME/Mutter/Shell 内部改动或长期补丁**：按根 README 第 5 节完成 ADR 判定，不能只在 Feature 里写“权衡”。
+- **涉及 GNOME/Mutter/Shell 内部改动或长期补丁**：按根目录 [`WORKFLOW.md`](../WORKFLOW.md) 第 5 节完成 ADR 判定，不能只在 Feature 里写“权衡”。
 
 ## 6. 开工 / 收工自检
 

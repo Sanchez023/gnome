@@ -1,252 +1,260 @@
-# GNOME VIBE Coding 文档规范
+<div align="center">
 
-> 本文件是本目录的**唯一入口**。Agent 开工前先读完本文件；收工前用[第 7 节自检清单](#7-完成定义definition-of-done)确认闭环。
->
-> 一句话：**Bug 和新功能是“触发源”，ADR 是“决策记录”。** 只有需要回答“半年后这个补丁还敢不敢留、为什么留”时，才写 ADR。
+# macOS-style GNOME
 
-## 1. 三类文档只做一件事
+**把 macOS 的秩序感，移植到原生 Ubuntu GNOME 50。**
 
-| 目录 | 回答的问题 | 必须写 | 不要写 | 组织方式 |
-|---|---|---|---|---|
-| `Bugs/` | 哪里坏了？怎么稳定复现？怎么证明修好了？ | 失败场景、环境、最小复现、关联回归测试、验证证据 | 新交互/视觉设计、架构取舍论证 | 单层扁平文件，文件名以 `BUG-YYYY-MM-DD` 开头 |
-| `Features/` | 要做成什么样？如何验收？ | 目标/非目标、交互规范、视觉规范、可判定的验收标准、验证证据 | 失败复现、为什么保留某个补丁 | 单层扁平文件，文件名以 `FEAT-YYYY-MM-DD` 开头 |
-| `ADR/` | 为什么这样改 GNOME/Mutter/Shell？边界在哪？代价和退出条件是什么？ | 背景、决策、修改边界、上游关系、代价、备选方案、何时复审/删除 | 完整复现步骤、完整交互/视觉规范 | 按决策基线版本 `vX.Y` 冻结 |
+不换桌面环境 · 不魔改上游归档包 · 不伪造系统能力  
+从顶栏、Spotlight、交通灯到最小化动效与触控板手势，每一项改动都有设计 token、ADR 决策记录与可复跑的验证证据。
 
-### 分流规则（先选类型，再动笔）
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-26.04%20LTS%20(resolute)-E95420?style=flat-square&logo=ubuntu&logoColor=white)](#)
+[![GNOME Shell](https://img.shields.io/badge/GNOME%20Shell-50.1-4A86CF?style=flat-square&logo=gnome&logoColor=white)](#)
+[![Wayland](https://img.shields.io/badge/Session-Wayland%20only-1F1F1F?style=flat-square&logo=wayland&logoColor=white)](#)
+[![GTK](https://img.shields.io/badge/GTK-4.22%20%C2%B7%20libadwaita%201.9-7E57C2?style=flat-square&logo=gtk&logoColor=white)](#)
 
-- **实际行为不符合预期** → 写 `Bug`。
-- **要改变或新增预期行为** → 写 `Feature`。
-- **需要越出上游原生能力，改到 Mutter / GNOME Shell 内部，保留本地补丁，或有非显然的长期取舍** → 加写 `ADR`。
-- **只改配置、主题 token、纯样式，且不越过上游边界** → 通常只写 `Bug` 或 `Feature`，不写 ADR。
-- 一个任务可以同时有 `Bug/Feature + ADR`，但**必须先有触发源**。**没有 Bug/Feature 作为触发源的 ADR 不允许创建。**
-- ADR **不替代** Bug 或 Feature：复现、验收标准、验证证据留在触发源里；ADR 只记录“为什么这样改、边界和代价”。
+[![Layers](https://img.shields.io/badge/Layers-L0%20%C2%B7%20L1%20%C2%B7%20L2-0B7285?style=flat-square)](#分层架构)
+[![Features](https://img.shields.io/badge/Features-16%20%C2%B7%201%20verified-2ea44f?style=flat-square)](#验证与测试)
+[![ADR](https://img.shields.io/badge/ADR-7%20decisions%20%C2%B7%20baseline%20v2.0-6f42c1?style=flat-square)](#文档地图)
+[![Tests](https://img.shields.io/badge/Tests-9%20suites-blue?style=flat-square)](#验证与测试)
+[![Status](https://img.shields.io/badge/Status-active%20research-2ea44f?style=flat-square)](#验证与测试)
+[![Packaging](https://img.shields.io/badge/Packaging-MIT-yellow?style=flat-square)](#许可)
 
-## 2. 目录结构、命名与使用方式
+[特性一览](#特性与截图) · [分层架构](#分层架构) · [快速开始](#快速开始) · [文档地图](#文档地图) · [参与贡献](#参与贡献)
 
-```text
-.
-├── README.md                              # 本文件：Agent 唯一入口与总规范
-├── Bugs/
-│   ├── README.md                          # Bug 局部规则
-│   └── BUG-YYYY-MM-DD-NNN-<slug>.md       # 一条 Bug 一个文件（单层，不建日期子目录）
-├── Features/
-│   ├── README.md                          # Feature 局部规则
-│   └── FEAT-YYYY-MM-DD-NNN-<slug>.md      # 一条 Feature 一个文件（单层）
-├── ADR/
-│   ├── README.md                          # ADR 与版本基线规则
-│   └── vX.Y/                              # 第一个被接受的 ADR 才创建 v0.1
-│       ├── README.md                      # 当前基线清单（生效 ADR 的权威索引）
-│       └── ADR-NNNN-<slug>.md             # 本版新增/替代的 ADR
-└── _templates/
-    ├── Bug.md                             # Bug 模板
-    ├── Feature.md                         # Feature 模板
-    ├── ADR.md                             # ADR 模板
-    └── ADR-baseline-README.md             # ADR 基线清单模板
+</div>
+
+![桌面总览：1920×1080 下的顶栏、居中时钟、右侧状态区与 Spotlight 启动器](Features/assets/FEAT-2026-12-20-004/display-1920x1080.png)
+
+> **设计观点**（[`DESIGN.md`](DESIGN.md) §1）：我们做的是“Mac 的秩序”，不是“把 GNOME 涂成 macOS”。保留 GNOME / Yaru / libadwaita 的底层能力与系统设置，在其上移植 macOS 的设计语法——几何比例、字体层级、表面与材质关系、留白节奏和运动节奏。
+
+---
+
+## 特性与截图
+
+### 应用名菜单与全局菜单栏
+
+顶栏左侧是聚焦应用名，点击后在当前位置展开由 `Shell.App` / `Meta.Window` 公开 API 派生的**真实动作菜单**（新建窗口、窗口列表、最小化、最大化/还原、关闭窗口、退出应用）；对导出了 `org.gtk.Menus` 的 GTK 应用，顶栏直接渲染其**全局菜单栏**（只读真实导出，从不合成假的 `File / Edit`）。支持完整键盘导航与 AT-SPI 无障碍。
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-20-003/app-menu-open-light.png" width="49%" alt="应用名菜单（亮色）" />
+  <img src="Features/assets/FEAT-2026-12-20-003/app-menu-open-dark.png" width="49%" alt="应用名菜单（暗色）" />
+</p>
+
+<p align="center">
+  <img src="Features/assets/DESIGN-v1.3/v13-04-global-menu-open.png" width="49%" alt="全局菜单栏：GTK 应用导出菜单" />
+  <img src="Features/assets/FEAT-2026-12-18-007/m3-21-global-menu-file.png" width="49%" alt="全局菜单栏：File 菜单展开" />
+</p>
+
+### Spotlight 风格启动器
+
+按 <kbd>Super</kbd>+<kbd>/</kbd> 在屏幕中上方呼出居中浮动搜索浮层：复用 GNOME Shell 原生搜索 provider（应用、设置、计算器、文件……），输入即搜、方向键选择、<kbd>Enter</kbd> 启动、<kbd>Esc</kbd> 关闭并归还焦点。保留 GNOME 原生 <kbd>Super</kbd>+<kbd>Space</kbd> 输入源切换。界面文案通过 gettext 跟随系统语言（当前含 `zh_CN` 目录）。
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-20-005/localization-zh-spotlight.png" width="49%" alt="Spotlight（中文/亮色）" />
+  <img src="Features/assets/DESIGN-v1.3/v13-07-spotlight-results-dark.png" width="49%" alt="Spotlight 结果列表（暗色）" />
+</p>
+
+### 窗口交通灯与窗口装饰
+
+经典的 12px 红黄绿圆形交通灯，按钮左置（`close,minimize,maximize:`）：
+- **GTK4 / libadwaita**：通过 `macos-ui-user-css` 管理的用户 CSS 覆盖窗口控制样式（悬停/按下加深色、字形显隐、失焦窗口 0.55 降调）；
+- **GTK3 CSD**：同一工具同时管理 `~/.config/gtk-3.0/gtk.css` 的受管块（`GtkHeaderBar` / `Handy.HeaderBar` / 自定义 `.titlebar`）。
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-20-001/gtk3-01-light-rest.png" width="49%" alt="GTK3 CSD 交通灯（亮色）" />
+  <img src="Features/assets/FEAT-2026-12-20-001/gtk3-05-dark-rest.png" width="49%" alt="GTK3 CSD 交通灯（暗色）" />
+</p>
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-18-001/toolkit-chrome.png" width="49%" alt="Chrome 窗口装饰" />
+  <img src="Features/assets/FEAT-2026-12-18-001/headless-04-nautilus-light.png" width="49%" alt="Files（GTK4/libadwaita）" />
+</p>
+
+### 最小化 / 还原动效：Genie · Scale · Suck
+
+基于 `Clutter.ShaderEffect` 片段着色器与帧同步时间线实现的三种最小化/还原模式，由 `gsettings` 键 `org.gnome.shell.extensions.macos-magic-lamp minimize-effect` 切换（默认 `genie`），尊重系统 reduced-motion 设置。远程桌面或软件渲染会话中，`macos-motion` 扩展还会恢复被 GNOME Shell 抑制的过渡动效。
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-18-008/contact-minimize-effects.png" width="92%" alt="Genie / Scale / Suck 最小化动效关键帧" />
+</p>
+
+### 底部浮动 Dock 与触控板手势
+
+Dock 使用 Ubuntu Dock 的配置层定制：底部居中、智能隐藏（`intellihide`）、48px 图标、圆点运行指示、暗色收缩背景——全部是原生 GSettings 默认值，不替换 Dock 实现。触控板手势扩展区分 3 指与 4 指：保留原生 3 指 Overview/工作区滑动，新增 4 指捏合打开应用网格，并吞掉未映射的 4 指滑动以避免双触发。
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-18-004/m2-03-ubuntu-desktop.png" width="70%" alt="底部浮动 Dock" />
+</p>
+
+### 系统级快捷键
+
+用 GSettings 默认值提供 macOS 惯用的 Cmd(Super) 语义：<kbd>Super</kbd>+<kbd>Tab</kbd> 切换应用、<kbd>Super</kbd>+<kbd>W</kbd> 关闭窗口、<kbd>Super</kbd>+<kbd>H</kbd> 最小化、<kbd>Super</kbd>+<kbd>`</kbd> 切换同应用窗口；不占用 <kbd>Super</kbd>+<kbd>M</kbd>（仍是通知列表）与 <kbd>Super</kbd>+<kbd>Space</kbd>（仍是输入源切换），不交换物理按键，不覆盖用户已显式设置的 dconf 值。
+
+### 响应式、系统语言与可访问性
+
+顶栏应用名宽度响应式收缩（`min(240px, max(96px, 16vw))`），Spotlight 按工作区 clamp；已覆盖 960×540 到 3840×2160 的 15 种常见逻辑分辨率。全部自绘文案跟随系统语言；同时提供高对比度、暗色主题与 2× 文字缩放的视觉验证证据。
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-20-004/display-960x540.png" width="49%" alt="960×540 响应式布局" />
+  <img src="Features/assets/FEAT-2026-12-20-004/display-3440x1440.png" width="49%" alt="3440×1440 超宽屏布局" />
+</p>
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-20-005/localization-en-spotlight.png" width="49%" alt="英文界面" />
+  <img src="Features/assets/FEAT-2026-12-20-005/localization-zh-spotlight.png" width="49%" alt="中文界面" />
+</p>
+
+<p align="center">
+  <img src="Features/assets/FEAT-2026-12-20-003/app-menu-open-high-contrast.png" width="49%" alt="高对比度" />
+  <img src="Features/assets/FEAT-2026-12-20-003/app-menu-open-2x.png" width="49%" alt="2x 文字缩放" />
+</p>
+
+---
+
+## 分层架构
+
+所有改动按“离上游有多远”分为三层，越往下越克制、门槛越高：
+
+```mermaid
+flowchart TB
+    subgraph L2["L2 · 下游补丁通道 · macos-ui-patches（按需，当前为空）"]
+        P["gnome-shell / mutter 补丁集<br/>无 epoch 版本 · SRU 更新自动让位 · 需先有 Feature + 已接受 ADR"]
+    end
+
+    subgraph L1["L1 · Shell 扩展包 · macos-ui-shell 0.13.0"]
+        E1["macos-top-bar"]
+        E2["macos-global-menu"]
+        E3["macos-spotlight"]
+        E4["macos-magic-lamp"]
+        E5["macos-motion"]
+        E6["macos-gestures"]
+    end
+
+    subgraph L0["L0 · 系统默认值包 · macos-ui-defaults 0.6.0"]
+        D1["GSettings 默认值<br/>button-layout · 快捷键 · Dock"]
+        D2["受管用户 CSS<br/>GTK4 / GTK3 交通灯"]
+        D3["keyd 示例 · 文档"]
+    end
+
+    L0 --> BASE["Ubuntu 26.04 LTS (resolute)<br/>GNOME Shell 50.1 · Wayland-only · GTK 4.22 · libadwaita 1.9"]
+    L1 --> BASE
+    L2 -.-> BASE
 ```
 
-> 上图中的记录文件在首次需要时才创建；初始状态只有各 `README.md` 和 `_templates/`。
+| 包 | 层 | 作用 | 关键约束 |
+|---|---|---|---|
+| `macos-ui-defaults` `0.6.0` | L0 | GSettings 默认值、GTK4/GTK3 交通灯受管用户 CSS、`macos-ui-user-css` 工具与用户级 systemd unit | 不改任何系统二进制或主题文件；用户显式设置优先 |
+| `macos-ui-shell` `0.13.0` | L1 | 6 个 Shell 扩展 + GSettings schema + 默认启用 override + `zh_CN` gettext 目录 | 只依赖 GNOME Shell 50（`>= 50, < 51`）；不打包 `modes/ubuntu.json` |
+| `macos-ui-patches` | L2 | 条件性补丁通道（`rebuild.sh` / `check-sru.sh` / `publish-repo.sh`） | 当前 `approved.list` 为空，不发布任何包；禁止 epoch；每个补丁必须挂在 Feature + ADR 下 |
 
-### 每个目录 / 文件怎么用
+---
 
-| 路径 | 放什么 | 何时创建 / 维护 | 谁来看 | 不要放什么 |
-|---|---|---|---|---|
-| `README.md` | 三类文档分工、命名、版本、闭环规则 | 规范变更时修改，日常不改 | 所有 Agent、维护者 | 具体 Bug、Feature、ADR 记录 |
-| `Bugs/README.md` | Bug 的命名、状态、严重度、关闭口径 | Bug 规则变化时修改 | 处理 Bug 的 Agent | 某一条 Bug 的内容 |
-| `Bugs/BUG-*-<slug>.md` | 一条 Bug 的失败场景、复现、测试、证据 | 首次登记时从模板复制；之后原地更新 | 修 Bug、写回归测试、复审的人 | 新功能设计、完整 ADR 论证 |
-| `Features/README.md` | Feature 的命名、状态、交互/视觉/验收要求 | Feature 规则变化时修改 | 做功能/验收的 Agent | 某一条 Feature 的内容 |
-| `Features/FEAT-*-<slug>.md` | 一条 Feature 的交互、视觉、验收标准、证据 | 首次登记时从模板复制；之后原地更新 | 产品/设计/实现/验收的人 | 故障复现、补丁取舍长文 |
-| `ADR/README.md` | 版本基线规则、ADR 模板说明、复审流程 | ADR 规则变化时修改 | 判断“补丁敢不敢留”的人 | 具体决策正文 |
-| `ADR/vX.Y/README.md` | 该版本全部**生效** ADR 的清单、变更摘要、复审提醒 | 每出一个新基线时从旧清单复制并更新；冻结后不改 | 想快速了解“当前所有本地决策”的人 | 不能把未接受的 ADR 列为生效 |
-| `ADR/vX.Y/ADR-NNNN-<slug>.md` | 一条已接受决策：为什么、边界、代价、退出条件 | 新决策/替代决策时创建；接受后正文冻结 | 半年后复审、升级 GNOME 的人 | 复现步骤、完整 UI 规格 |
-| `_templates/` | 空白模板和填写说明 | 只由维护者改模板 | 创建新记录的人 | 真实记录、已填好的案例 |
+## 快速开始
 
-### 命名硬规则
+**适用基线**：Ubuntu 26.04 LTS（resolute）· GNOME Shell 50.1 · Wayland-only · GTK 4.22 · libadwaita 1.9。GTK 3.24 + Yaru 26.04。
 
-- **ID 与文件名**
-  - Bug：ID `BUG-YYYY-MM-DD-NNN`，文件 `Bugs/BUG-YYYY-MM-DD-NNN-<slug>.md`
-  - Feature：ID `FEAT-YYYY-MM-DD-NNN`，文件 `Features/FEAT-YYYY-MM-DD-NNN-<slug>.md`
-  - ADR：ID `ADR-NNNN`，文件 `ADR/vX.Y/ADR-NNNN-<slug>.md`
-- **日期 = 首次登记日期**（本地日历日）。当天第 1 项用 `001`，依次递增；ID 中的日期必须与 `created` 一致。按文件名排序即按日期排序。
-- **扁平规则**：`Bugs/` 和 `Features/` 下**不建日期子目录、不建按状态/严重度分的子目录**。日期已经在 ID 和文件名里。
-  - 看某天新增：`ls Bugs/BUG-2026-12-18-*`、`ls Features/FEAT-2026-12-18-*`
-  - 看全部：直接按文件名排序列出 `Bugs/`、`Features/`
-- **后续更新不搬家、不复制**：同一 Bug/Feature 的修改、补充证据、重开，都留在原文件并追加时间线。不要按“今天”再建一份。
-- **回归**
-  - 同一根因复发 → 重开原 Bug（状态回到 `open`，追加时间线）。
-  - 新根因或新失败场景 → 用当天日期新建 Bug，填 `regression_of` 指向原 Bug。
-- **slug**：ASCII 小写 kebab-case，2–6 个词，描述问题/功能而非编号，例如 `top-bar-workspace-indicator-disappears`。标题可用中文。
-- **编号不复用**：即使工单作废，ID 也保留（状态设 `wontfix` / `dropped`）。
-- **模板**：从 `_templates/` 复制后修改；不要把实际记录写进模板。
+```sh
+# 构建依赖（在 Ubuntu 26.04 目标机上）
+sudo apt install build-essential devscripts debhelper dconf-cli libglib2.0-bin gettext
 
-## 3. 图例与关系图
+# 1) 构建并安装 L0 系统默认值包
+(cd packaging/macos-ui-defaults && dpkg-buildpackage -us -uc -b)
+sudo apt install ./packaging/macos-ui-defaults_0.6.0_all.deb
 
-```text
-Bugs/BUG-YYYY-MM-DD-NNN-*.md ───┐
-                                ├── triggers ──▶ ADR/vX.Y/ADR-NNNN-*.md
-Features/FEAT-YYYY-MM-DD-NNN-*.md ┘                     │
-        ▲                                               │
-        └──────────────── adr_refs ─────────────────────┘
+# 已有登录会话可立即应用受管 CSS（新用户登录时由 systemd user unit 自动执行）
+/usr/bin/macos-ui-user-css apply
+/usr/bin/macos-ui-user-css status   # 期望输出 gtk-4.0: present 与 gtk-3.0: present
+
+# 2) 构建并安装 L1 Shell 扩展包
+(cd packaging/macos-ui-shell && dpkg-buildpackage -us -uc -b)
+sudo apt install ./packaging/macos-ui-shell_0.13.0_all.deb
+
+# 3) 注销并重新登录（Wayland 下重启 Shell 需要重新登录）
 ```
 
-```text
-Agent 闭环
-  1 检索
-    ▼
-  2 先写触发源（Bug / Feature）
-    ▼
-  3 ADR 闸门
-    ├─ 需要：新版本目录 + 新 ADR + 基线清单
-    └─ 不需要：adr_decision: no_adr + 一句理由
-    ▼
-  4 实现 / 测试 ──▶ 5 验证 ──▶ 6 闭环
+> [!IMPORTANT]
+> GTK3 应用在启动时读取 `~/.config/gtk-3.0/gtk.css`，**已在运行的应用需重启**才能看到新交通灯。
+
+**验证**（在目标机上运行，日志与截图会写入 `Features/assets/` 对应目录）：
+
+```sh
+sudo sh tests/system-defaults/verify-install.sh          # L0 安装与默认值
+sh      tests/system-defaults/verify-user-css.sh         # 受管 CSS 区块语义
+sudo sh tests/system-shell-package/verify-install.sh     # L1 安装与 schema
+bash    tests/window-controls/capture-gtk3-states.sh     # GTK3 交通灯像素断言（需 Pillow）
 ```
 
-### 图例（Legend）
+**卸载 / 回滚**：
 
-| 标记 / 字段 | 含义 |
-|---|---|
-| `→` / `─▶` | 状态流转或指向 |
-| `YYYY-MM-DD`、`NNN`、`NNNN`、`<slug>`、`vX.Y` | 待替换占位符；`NNN` 为当日序号，`NNNN` 为全局 ADR 号 |
-| `[ ]` / `[x]` | 验收项或自检项：未完成 / 已完成 |
-| `pending` | ADR 判定尚未做；只允许短暂出现在未完成记录中 |
-| `no_adr` | 已判定不需要 ADR；必须在 “ADR 判定” 写明一句理由 |
-| `linked` | 已关联 ADR；触发源与 ADR 双向链接必须有效 |
-| `triggers` | ADR 的触发源 ID 列表，**至少 1 个** |
-| `adr_refs` | Bug/Feature 关联的 ADR ID 列表 |
-| `vX.Y` | 决策基线版本，**不是** GNOME 或发行版版本 |
-| `ADR-NNNN` | 单条决策的全局编号，永不复用，与版本号无关 |
-
-## 4. ADR 版本管理
-
-ADR 不用日期目录，用**决策基线版本**管理。
-
-```text
-第一个被接受的 ADR ─────────────▶ v0.1
-新增 ADR，且不推翻旧边界 ───────▶ v0.(Y+1)
-替代/废弃 ADR，或改变补丁边界 ───▶ v(X+1).0
+```sh
+sudo apt purge macos-ui-shell macos-ui-defaults
+# prerm 会清理各用户 gtk-4.0 / gtk-3.0 gtk.css 中的受管块，块外内容原样保留
 ```
 
-- 当前基线 = 版本号最大的 `ADR/vX.Y/`（按数字比较，`v0.10 > v0.9`）。
-- 当前基线的 `README.md` 是**当前生效决策的唯一权威清单**：列出所有仍生效的 ADR，并链接到各自原始文件。
-- 第一个被接受的 ADR 创建 `ADR/v0.1/`。
-- **新版本目录只放本版新增或替代的 ADR 文件**；未变化的旧 ADR 不复制，清单里链接到旧版本目录中的原文件。
-- 同一批一起接受的 ADR 可以共用一个新版本目录。
-- **已接受的 ADR 正文冻结**。要改变决定：写新 ADR 并填 `supersedes`；旧 ADR 只允许更新 frontmatter 的 `status`、`superseded_by`、`revisit_after`、`updated`，正文不能改。旧版本目录及其基线 `README.md` 不修改。
-- **废除且无替代**：在下一次 major 基线清单的 “本版变更” 写明原因，把旧 ADR 标为 `deprecated` 并移出生效清单，不新建 ADR。
-- **复审**：每个已接受 ADR 必须设置 `revisit_after`（默认 = 接受日 + 6 个月）和可选的 `review_when` 条件。到期或条件命中时，在下一次基线变更中明确“保留 / 替代 / 移除”；保留要写明下次复审日期。
+---
 
-完整格式、基线清单模板和操作步骤见 [`ADR/README.md`](ADR/README.md)。
+## 验证与测试
 
-## 5. 触发源与 ADR 的强绑定
-
-关系是双向的，缺一边都算没闭环。
-
-| 位置 | 要求 |
-|---|---|
-| ADR frontmatter | `triggers:` 至少 1 个 `BUG-...` 或 `FEAT-...`，非空 |
-| ADR 正文第 1 节 | “触发源”列出相对链接；不抄复现/验收内容 |
-| Bug / Feature frontmatter | `linked` 必须有非空 `adr_refs` 并回链 ADR；`no_adr` / `pending` 的 `adr_refs` 必须为空 |
-| Bug / Feature 的 “ADR 判定” 节 | `no_adr` 时写一句可审计的理由；`pending` 只允许出现在未完成任务中 |
-
-**ADR 判定**：
-
-- 需要写 ADR → 先确保触发源已存在，再在**新版本**目录建 ADR，更新基线清单，回填触发源的 `adr_decision: linked` 和 `adr_refs`。
-- 不需要写 ADR → 触发源写 `adr_decision: no_adr`，并在 “ADR 判定” 写清为什么（例如“仅修正上游样式回归，不改变补丁边界”）。
-- 决定被否决 → 不留下草案文件，不创建版本目录；把否决原因写进触发源的 “ADR 判定” 时间线。
-- 上游已原生支持、补丁要删除 → 在下一次 major 基线中把旧 ADR 标为 `deprecated` 并移出生效清单；触发源同步记录结论和验证。
-
-## 6. 状态机与字段约定
-
-```text
-Bug:     open → in_progress → fixed → verified          任意未验证状态 → wontfix / duplicate
-Feature: proposed → accepted → in_progress → implemented → verified    任意未验证状态 → dropped
-ADR:     proposed → accepted → superseded / deprecated
-```
-
-| 类型 | 允许状态 | 闭环 / 终态条件 |
+| 类别 | 数量 | 当前状态 |
 |---|---|---|
-| Bug | `open` `in_progress` `fixed` `verified` `wontfix` `duplicate` | `verified`：回归测试通过，或已记录无法自动化的原因与替代验证结果，并有验证证据；`wontfix` 写理由；`duplicate` 填 `duplicate_of` |
-| Feature | `proposed` `accepted` `in_progress` `implemented` `verified` `dropped` | `verified`：全部验收标准通过 + 证据；`dropped` 写理由 |
-| ADR | `proposed` `accepted` `superseded` `deprecated` | `accepted`：≥1 个触发源、进入当前基线、`revisit_after` 已填，正文冻结；`proposed` 只能存在于未完成任务 |
+| ADR（架构决策记录） | 7 条（跨基线 v0.1 → v2.0） | 5 `accepted` · 2 `superseded`；当前基线 [`ADR/v2.0`](ADR/v2.0/README.md) |
+| Feature（特性/验收） | 16 条 | 15 `implemented` · 1 `verified`（`implemented` 表示已实现待验收，不等于完成） |
+| Bug | 2 条 | 2 `fixed` |
+| 设计规范 | [`DESIGN.md`](DESIGN.md) v1.8 | 设计 token、组件尺寸、状态、动效、降级边界 |
+| 测试脚本 | 9 组（`tests/`） | 目标机/无头会话验证脚本，含像素断言与 AT-SPI 检查 |
 
-约定：
+每组 Feature 的验收证据（截图、日志、JSON 断言结果）保存在 `Features/assets/<FEAT-ID>/` 下，例如：
+[`FEAT-2026-12-20-001`](Features/assets/FEAT-2026-12-20-001/) · [`FEAT-2026-12-20-003`](Features/assets/FEAT-2026-12-20-003/) · [`FEAT-2026-12-20-004`](Features/assets/FEAT-2026-12-20-004/) · [`FEAT-2026-12-20-005`](Features/assets/FEAT-2026-12-20-005/)。
 
-- `created` 必须等于 ID 和文件名中的日期；`updated` 在每次实质修改时更新为当天。
-- Bug 的 `fixed` 表示修复已实现、回归测试已添加（或已记录无法自动化原因与替代验证），但尚待验证；Feature 的 `implemented` 同理，都**不能**当作完成。
-- `adr_decision` 取值见第 5 节；任何终态文档都不得保留 `pending`。
-- `severity`（Bug）：`S1` 会话不可用/数据丢失/安全问题；`S2` 主要功能不可用且无绕过；`S3` 局部影响或有绕过；`S4` 外观或轻微问题。
-- `priority`（Feature）：`P0` 必须立即做；`P1` 当前迭代；`P2` 排期；`P3` 可延后。
-- 所有测试路径、提交号、日志、截图必须真实可查；**没跑过的测试不能写 pass，没验证的不能标 `verified`**。
+---
 
-## 7. 完成定义（Definition of Done）
+## 已知边界
 
-Agent 在宣布任务完成前逐项自检：
+按 [`DESIGN.md`](DESIGN.md) §10 的“降级登记”原则，能力不可达时显式降级并留证，不假装实现：
 
-- [ ] 触发源位于正确位置（Bugs/Features 单层扁平），ID、文件名、`created` 一致。
-- [ ] Bug 有失败场景、最小复现、回归测试或已记录无法自动化的替代验证。
-- [ ] Feature 有交互规范、视觉规范、可独立判定的验收标准，且全部有结论。
-- [ ] ADR 判定已落定（`linked` 或 `no_adr` 带理由），终态无 `pending`。
-- [ ] 每个 ADR 至少有 1 个触发源、双向链接可点开、已列入当前基线清单；新增/替代符合第 4 节。
-- [ ] 终态文档没有 `TODO` / `TBD` / 空占位，状态与证据一致（视觉类含明暗/焦点/缩放证据；Bug 含失败→通过对比）。
-- [ ] 时间线最后一行写清本次闭环的状态和证据位置。
+- **St 没有背景模糊**：菜单、Spotlight、Dock 等浮层以高不透明度材质 + 1px 发丝边框 + 低透明阴影替代毛玻璃。
+- **交通灯**：GTK4 圆点尺寸/间距/libadwaita 标题栏内部结构由 libadwaita 1.9 决定；GTK3 CSS 无组悬停（仅被悬停按钮显示字形）、不读 `gtk-dark.css`、非 Yaru / 高对比度 GTK3 主题未单独适配。
+- **自绘标题栏应用**：Qt6 Adwaita、Firefox、Chromium / Electron / Steam、XWayland/SSD 窗口、Flatpak/Snap 严格沙盒应用最多继承按钮位置与顺序，外观由各自工具包决定。
+- **尚未真机验证**：真实 200% Wayland UI scale（以 `text-scaling-factor=2.0` + 2560×1600 替代验证）、Orca 实际朗读、真实触控板硬件手势、RDP/llvmpipe 下动效帧时间、GNOME 51/52 兼容性。
+- **L2 补丁通道当前为空**：只有当一个行为必须先改 `gnome-shell` / `mutter` 内部并同时拥有 Feature 与已接受 ADR 时才会启用。
 
-## 8. Agent 闭环工作流程
+---
 
-### 第 1 步：检索（Recon）
+## 文档地图
 
-1. 读本文件、对应类型目录的 `README.md`。
-2. 若 `ADR/` 下已有版本目录，读当前最高版本的 `README.md` 清单，再按需打开相关 ADR。
-3. 搜索是否已有同类 Bug/Feature/ADR（关键词与组件名），避免重复登记；重复则更新原记录或标 `duplicate`。
+| 路径 | 回答什么问题 |
+|---|---|
+| [`WORKFLOW.md`](WORKFLOW.md) | 文档工作流规范：Bug / Feature / ADR 分工、命名、状态机、ADR 闸门、Agent 开工收工流程（原根 README，Agent 开工前先读） |
+| [`DESIGN.md`](DESIGN.md) | 全局设计语言：颜色/字体/间距/圆角/阴影/动效 token、每个组件的精确尺寸、状态与降级边界 |
+| [`ADR/`](ADR/README.md) | 为什么这样改 GNOME / Mutter / Shell：背景、决策、修改边界、代价与复审时间；当前清单见 [`ADR/v2.0/README.md`](ADR/v2.0/README.md) |
+| [`Features/`](Features/README.md) | 要做成什么样、如何验收：交互规范、视觉规范、可判定的验收标准与证据 |
+| [`Bugs/`](Bugs/README.md) | 哪里坏了、怎么复现、怎么证明修好了 |
+| [`packaging/`](packaging/) | 三个可交付包的真实源码：`macos-ui-defaults`、`macos-ui-shell`、`macos-ui-patches` |
+| [`tests/`](tests/) | 目标机 / 无头会话验证脚本（安装校验、视觉采集、像素断言、无障碍检查） |
+| [`note/`](note/desktop-ui-interaction-architecture.md) | 桌面 UI 交互架构分析笔记 |
+| [`_templates/`](_templates/) | Bug / Feature / ADR / ADR 基线清单模板 |
 
-### 第 2 步：先落触发源（Trigger First）
+---
 
-1. 判断是 `Bug` 还是 `Feature`，复制对应模板到 `Bugs/` 或 `Features/`，文件名用当天日期和当天下一个顺序号。
-2. 填写可判定的触发内容：
-   - Bug：失败场景、环境、最小复现、预期/实际。
-   - Feature：目标/非目标、交互、视觉、验收标准。
-3. 此时 `adr_decision: pending`，状态为 `open`（Bug）或 `proposed`（Feature）。
+## 参与贡献
 
-### 第 3 步：ADR 闸门（Decision Gate）
+本项目使用**触发源优先**的文档驱动流程（完整规则见 [`WORKFLOW.md`](WORKFLOW.md)）：
 
-回答三个问题：
+1. **先落触发源**：行为不符合预期写 [`Bug`](Bugs/README.md)，要改变或新增预期行为写 [`Feature`](Features/README.md)（从 [`_templates/`](_templates/) 复制）。
+2. **过 ADR 闸门**：凡越出上游原生能力、修改 Shell/Mutter 内部、保留本地补丁或存在长期取舍，必须在 `ADR/vX.Y/` 新增或替代一条 ADR，并与触发源双向链接。
+3. **实现与验证**：添加测试/检查，实际运行并记录证据；**没跑过的测试不能写 pass，没验证的不能标 `verified`**。
+4. **闭环自检**：按 `WORKFLOW.md` 第 7 节完成定义（DoD）检查，再提交 PR。
 
-1. 是否改到 GNOME/Mutter/Shell 内部、绕开上游行为，或需要长期保留本地补丁？
-2. 半年后别人问“这个补丁还敢不敢留、为什么留”，是否需要一份记录来回答？
-3. 是否存在需要长期解释的代价、边界或退出条件？
+> 只在本地跑通、没有证据的改动，不会合并。UI 相关改动请附亮/暗主题、焦点、缩放与高对比度截图。
 
-- **任一为“是”** → 必须写 ADR：新建下一个版本的 `ADR/vX.Y/`，复制 [`_templates/ADR.md`](_templates/ADR.md)，同时写基线 `README.md`（模板：[`_templates/ADR-baseline-README.md`](_templates/ADR-baseline-README.md)）。填 `triggers`，回填触发源为 `linked`。
-- **全为“否”** → 不写 ADR；触发源设 `adr_decision: no_adr`，在 “ADR 判定” 写一句话理由。
-- 不得先把 ADR 写完再补一个形式上的 Bug/Feature。
+---
 
-### 第 4 步：实现与记录
+## 许可
 
-1. 实现代码，添加回归测试（Bug）或验收测试/检查（Feature）。
-2. 在触发源填写涉及的测试路径、命令、提交号；ADR 只链接触发源和验证位置，不复制结果明细。
-3. 状态推进：Feature 规范完整且 ADR 判定落定后先置 `accepted`，开始实现置 `in_progress`；Bug 开始处理置 `in_progress`；完成后置 `fixed` / `implemented`。
+`packaging/` 下各 Debian 包的 `debian/copyright` 声明为 **MIT License**（Copyright © 2026 macOS-style GNOME UI Maintainers）。文档与设计规范的许可尚未单独声明，转载请注明来源。
 
-### 第 5 步：验证（Verify）
+<div align="center">
 
-1. 实际运行测试，记录命令、日期、结果；Bug 记录失败→通过的对比，Feature 逐条勾选验收标准。
-2. 视觉/交互类：附截图或录屏（明暗主题、焦点、缩放、空态/错误态等）；辅助功能附验证说明。
-3. 未通过则回到实现，不得升级状态。无法验证时保持 `fixed` / `implemented` 并在时间线写明阻塞原因。
+**如果这个项目对你有帮助，欢迎点一个 ⭐ Star，或提交 Issue / PR。**
 
-### 第 6 步：闭环（Close）
-
-1. 按第 6 节规则收尾：验证通过置 `verified`；不修、重复或放弃置 `wontfix` / `duplicate` / `dropped` 并写理由；填 `updated`。
-2. 按第 7 节自检清单回查。
-3. 在时间线追加：日期、状态、证据位置、遗留事项（没有写“无”）。
-
-## 9. 禁止事项
-
-- 不得没有触发源写 ADR，或用 ADR 代替复现、交互与验收。
-- 不得修改已接受 ADR 正文或历史基线 `README.md`；改变决定只能新写 ADR + 新基线。
-- 不得在 `Bugs/`、`Features/` 下建子目录；不得复用 ID、倒填日期、移动或复制记录。
-- 不得把未验证写成 `verified`，终态不得留 `pending` / `TODO` / 空占位。
-- 不得在文档或截图中写入 token、密码、私有主机名等敏感信息。
-
-## 10. 快速入口
-
-- [Bugs/README.md](Bugs/README.md) · [Bug 模板](_templates/Bug.md)
-- [Features/README.md](Features/README.md) · [Feature 模板](_templates/Feature.md)
-- [ADR/README.md](ADR/README.md) · [ADR 模板](_templates/ADR.md) · [ADR 基线清单模板](_templates/ADR-baseline-README.md)
-- [DESIGN.md](DESIGN.md) — 全局设计语言与样式规范（Mac 风格 GNOME 交互体系：设计 token、组件度量、动效曲线、无障碍、现状差距审计）
+</div>
