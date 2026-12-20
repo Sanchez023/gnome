@@ -1,6 +1,6 @@
 # GNOME VIBE Coding 文档规范
 
-> 本文件是**文档工作流的唯一入口**（原根目录 `README.md`，项目总览见 [`README.md`](README.md)）。Agent 开工前先读完本文件；收工前用[第 7 节自检清单](#7-完成定义definition-of-done)确认闭环。
+> 本文件是**文档工作流的唯一入口**（原根目录 `README.md`，项目总览见 [`README.md`](README.md)（English）/ [`README.zh-CN.md`](README.zh-CN.md)（简体中文））。Agent 开工前先读完本文件；收工前用[第 7 节自检清单](#7-完成定义definition-of-done)确认闭环。
 >
 > 一句话：**Bug 和新功能是“触发源”，ADR 是“决策记录”。** 只有需要回答“半年后这个补丁还敢不敢留、为什么留”时，才写 ADR。
 
