@@ -1,0 +1,45 @@
+#!/usr/bin/make -f
+export DH_VERBOSE = 1
+
+PKGDIR = debian/macos-ui-defaults
+START = /* >>> macos-ui-managed-block v1:start >>> */
+END = /* <<< macos-ui-managed-block v1:end <<< */
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	@true
+
+override_dh_auto_build:
+	@true
+
+override_dh_auto_test:
+	@true
+
+override_dh_auto_install:
+	install -d \
+	  $(PKGDIR)/usr/share/glib-2.0/schemas \
+	  $(PKGDIR)/usr/share/macos-ui/css \
+	  $(PKGDIR)/usr/share/macos-ui/keyd \
+	  $(PKGDIR)/usr/bin \
+	  $(PKGDIR)/usr/lib/systemd/user \
+	  $(PKGDIR)/usr/share/doc/macos-ui-defaults \
+	  $(PKGDIR)/etc/systemd/user/default.target.wants \
+	  $(PKGDIR)/etc/skel/.config/gtk-4.0 \
+	  $(PKGDIR)/etc/skel/.config/gtk-3.0
+	install -m 0644 src/99-macos-ui.gschema.override $(PKGDIR)/usr/share/glib-2.0/schemas/
+	install -m 0644 src/macos-ui-tokens.css $(PKGDIR)/usr/share/macos-ui/css/
+	install -m 0644 src/macos-ui-tokens-gtk3.css $(PKGDIR)/usr/share/macos-ui/css/
+	install -m 0644 README.md $(PKGDIR)/usr/share/doc/macos-ui-defaults/README.md
+	install -m 0644 src/keyd/macos-positions.conf.example $(PKGDIR)/usr/share/macos-ui/keyd/
+	install -m 0755 src/macos-ui-user-css $(PKGDIR)/usr/bin/macos-ui-user-css
+	install -m 0644 src/macos-ui-user-css.service $(PKGDIR)/usr/lib/systemd/user/
+	ln -sf /usr/lib/systemd/user/macos-ui-user-css.service \
+	  $(PKGDIR)/etc/systemd/user/default.target.wants/macos-ui-user-css.service
+	{ printf '%s\n' '$(START)'; cat src/macos-ui-tokens.css; printf '\n%s\n' '$(END)'; } > $(PKGDIR)/etc/skel/.config/gtk-4.0/gtk.css
+	{ printf '%s\n' '$(START)'; cat src/macos-ui-tokens-gtk3.css; printf '\n%s\n' '$(END)'; } > $(PKGDIR)/etc/skel/.config/gtk-3.0/gtk.css
+	chmod 0644 $(PKGDIR)/etc/skel/.config/gtk-4.0/gtk.css $(PKGDIR)/etc/skel/.config/gtk-3.0/gtk.css
+
+override_dh_compress:
+	dh_compress -XREADME.md

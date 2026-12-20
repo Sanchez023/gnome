@@ -1,0 +1,73 @@
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.0' (uid=1000 pid=101317 comm="gsettings set org.gnome.shell enabled-extensions [" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.8' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[101416]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101416]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Sources5' requested by ':1.14' (uid=1000 pid=101446 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.15' (uid=1000 pid=101459 comm="/usr/libexec/evolution-source-registry" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Calendar8' requested by ':1.14' (uid=1000 pid=101446 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+goa-daemon-Message: 14:54:29.213: goa-daemon version 3.58.0 starting
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.18' (uid=1000 pid=101472 comm="/usr/libexec/goa-daemon" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.Identity'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.evolution.dataserver.AddressBook10' requested by ':1.19' (uid=1000 pid=101495 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.19' (uid=1000 pid=101495 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.12' (uid=1000 pid=101430 comm="/usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.S" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.24' (uid=1000 pid=101551 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.24' (uid=1000 pid=101551 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.GPhoto2VolumeMonitor' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.AfcVolumeMonitor' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.30' (uid=1000 pid=101489 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gtk.vfs.GoaVolumeMonitor' requested by ':1.5' (uid=1000 pid=101344 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.26' (uid=1000 pid=101572 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.24' (uid=1000 pid=101551 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/libexec/xdg-desktop-portal:101551): xdg-desktop-portal-WARNING **: 14:54:29.548: Failed to connect to PipeWire: Couldn't connect to PipeWire
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Activating service name='org.freedesktop.secrets' requested by ':1.24' (uid=1000 pid=101551 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+** Message: 14:54:29.552: couldn't access control socket: /home/lyobin/motion-work/smokehome/run/keyring/control: No such file or directory
+discover_other_daemon: 0dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.secrets'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+dbus-daemon[101315]: [session uid=1000 pid=101315 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+== extensions loaded, opening Spotlight with Super+slash ==
+macos-spotlight-overlay macos-spotlight-light' name='' x=0 y=0 tx=0 ty=0 w=1280 h=800 vis=true
+macos-spotlight-container' name='' x=300 y=160 tx=300 ty=160 w=680 h=187 vis=true
+macos-spotlight-entry' name='' x=13 y=13 tx=313 ty=173 w=654 h=44 vis=true
+== closing Spotlight with Escape ==
+Gdk-Message: 14:54:36.027: Lost connection to Wayland compositor.
+Gdk-Message: 14:54:36.027: Lost connection to Wayland compositor.
+Gdk-Message: 14:54:36.027: Error reading events from display: Broken pipe
+A connection to the bus can't be made
+== errors in shell log ==
+gnome-shell-calendar-server[101446]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting
+
+(evolution-calendar-factory:101495): libedbus-private-WARNING **: 14:54:36.290: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+
+(evolution-addressbook-factory:101536): libedbus-private-WARNING **: 14:54:36.291: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+== done ==

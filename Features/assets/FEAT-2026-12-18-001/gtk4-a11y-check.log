@@ -1,0 +1,18 @@
+=== widget tree ===
+{'depth': 0, 'cls': 'ApplicationWindow', 'can_focus': True, 'focusable': False, 'role': 'window'}
+{'depth': 1, 'cls': 'Label', 'can_focus': True, 'focusable': False, 'role': 'label', 'text': 'body'}
+{'depth': 1, 'cls': 'HeaderBar', 'can_focus': True, 'focusable': False, 'role': 'group'}
+{'depth': 2, 'cls': 'WindowHandle', 'can_focus': True, 'focusable': False, 'role': 'generic'}
+{'depth': 3, 'cls': 'CenterBox', 'can_focus': True, 'focusable': False, 'role': 'generic'}
+{'depth': 4, 'cls': 'Box', 'can_focus': True, 'focusable': False, 'role': 'generic'}
+{'depth': 5, 'cls': 'WindowControls', 'can_focus': False, 'focusable': False, 'role': 'group'}
+{'depth': 6, 'cls': 'Button', 'can_focus': False, 'focusable': True, 'role': 'button'}
+{'depth': 7, 'cls': 'Image', 'can_focus': True, 'focusable': False, 'role': 'presentation', 'icon_name': 'window-close-symbolic'}
+{'depth': 6, 'cls': 'Button', 'can_focus': False, 'focusable': True, 'role': 'button'}
+{'depth': 7, 'cls': 'Image', 'can_focus': True, 'focusable': False, 'role': 'presentation', 'icon_name': 'window-minimize-symbolic'}
+{'depth': 6, 'cls': 'Button', 'can_focus': False, 'focusable': True, 'role': 'button'}
+{'depth': 7, 'cls': 'Image', 'can_focus': True, 'focusable': False, 'role': 'presentation', 'icon_name': 'window-maximize-symbolic'}
+{'depth': 4, 'cls': 'Label', 'can_focus': True, 'focusable': False, 'role': 'label', 'text': 'title'}
+{'depth': 4, 'cls': 'Box', 'can_focus': True, 'focusable': False, 'role': 'generic'}
+{'depth': 5, 'cls': 'WindowControls', 'can_focus': False, 'focusable': False, 'role': 'group'}
+=== end ===

@@ -1,0 +1,229 @@
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.0' (uid=1000 pid=132094 comm="gsettings set org.gnome.shell enabled-extensions [" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+fusermount3: failed to access mountpoint /run/user/1000/gvfs: Permission denied
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.8' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[132189]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132189]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Sources5' requested by ':1.14' (uid=1000 pid=132212 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.15' (uid=1000 pid=132225 comm="/usr/libexec/evolution-source-registry" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Calendar8' requested by ':1.14' (uid=1000 pid=132212 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+goa-daemon-Message: 15:40:03.995: goa-daemon version 3.58.0 starting
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.18' (uid=1000 pid=132248 comm="/usr/libexec/goa-daemon" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.Identity'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.evolution.dataserver.AddressBook10' requested by ':1.19' (uid=1000 pid=132265 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.19' (uid=1000 pid=132265 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.12' (uid=1000 pid=132196 comm="/usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.S" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.24' (uid=1000 pid=132318 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.24' (uid=1000 pid=132318 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.GPhoto2VolumeMonitor' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.28' (uid=1000 pid=132257 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.AfcVolumeMonitor' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gtk.vfs.GoaVolumeMonitor' requested by ':1.6' (uid=1000 pid=132124 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.26' (uid=1000 pid=132345 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.24' (uid=1000 pid=132318 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Activating service name='org.freedesktop.secrets' requested by ':1.24' (uid=1000 pid=132318 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+discover_other_daemon: 1GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+dbus-daemon[132092]: [session uid=1000 pid=132092 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+== mode: genie ==
+PASS: genie baseline scaleX (scaleX=1)
+PASS: genie baseline scaleY (scaleY=1)
+PASS: genie baseline opacity (opacity=255)
+PASS: genie baseline hasEffect (hasEffect=False)
+PASS: genie minimize hasEffect=true (hasEffect=True)
+PASS: genie minimize effectKind (effectKind='genie')
+PASS: genie minimize progress (progress=0.5218316810735174)
+PASS: genie minimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: genie minimize quad width enlarged-tight (quadWidth=834, width=750, expected (750,1100.0])
+PASS: genie minimize quad height enlarged-tight (quadHeight=657, height=570, expected (570,970.0])
+PASS: genie minimize quad width < monitor (quadWidth=834)
+PASS: genie minimize quad height < monitor (quadHeight=657)
+PASS: genie minimize done hasEffect (hasEffect=False)
+PASS: genie minimize done scaleX (scaleX=1)
+PASS: genie minimize done scaleY (scaleY=1)
+PASS: genie minimize done opacity (opacity=255)
+PASS: genie minimize done minimized (minimized=True)
+PASS: genie minimize done actor hidden (visible=False)
+PASS: genie unminimize hasEffect=true (hasEffect=True)
+PASS: genie unminimize effectKind (effectKind='genie')
+PASS: genie unminimize progress (progress=0.375413904021619)
+PASS: genie unminimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: genie unminimize quad width enlarged-tight (quadWidth=834, width=750, expected (750,1100.0])
+PASS: genie unminimize quad height enlarged-tight (quadHeight=657, height=570, expected (570,970.0])
+PASS: genie unminimize quad width < monitor (quadWidth=834)
+PASS: genie unminimize quad height < monitor (quadHeight=657)
+PASS: genie unminimize done hasEffect (hasEffect=False)
+PASS: genie unminimize done scaleX (scaleX=1)
+PASS: genie unminimize done scaleY (scaleY=1)
+PASS: genie unminimize done opacity (opacity=255)
+PASS: genie unminimize done minimized (minimized=False)
+PASS: genie unminimize done actor shown (visible=True)
+PASS: genie unminimize done x restored (x=265, baseline=265)
+PASS: genie unminimize done y restored (y=131, baseline=131)
+== mode: scale ==
+PASS: scale baseline scaleX (scaleX=1)
+PASS: scale baseline scaleY (scaleY=1)
+PASS: scale baseline opacity (opacity=255)
+PASS: scale baseline hasEffect (hasEffect=False)
+PASS: scale minimize hasEffect=false (hasEffect=False)
+PASS: scale minimize mid scaleX (scaleX=0.5053621213112128)
+PASS: scale minimize mid opacity (opacity=120)
+PASS: scale minimize done hasEffect (hasEffect=False)
+PASS: scale minimize done scaleX (scaleX=1)
+PASS: scale minimize done scaleY (scaleY=1)
+PASS: scale minimize done opacity (opacity=255)
+PASS: scale minimize done minimized (minimized=True)
+PASS: scale minimize done actor hidden (visible=False)
+PASS: scale unminimize hasEffect=false (hasEffect=False)
+PASS: scale unminimize mid scaleX (scaleX=0.777410367380893)
+PASS: scale unminimize mid opacity (opacity=194)
+PASS: scale unminimize done hasEffect (hasEffect=False)
+PASS: scale unminimize done scaleX (scaleX=1)
+PASS: scale unminimize done scaleY (scaleY=1)
+PASS: scale unminimize done opacity (opacity=255)
+PASS: scale unminimize done minimized (minimized=False)
+PASS: scale unminimize done actor shown (visible=True)
+PASS: scale unminimize done x restored (x=265, baseline=265)
+PASS: scale unminimize done y restored (y=131, baseline=131)
+== mode: suck ==
+PASS: suck baseline scaleX (scaleX=1)
+PASS: suck baseline scaleY (scaleY=1)
+PASS: suck baseline opacity (opacity=255)
+PASS: suck baseline hasEffect (hasEffect=False)
+PASS: suck minimize hasEffect=true (hasEffect=True)
+PASS: suck minimize effectKind (effectKind='suck')
+PASS: suck minimize progress (progress=0.495503839967694)
+PASS: suck minimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: suck minimize quad width enlarged-tight (quadWidth=766, width=750, expected (750,1100.0])
+PASS: suck minimize quad height enlarged-tight (quadHeight=669, height=570, expected (570,970.0])
+PASS: suck minimize quad width < monitor (quadWidth=766)
+PASS: suck minimize quad height < monitor (quadHeight=669)
+PASS: suck minimize done hasEffect (hasEffect=False)
+PASS: suck minimize done scaleX (scaleX=1)
+PASS: suck minimize done scaleY (scaleY=1)
+PASS: suck minimize done opacity (opacity=255)
+PASS: suck minimize done minimized (minimized=True)
+PASS: suck minimize done actor hidden (visible=False)
+PASS: suck unminimize hasEffect=true (hasEffect=True)
+PASS: suck unminimize effectKind (effectKind='suck')
+PASS: suck unminimize progress (progress=0.4031893162543587)
+PASS: suck unminimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: suck unminimize quad width enlarged-tight (quadWidth=766, width=750, expected (750,1100.0])
+PASS: suck unminimize quad height enlarged-tight (quadHeight=669, height=570, expected (570,970.0])
+PASS: suck unminimize quad width < monitor (quadWidth=766)
+PASS: suck unminimize quad height < monitor (quadHeight=669)
+PASS: suck unminimize done hasEffect (hasEffect=False)
+PASS: suck unminimize done scaleX (scaleX=1)
+PASS: suck unminimize done scaleY (scaleY=1)
+PASS: suck unminimize done opacity (opacity=255)
+PASS: suck unminimize done minimized (minimized=False)
+PASS: suck unminimize done actor shown (visible=True)
+PASS: suck unminimize done x restored (x=265, baseline=265)
+PASS: suck unminimize done y restored (y=131, baseline=131)
+== interruption (suck minimize -> unminimize mid-flight) ==
+PASS: suck interrupt pre-minimize hasEffect=true (hasEffect=True)
+PASS: suck interrupt pre-minimize effectKind (effectKind='suck')
+PASS: suck interrupt pre-minimize progress (progress=0.41798967113840524)
+PASS: suck interrupt pre-minimize minimized (minimized=True)
+PASS: suck interrupt post-unminimize hasEffect=true (hasEffect=True)
+PASS: suck interrupt post-unminimize effectKind (effectKind='suck')
+PASS: suck interrupt post-unminimize progress (progress=0.46504530609196315)
+PASS: suck interrupt done hasEffect (hasEffect=False)
+PASS: suck interrupt done scaleX (scaleX=1)
+PASS: suck interrupt done scaleY (scaleY=1)
+PASS: suck interrupt done opacity (opacity=255)
+PASS: suck interrupt done minimized (minimized=False)
+PASS: suck interrupt done actor shown (visible=True)
+PASS: suck interrupt done x restored (x=265, baseline=265)
+PASS: suck interrupt done y restored (y=131, baseline=131)
+== reduced-motion bypass ==
+PASS: genie reduced-motion hasEffect=false (hasEffect=False)
+PASS: genie reduced-motion scaleX (scaleX=1)
+PASS: genie reduced-motion scaleY (scaleY=1)
+PASS: genie reduced-motion opacity (opacity=255)
+PASS: genie reduced-motion unmin hasEffect=false (hasEffect=False)
+PASS: genie reduced-motion unmin scaleX (scaleX=1)
+PASS: genie reduced-motion unmin scaleY (scaleY=1)
+PASS: genie reduced-motion unmin opacity (opacity=255)
+PASS: scale reduced-motion hasEffect=false (hasEffect=False)
+PASS: scale reduced-motion scaleX (scaleX=1)
+PASS: scale reduced-motion scaleY (scaleY=1)
+PASS: scale reduced-motion opacity (opacity=255)
+PASS: scale reduced-motion unmin hasEffect=false (hasEffect=False)
+PASS: scale reduced-motion unmin scaleX (scaleX=1)
+PASS: scale reduced-motion unmin scaleY (scaleY=1)
+PASS: scale reduced-motion unmin opacity (opacity=255)
+PASS: suck reduced-motion hasEffect=false (hasEffect=False)
+PASS: suck reduced-motion scaleX (scaleX=1)
+PASS: suck reduced-motion scaleY (scaleY=1)
+PASS: suck reduced-motion opacity (opacity=255)
+PASS: suck reduced-motion unmin hasEffect=false (hasEffect=False)
+PASS: suck reduced-motion unmin scaleX (scaleX=1)
+PASS: suck reduced-motion unmin scaleY (scaleY=1)
+PASS: suck reduced-motion unmin opacity (opacity=255)
+== animations disabled bypass ==
+PASS: genie enable-animations=false hasEffect=false (hasEffect=False)
+PASS: genie enable-animations=false scaleX (scaleX=1)
+PASS: genie enable-animations=false scaleY (scaleY=1)
+PASS: genie enable-animations=false opacity (opacity=255)
+PASS: genie enable-animations=false unmin hasEffect=false (hasEffect=False)
+PASS: genie enable-animations=false unmin scaleX (scaleX=1)
+PASS: genie enable-animations=false unmin scaleY (scaleY=1)
+PASS: genie enable-animations=false unmin opacity (opacity=255)
+PASS: scale enable-animations=false hasEffect=false (hasEffect=False)
+PASS: scale enable-animations=false scaleX (scaleX=1)
+PASS: scale enable-animations=false scaleY (scaleY=1)
+PASS: scale enable-animations=false opacity (opacity=255)
+PASS: scale enable-animations=false unmin hasEffect=false (hasEffect=False)
+PASS: scale enable-animations=false unmin scaleX (scaleX=1)
+PASS: scale enable-animations=false unmin scaleY (scaleY=1)
+PASS: scale enable-animations=false unmin opacity (opacity=255)
+PASS: suck enable-animations=false hasEffect=false (hasEffect=False)
+PASS: suck enable-animations=false scaleX (scaleX=1)
+PASS: suck enable-animations=false scaleY (scaleY=1)
+PASS: suck enable-animations=false opacity (opacity=255)
+PASS: suck enable-animations=false unmin hasEffect=false (hasEffect=False)
+PASS: suck enable-animations=false unmin scaleX (scaleX=1)
+PASS: suck enable-animations=false unmin scaleY (scaleY=1)
+PASS: suck enable-animations=false unmin opacity (opacity=255)
+Gdk-Message: 15:40:26.954: Lost connection to Wayland compositor.
+Gdk-Message: 15:40:26.954: Lost connection to Wayland compositor.
+Gdk-Message: 15:40:26.954: Error reading events from display: Broken pipe
+MAGIC-LAMP SUMMARY: 155 passed, 0 failed
+MAGIC-LAMP VERIFY: ALL PASS
+A connection to the bus can't be made
+gnome-shell-calendar-server[132212]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting
+
+(evolution-calendar-factory:132265): libedbus-private-WARNING **: 15:40:27.308: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+
+(/usr/libexec/xdg-desktop-portal:132318): xdg-desktop-portal-WARNING **: 15:40:27.308: Failed to create secret proxy: Error calling StartServiceByName for org.freedesktop.secrets: The connection is closed
+
+(evolution-addressbook-factory:132304): libedbus-private-WARNING **: 15:40:27.309: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)

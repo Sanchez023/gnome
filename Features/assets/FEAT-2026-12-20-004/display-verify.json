@@ -1,0 +1,919 @@
+{
+ "sizes": [
+  [
+   960,
+   540
+  ],
+  [
+   1024,
+   768
+  ],
+  [
+   1280,
+   720
+  ],
+  [
+   1280,
+   800
+  ],
+  [
+   1366,
+   768
+  ],
+  [
+   1440,
+   900
+  ],
+  [
+   1536,
+   864
+  ],
+  [
+   1600,
+   900
+  ],
+  [
+   1707,
+   1067
+  ],
+  [
+   1920,
+   1080
+  ],
+  [
+   1920,
+   1200
+  ],
+  [
+   2560,
+   1440
+  ],
+  [
+   2560,
+   1600
+  ],
+  [
+   3440,
+   1440
+  ],
+  [
+   3840,
+   2160
+  ]
+ ],
+ "favorites": [
+  "org.gnome.Nautilus.desktop",
+  "org.gnome.Calculator.desktop",
+  "org.gnome.TextEditor.desktop",
+  "org.gnome.clocks.desktop",
+  "org.gnome.Loupe.desktop",
+  "org.gnome.DiskUtility.desktop",
+  "org.gnome.Settings.desktop",
+  "org.gnome.Yelp.desktop"
+ ],
+ "passes": [
+  "960x540: GNOME Shell Wayland socket ready",
+  "960x540: harness D-Bus ready",
+  "960x540: monitor logical size 960x540",
+  "960x540: work area available 960x512 @(0,28)",
+  "960x540: top bar app name label visible",
+  "960x540: app name panel button visible x=0 y=0 w=169 h=28",
+  "960x540: clock button visible x=413 y=0 w=134 h=28",
+  "960x540: global menu titles visible in top bar (3)",
+  "960x540: top bar height 28px (app button h=28.0)",
+  "960x540: clock centered (clock center=480.0, screen mid=480.0)",
+  "960x540: left group (4 items) clears clock (right=338, clock left=413)",
+  "960x540: long app name truncated to responsive cap 153px (got 153)",
+  "960x540: right status area clears clock (status left=892)",
+  "960x540: Spotlight card visible x=140 y=128 w=680 h=384",
+  "960x540: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "960x540: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "960x540: Spotlight horizontally centered (x=140, expect 140)",
+  "960x540: Spotlight top = 20% workarea clamped/4px (128, expect 128, preferred 128)",
+  "960x540: Spotlight card inside work area (top=128, bottom=512, workarea y=28..540)",
+  "960x540: Spotlight bottom safety margin >=8px (bottom=512, wa_bottom=540)",
+  "1024x768: GNOME Shell Wayland socket ready",
+  "1024x768: harness D-Bus ready",
+  "1024x768: monitor logical size 1024x768",
+  "1024x768: work area available 1024x740 @(0,28)",
+  "1024x768: top bar app name label visible",
+  "1024x768: app name panel button visible x=0 y=0 w=179 h=28",
+  "1024x768: clock button visible x=445 y=0 w=134 h=28",
+  "1024x768: global menu titles visible in top bar (3)",
+  "1024x768: top bar height 28px (app button h=28.0)",
+  "1024x768: clock centered (clock center=512.0, screen mid=512.0)",
+  "1024x768: left group (4 items) clears clock (right=348, clock left=445)",
+  "1024x768: long app name truncated to responsive cap 163px (got 163)",
+  "1024x768: right status area clears clock (status left=956)",
+  "1024x768: Spotlight card visible x=172 y=176 w=680 h=384",
+  "1024x768: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1024x768: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1024x768: Spotlight horizontally centered (x=172, expect 172)",
+  "1024x768: Spotlight top = 20% workarea clamped/4px (176, expect 176, preferred 176)",
+  "1024x768: Spotlight card inside work area (top=176, bottom=560, workarea y=28..768)",
+  "1024x768: Spotlight bottom safety margin >=8px (bottom=560, wa_bottom=768)",
+  "1280x720: GNOME Shell Wayland socket ready",
+  "1280x720: harness D-Bus ready",
+  "1280x720: monitor logical size 1280x720",
+  "1280x720: work area available 1280x692 @(0,28)",
+  "1280x720: top bar app name label visible",
+  "1280x720: app name panel button visible x=0 y=0 w=220 h=28",
+  "1280x720: clock button visible x=573 y=0 w=134 h=28",
+  "1280x720: global menu titles visible in top bar (3)",
+  "1280x720: top bar height 28px (app button h=28.0)",
+  "1280x720: clock centered (clock center=640.0, screen mid=640.0)",
+  "1280x720: left group (4 items) clears clock (right=389, clock left=573)",
+  "1280x720: long app name truncated to responsive cap 204px (got 204)",
+  "1280x720: right status area clears clock (status left=1212)",
+  "1280x720: Spotlight card visible x=300 y=164 w=680 h=384",
+  "1280x720: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1280x720: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1280x720: Spotlight horizontally centered (x=300, expect 300)",
+  "1280x720: Spotlight top = 20% workarea clamped/4px (164, expect 164, preferred 164)",
+  "1280x720: Spotlight card inside work area (top=164, bottom=548, workarea y=28..720)",
+  "1280x720: Spotlight bottom safety margin >=8px (bottom=548, wa_bottom=720)",
+  "1280x800: GNOME Shell Wayland socket ready",
+  "1280x800: harness D-Bus ready",
+  "1280x800: monitor logical size 1280x800",
+  "1280x800: work area available 1280x772 @(0,28)",
+  "1280x800: top bar app name label visible",
+  "1280x800: app name panel button visible x=0 y=0 w=220 h=28",
+  "1280x800: clock button visible x=573 y=0 w=134 h=28",
+  "1280x800: global menu titles visible in top bar (3)",
+  "1280x800: top bar height 28px (app button h=28.0)",
+  "1280x800: clock centered (clock center=640.0, screen mid=640.0)",
+  "1280x800: left group (4 items) clears clock (right=389, clock left=573)",
+  "1280x800: long app name truncated to responsive cap 204px (got 204)",
+  "1280x800: right status area clears clock (status left=1212)",
+  "1280x800: Spotlight card visible x=300 y=180 w=680 h=384",
+  "1280x800: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1280x800: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1280x800: Spotlight horizontally centered (x=300, expect 300)",
+  "1280x800: Spotlight top = 20% workarea clamped/4px (180, expect 180, preferred 180)",
+  "1280x800: Spotlight card inside work area (top=180, bottom=564, workarea y=28..800)",
+  "1280x800: Spotlight bottom safety margin >=8px (bottom=564, wa_bottom=800)",
+  "1366x768: GNOME Shell Wayland socket ready",
+  "1366x768: harness D-Bus ready",
+  "1366x768: monitor logical size 1366x768",
+  "1366x768: work area available 1366x740 @(0,28)",
+  "1366x768: top bar app name label visible",
+  "1366x768: app name panel button visible x=0 y=0 w=234 h=28",
+  "1366x768: clock button visible x=616 y=0 w=134 h=28",
+  "1366x768: global menu titles visible in top bar (3)",
+  "1366x768: top bar height 28px (app button h=28.0)",
+  "1366x768: clock centered (clock center=683.0, screen mid=683.0)",
+  "1366x768: left group (4 items) clears clock (right=403, clock left=616)",
+  "1366x768: long app name truncated to responsive cap 218px (got 218)",
+  "1366x768: right status area clears clock (status left=1298)",
+  "1366x768: Spotlight card visible x=343 y=176 w=680 h=384",
+  "1366x768: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1366x768: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1366x768: Spotlight horizontally centered (x=343, expect 343)",
+  "1366x768: Spotlight top = 20% workarea clamped/4px (176, expect 176, preferred 176)",
+  "1366x768: Spotlight card inside work area (top=176, bottom=560, workarea y=28..768)",
+  "1366x768: Spotlight bottom safety margin >=8px (bottom=560, wa_bottom=768)",
+  "1440x900: GNOME Shell Wayland socket ready",
+  "1440x900: harness D-Bus ready",
+  "1440x900: monitor logical size 1440x900",
+  "1440x900: work area available 1440x872 @(0,28)",
+  "1440x900: top bar app name label visible",
+  "1440x900: app name panel button visible x=0 y=0 w=246 h=28",
+  "1440x900: clock button visible x=653 y=0 w=134 h=28",
+  "1440x900: global menu titles visible in top bar (3)",
+  "1440x900: top bar height 28px (app button h=28.0)",
+  "1440x900: clock centered (clock center=720.0, screen mid=720.0)",
+  "1440x900: left group (4 items) clears clock (right=415, clock left=653)",
+  "1440x900: long app name truncated to responsive cap 230px (got 230)",
+  "1440x900: right status area clears clock (status left=1372)",
+  "1440x900: Spotlight card visible x=380 y=200 w=680 h=384",
+  "1440x900: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1440x900: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1440x900: Spotlight horizontally centered (x=380, expect 380)",
+  "1440x900: Spotlight top = 20% workarea clamped/4px (200, expect 200, preferred 200)",
+  "1440x900: Spotlight card inside work area (top=200, bottom=584, workarea y=28..900)",
+  "1440x900: Spotlight bottom safety margin >=8px (bottom=584, wa_bottom=900)",
+  "1536x864: GNOME Shell Wayland socket ready",
+  "1536x864: harness D-Bus ready",
+  "1536x864: monitor logical size 1536x864",
+  "1536x864: work area available 1536x836 @(0,28)",
+  "1536x864: top bar app name label visible",
+  "1536x864: app name panel button visible x=0 y=0 w=256 h=28",
+  "1536x864: clock button visible x=701 y=0 w=134 h=28",
+  "1536x864: global menu titles visible in top bar (3)",
+  "1536x864: top bar height 28px (app button h=28.0)",
+  "1536x864: clock centered (clock center=768.0, screen mid=768.0)",
+  "1536x864: left group (4 items) clears clock (right=425, clock left=701)",
+  "1536x864: long app name truncated to responsive cap 240px (got 240)",
+  "1536x864: right status area clears clock (status left=1468)",
+  "1536x864: Spotlight card visible x=428 y=192 w=680 h=384",
+  "1536x864: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1536x864: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1536x864: Spotlight horizontally centered (x=428, expect 428)",
+  "1536x864: Spotlight top = 20% workarea clamped/4px (192, expect 192, preferred 192)",
+  "1536x864: Spotlight card inside work area (top=192, bottom=576, workarea y=28..864)",
+  "1536x864: Spotlight bottom safety margin >=8px (bottom=576, wa_bottom=864)",
+  "1600x900: GNOME Shell Wayland socket ready",
+  "1600x900: harness D-Bus ready",
+  "1600x900: monitor logical size 1600x900",
+  "1600x900: work area available 1600x872 @(0,28)",
+  "1600x900: top bar app name label visible",
+  "1600x900: app name panel button visible x=0 y=0 w=256 h=28",
+  "1600x900: clock button visible x=733 y=0 w=134 h=28",
+  "1600x900: global menu titles visible in top bar (3)",
+  "1600x900: top bar height 28px (app button h=28.0)",
+  "1600x900: clock centered (clock center=800.0, screen mid=800.0)",
+  "1600x900: left group (4 items) clears clock (right=425, clock left=733)",
+  "1600x900: long app name truncated to responsive cap 240px (got 240)",
+  "1600x900: right status area clears clock (status left=1532)",
+  "1600x900: Spotlight card visible x=460 y=200 w=680 h=384",
+  "1600x900: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1600x900: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1600x900: Spotlight horizontally centered (x=460, expect 460)",
+  "1600x900: Spotlight top = 20% workarea clamped/4px (200, expect 200, preferred 200)",
+  "1600x900: Spotlight card inside work area (top=200, bottom=584, workarea y=28..900)",
+  "1600x900: Spotlight bottom safety margin >=8px (bottom=584, wa_bottom=900)",
+  "1707x1067: GNOME Shell Wayland socket ready",
+  "1707x1067: harness D-Bus ready",
+  "1707x1067: monitor logical size 1707x1067",
+  "1707x1067: work area available 1707x1039 @(0,28)",
+  "1707x1067: top bar app name label visible",
+  "1707x1067: app name panel button visible x=0 y=0 w=256 h=28",
+  "1707x1067: clock button visible x=787 y=0 w=134 h=28",
+  "1707x1067: global menu titles visible in top bar (3)",
+  "1707x1067: top bar height 28px (app button h=28.0)",
+  "1707x1067: clock centered (clock center=854.0, screen mid=853.5)",
+  "1707x1067: left group (4 items) clears clock (right=425, clock left=787)",
+  "1707x1067: long app name truncated to responsive cap 240px (got 240)",
+  "1707x1067: right status area clears clock (status left=1639)",
+  "1707x1067: Spotlight card visible x=513 y=232 w=680 h=384",
+  "1707x1067: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1707x1067: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1707x1067: Spotlight horizontally centered (x=513, expect 513)",
+  "1707x1067: Spotlight top = 20% workarea clamped/4px (232, expect 232, preferred 232)",
+  "1707x1067: Spotlight card inside work area (top=232, bottom=616, workarea y=28..1067)",
+  "1707x1067: Spotlight bottom safety margin >=8px (bottom=616, wa_bottom=1067)",
+  "1920x1080: GNOME Shell Wayland socket ready",
+  "1920x1080: harness D-Bus ready",
+  "1920x1080: monitor logical size 1920x1080",
+  "1920x1080: work area available 1920x1052 @(0,28)",
+  "1920x1080: top bar app name label visible",
+  "1920x1080: app name panel button visible x=0 y=0 w=256 h=28",
+  "1920x1080: clock button visible x=893 y=0 w=134 h=28",
+  "1920x1080: global menu titles visible in top bar (3)",
+  "1920x1080: top bar height 28px (app button h=28.0)",
+  "1920x1080: clock centered (clock center=960.0, screen mid=960.0)",
+  "1920x1080: left group (4 items) clears clock (right=425, clock left=893)",
+  "1920x1080: long app name truncated to responsive cap 240px (got 240)",
+  "1920x1080: right status area clears clock (status left=1852)",
+  "1920x1080: Spotlight card visible x=620 y=236 w=680 h=384",
+  "1920x1080: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1920x1080: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1920x1080: Spotlight horizontally centered (x=620, expect 620)",
+  "1920x1080: Spotlight top = 20% workarea clamped/4px (236, expect 236, preferred 236)",
+  "1920x1080: Spotlight card inside work area (top=236, bottom=620, workarea y=28..1080)",
+  "1920x1080: Spotlight bottom safety margin >=8px (bottom=620, wa_bottom=1080)",
+  "1920x1200: GNOME Shell Wayland socket ready",
+  "1920x1200: harness D-Bus ready",
+  "1920x1200: monitor logical size 1920x1200",
+  "1920x1200: work area available 1920x1172 @(0,28)",
+  "1920x1200: top bar app name label visible",
+  "1920x1200: app name panel button visible x=0 y=0 w=256 h=28",
+  "1920x1200: clock button visible x=893 y=0 w=134 h=28",
+  "1920x1200: global menu titles visible in top bar (3)",
+  "1920x1200: top bar height 28px (app button h=28.0)",
+  "1920x1200: clock centered (clock center=960.0, screen mid=960.0)",
+  "1920x1200: left group (4 items) clears clock (right=425, clock left=893)",
+  "1920x1200: long app name truncated to responsive cap 240px (got 240)",
+  "1920x1200: right status area clears clock (status left=1852)",
+  "1920x1200: Spotlight card visible x=620 y=260 w=680 h=384",
+  "1920x1200: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "1920x1200: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "1920x1200: Spotlight horizontally centered (x=620, expect 620)",
+  "1920x1200: Spotlight top = 20% workarea clamped/4px (260, expect 260, preferred 260)",
+  "1920x1200: Spotlight card inside work area (top=260, bottom=644, workarea y=28..1200)",
+  "1920x1200: Spotlight bottom safety margin >=8px (bottom=644, wa_bottom=1200)",
+  "2560x1440: GNOME Shell Wayland socket ready",
+  "2560x1440: harness D-Bus ready",
+  "2560x1440: monitor logical size 2560x1440",
+  "2560x1440: work area available 2560x1412 @(0,28)",
+  "2560x1440: top bar app name label visible",
+  "2560x1440: app name panel button visible x=0 y=0 w=256 h=28",
+  "2560x1440: clock button visible x=1213 y=0 w=134 h=28",
+  "2560x1440: global menu titles visible in top bar (3)",
+  "2560x1440: top bar height 28px (app button h=28.0)",
+  "2560x1440: clock centered (clock center=1280.0, screen mid=1280.0)",
+  "2560x1440: left group (4 items) clears clock (right=425, clock left=1213)",
+  "2560x1440: long app name truncated to responsive cap 240px (got 240)",
+  "2560x1440: right status area clears clock (status left=2492)",
+  "2560x1440: Spotlight card visible x=940 y=308 w=680 h=384",
+  "2560x1440: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "2560x1440: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "2560x1440: Spotlight horizontally centered (x=940, expect 940)",
+  "2560x1440: Spotlight top = 20% workarea clamped/4px (308, expect 308, preferred 308)",
+  "2560x1440: Spotlight card inside work area (top=308, bottom=692, workarea y=28..1440)",
+  "2560x1440: Spotlight bottom safety margin >=8px (bottom=692, wa_bottom=1440)",
+  "2560x1600: GNOME Shell Wayland socket ready",
+  "2560x1600: harness D-Bus ready",
+  "2560x1600: monitor logical size 2560x1600",
+  "2560x1600: work area available 2560x1572 @(0,28)",
+  "2560x1600: top bar app name label visible",
+  "2560x1600: app name panel button visible x=0 y=0 w=256 h=28",
+  "2560x1600: clock button visible x=1213 y=0 w=134 h=28",
+  "2560x1600: global menu titles visible in top bar (3)",
+  "2560x1600: top bar height 28px (app button h=28.0)",
+  "2560x1600: clock centered (clock center=1280.0, screen mid=1280.0)",
+  "2560x1600: left group (4 items) clears clock (right=425, clock left=1213)",
+  "2560x1600: long app name truncated to responsive cap 240px (got 240)",
+  "2560x1600: right status area clears clock (status left=2492)",
+  "2560x1600: Spotlight card visible x=940 y=340 w=680 h=384",
+  "2560x1600: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "2560x1600: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "2560x1600: Spotlight horizontally centered (x=940, expect 940)",
+  "2560x1600: Spotlight top = 20% workarea clamped/4px (340, expect 340, preferred 340)",
+  "2560x1600: Spotlight card inside work area (top=340, bottom=724, workarea y=28..1600)",
+  "2560x1600: Spotlight bottom safety margin >=8px (bottom=724, wa_bottom=1600)",
+  "3440x1440: GNOME Shell Wayland socket ready",
+  "3440x1440: harness D-Bus ready",
+  "3440x1440: monitor logical size 3440x1440",
+  "3440x1440: work area available 3440x1412 @(0,28)",
+  "3440x1440: top bar app name label visible",
+  "3440x1440: app name panel button visible x=0 y=0 w=256 h=28",
+  "3440x1440: clock button visible x=1653 y=0 w=134 h=28",
+  "3440x1440: global menu titles visible in top bar (3)",
+  "3440x1440: top bar height 28px (app button h=28.0)",
+  "3440x1440: clock centered (clock center=1720.0, screen mid=1720.0)",
+  "3440x1440: left group (4 items) clears clock (right=425, clock left=1653)",
+  "3440x1440: long app name truncated to responsive cap 240px (got 240)",
+  "3440x1440: right status area clears clock (status left=3372)",
+  "3440x1440: Spotlight card visible x=1380 y=308 w=680 h=384",
+  "3440x1440: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "3440x1440: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "3440x1440: Spotlight horizontally centered (x=1380, expect 1380)",
+  "3440x1440: Spotlight top = 20% workarea clamped/4px (308, expect 308, preferred 308)",
+  "3440x1440: Spotlight card inside work area (top=308, bottom=692, workarea y=28..1440)",
+  "3440x1440: Spotlight bottom safety margin >=8px (bottom=692, wa_bottom=1440)",
+  "3840x2160: GNOME Shell Wayland socket ready",
+  "3840x2160: harness D-Bus ready",
+  "3840x2160: monitor logical size 3840x2160",
+  "3840x2160: work area available 3840x2132 @(0,28)",
+  "3840x2160: top bar app name label visible",
+  "3840x2160: app name panel button visible x=0 y=0 w=256 h=28",
+  "3840x2160: clock button visible x=1853 y=0 w=134 h=28",
+  "3840x2160: global menu titles visible in top bar (3)",
+  "3840x2160: top bar height 28px (app button h=28.0)",
+  "3840x2160: clock centered (clock center=1920.0, screen mid=1920.0)",
+  "3840x2160: left group (4 items) clears clock (right=425, clock left=1853)",
+  "3840x2160: long app name truncated to responsive cap 240px (got 240)",
+  "3840x2160: right status area clears clock (status left=3772)",
+  "3840x2160: Spotlight card visible x=1580 y=452 w=680 h=384",
+  "3840x2160: Spotlight shows 7 suggestion rows for max-height case (7)",
+  "3840x2160: Spotlight width = min(680, 90% workarea)=680 (got 680)",
+  "3840x2160: Spotlight horizontally centered (x=1580, expect 1580)",
+  "3840x2160: Spotlight top = 20% workarea clamped/4px (452, expect 452, preferred 452)",
+  "3840x2160: Spotlight card inside work area (top=452, bottom=836, workarea y=28..2160)",
+  "3840x2160: Spotlight bottom safety margin >=8px (bottom=836, wa_bottom=2160)"
+ ],
+ "fails": [],
+ "results": {
+  "960x540": {
+   "size": [
+    960,
+    540
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 540,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 960,
+     "height": 512
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 540
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 140.0,
+    "y": 128.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-960x540.png"
+  },
+  "1024x768": {
+   "size": [
+    1024,
+    768
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1024,
+     "height": 768,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1024,
+     "height": 740
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1024,
+     "height": 768
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 172.0,
+    "y": 176.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1024x768.png"
+  },
+  "1280x720": {
+   "size": [
+    1280,
+    720
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1280,
+     "height": 720,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1280,
+     "height": 692
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1280,
+     "height": 720
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 300.0,
+    "y": 164.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1280x720.png"
+  },
+  "1280x800": {
+   "size": [
+    1280,
+    800
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1280,
+     "height": 800,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1280,
+     "height": 772
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1280,
+     "height": 800
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 300.0,
+    "y": 180.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1280x800.png"
+  },
+  "1366x768": {
+   "size": [
+    1366,
+    768
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1366,
+     "height": 768,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1366,
+     "height": 740
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1366,
+     "height": 768
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 343.0,
+    "y": 176.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1366x768.png"
+  },
+  "1440x900": {
+   "size": [
+    1440,
+    900
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1440,
+     "height": 900,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1440,
+     "height": 872
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1440,
+     "height": 900
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 380.0,
+    "y": 200.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1440x900.png"
+  },
+  "1536x864": {
+   "size": [
+    1536,
+    864
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1536,
+     "height": 864,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1536,
+     "height": 836
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1536,
+     "height": 864
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 428.0,
+    "y": 192.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1536x864.png"
+  },
+  "1600x900": {
+   "size": [
+    1600,
+    900
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1600,
+     "height": 900,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1600,
+     "height": 872
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1600,
+     "height": 900
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 460.0,
+    "y": 200.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1600x900.png"
+  },
+  "1707x1067": {
+   "size": [
+    1707,
+    1067
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1707,
+     "height": 1067,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1707,
+     "height": 1039
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1707,
+     "height": 1067
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 513.0,
+    "y": 232.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1707x1067.png"
+  },
+  "1920x1080": {
+   "size": [
+    1920,
+    1080
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1920,
+     "height": 1080,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1920,
+     "height": 1052
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1920,
+     "height": 1080
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 620.0,
+    "y": 236.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1920x1080.png"
+  },
+  "1920x1200": {
+   "size": [
+    1920,
+    1200
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 1920,
+     "height": 1200,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 1920,
+     "height": 1172
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 1920,
+     "height": 1200
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 620.0,
+    "y": 260.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-1920x1200.png"
+  },
+  "2560x1440": {
+   "size": [
+    2560,
+    1440
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 2560,
+     "height": 1440,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 2560,
+     "height": 1412
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 2560,
+     "height": 1440
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 940.0,
+    "y": 308.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-2560x1440.png"
+  },
+  "2560x1600": {
+   "size": [
+    2560,
+    1600
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 2560,
+     "height": 1600,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 2560,
+     "height": 1572
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 2560,
+     "height": 1600
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 940.0,
+    "y": 340.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-2560x1600.png"
+  },
+  "3440x1440": {
+   "size": [
+    3440,
+    1440
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 3440,
+     "height": 1440,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 3440,
+     "height": 1412
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 3440,
+     "height": 1440
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 1380.0,
+    "y": 308.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-3440x1440.png"
+  },
+  "3840x2160": {
+   "size": [
+    3840,
+    2160
+   ],
+   "layout": {
+    "monitor": {
+     "x": 0,
+     "y": 0,
+     "width": 3840,
+     "height": 2160,
+     "index": 0
+    },
+    "workArea": {
+     "x": 0,
+     "y": 28,
+     "width": 3840,
+     "height": 2132
+    },
+    "primary": {
+     "x": 0,
+     "y": 0,
+     "width": 3840,
+     "height": 2160
+    },
+    "monitorsCount": 1
+   },
+   "rows": 7,
+   "spotlight": {
+    "x": 1580.0,
+    "y": 452.0,
+    "w": 680.0,
+    "h": 384.0
+   },
+   "screenshot": "/home/lyobin/macos-ui-work/out-display/display-3840x2160.png"
+  }
+ }
+}

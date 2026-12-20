@@ -1,0 +1,11 @@
+[Unit]
+Description=Apply macos-ui managed CSS blocks to this user's gtk-4.0/gtk.css and gtk-3.0/gtk.css
+Documentation=file:///usr/share/doc/macos-ui-defaults/README.md
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/macos-ui-user-css apply
+RemainAfterExit=yes
+
+[Install]
+WantedBy=default.target

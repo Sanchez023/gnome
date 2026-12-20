@@ -1,0 +1,12 @@
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+GNOME_KEYRING_CONTROL=/run/user/1000/keyring
+state-before=('{"windowId":2704194903,"minimized":null,"scaleX":1,"scaleY":1,"x":265,"y":131,"hasEffect":false,"progress":null}',)
+state-min-mid=('{"windowId":2704194903,"minimized":null,"scaleX":0.3488588882561272,"scaleY":0.3488588882561272,"x":92.4476089477539,"y":45.70051574707031,"hasEffect":true,"progress":0.6511411117438728}',)
+state-min-after=('{"windowId":2704194903,"minimized":null,"scaleX":1,"scaleY":1,"x":265,"y":131,"hasEffect":false,"progress":null}',)
+shot m3-12-minimize-after.png rc=0
+state-unmin-mid=('{"windowId":2704194903,"minimized":null,"scaleX":0.704364649546662,"scaleY":0.704364649546662,"x":186.65663146972656,"y":92.27176666259766,"hasEffect":true,"progress":0.295635350453338}',)
+state-unmin-after=('{"windowId":2704194903,"minimized":null,"scaleX":1,"scaleY":1,"x":265,"y":131,"hasEffect":false,"progress":null}',)
+shot m3-14-unminimize-after.png rc=0
+focusinfo=('{"appId":"window:2","appName":"menubar-test-app.py","gtkAppId":"local.macosui.MenuTest","uniqueBus":":1.50","appPath":"/local/macosui/MenuTest","menuPath":"/local/macosui/MenuTest/menus/menubar","wmClass":"menubar-test-app.py"}',)
+shot m3-20-global-menu.png rc=0
+gnome-shell-calendar-server[127049]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting

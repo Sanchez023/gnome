@@ -1,0 +1,17 @@
+== removed files ==
+PASS: removed: /usr/share/glib-2.0/schemas/99-macos-ui.gschema.override
+PASS: removed: /usr/share/macos-ui
+PASS: removed: /usr/bin/macos-ui-user-css
+PASS: removed: /usr/lib/systemd/user/macos-ui-user-css.service
+PASS: removed: /etc/systemd/user/default.target.wants/macos-ui-user-css.service
+PASS: removed: /etc/skel/.config/gtk-4.0/gtk.css
+== schema defaults restored ==
+
+PASS: schema compile clean after removal
+PASS: global button-layout restored to stock default 'appmenu:close'
+PASS: Ubuntu-session button-layout restored to ':minimize,maximize,close'
+== existing users' gtk.css cleaned ==
+PASS: no managed block: /home/lyobin/.config/gtk-4.0/gtk.css
+PASS: no managed block: /home/macosuitest/.config/gtk-4.0/gtk.css
+
+UNINSTALL VERIFY: ALL PASS

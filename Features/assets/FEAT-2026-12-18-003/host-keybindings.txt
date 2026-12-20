@@ -1,0 +1,20 @@
+== XDG_CURRENT_DESKTOP=ubuntu:GNOME ==
+switch-applications            ['<Super>Tab']
+switch-applications-backward   ['<Shift><Super>Tab']
+switch-group                   ['<Super>Above_Tab', '<Alt>Above_Tab']
+switch-group-backward          ['<Shift><Super>Above_Tab', '<Shift><Alt>Above_Tab']
+close                          ['<Alt>F4', '<Super>w']
+minimize                       ['<Super>h', '<Super>m']
+toggle-maximized               ['<Alt>F10']
+xkb-options: @as []
+enabled-extensions (lyobin explicit): ['ding@rastersoft.com', 'ubuntu-dock@ubuntu.com', 'tiling-assistant@ubuntu.com', 'snapd-search-provider@canonical.com', 'web-search-provider@ubuntu.com']
+== dock ==
+dock-position            'BOTTOM'
+dock-fixed               false
+autohide                 false
+intellihide              true
+intellihide-mode         'ALL_WINDOWS'
+custom-theme-shrink      true
+icon-size-fixed          true
+running-indicator-style  'DOTS'
+extend-height            false

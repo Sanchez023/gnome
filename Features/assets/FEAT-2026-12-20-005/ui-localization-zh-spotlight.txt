@@ -1,0 +1,879 @@
+UiActor cls='' name='uiGroup' x=0 y=0 tx=0 ty=0 w=1280 h=800 vis=true
+  Meta_WindowGroup cls='' name='' x=0 y=0 tx=0 ty=0 w=0 h=0 vis=true
+    Meta_BackgroundGroup cls='' name='' x=0 y=0 tx=0 ty=0 w=1280 h=800 vis=true
+      Meta_BackgroundActor cls='' name='' x=0 y=0 tx=0 ty=0 w=1280 h=800 vis=true
+  St_Widget cls='' name='overviewGroup' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+    Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1280 h=800 vis=false
+    OverviewActor cls='' name='overview' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+      ControlsManager cls='controls-manager' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=370 h=42 vis=true
+          St_Entry cls='search-entry' name='' x=0 y=0 tx=NaN ty=NaN w=370 h=42 vis=true hint='输入以搜索'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=5 h=24 vis=true
+            St_Label cls='hint-text' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true text='输入以搜索'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true
+            St_Icon cls='search-entry-icon' name='' x=0 y=0 tx=NaN ty=NaN w=8 h=0 vis=true
+        AppDisplay cls='' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=60 vis=false
+          St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=60 vis=true
+            St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=60 vis=true
+              St_ScrollView cls='apps-scroll-view' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=16 vis=true
+              St_Widget cls='page-navigation-hint previous' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              St_Widget cls='page-navigation-hint next' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              St_Button cls='page-navigation-arrow' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=60 vis=true
+              St_Button cls='page-navigation-arrow' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=60 vis=false
+            PageIndicators cls='page-indicators' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+        Dash cls='' name='dash' x=0 y=0 tx=NaN ty=NaN w=44 h=36 vis=true
+          St_Widget cls='dash-background' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=12 vis=true
+          St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=24 vis=true
+            St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            ShowAppsIcon cls='dash-item-container' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=24 vis=true
+              St_Button cls='show-apps' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=24 vis=true
+        SearchController cls='' name='searchController' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false
+          SearchResultsView cls='' name='searchResults' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_ScrollView cls='search-display vfade' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_ScrollBar cls='' name='' x=0 y=0 tx=NaN ty=NaN w=8 h=8 vis=true
+              St_ScrollBar cls='' name='' x=0 y=0 tx=NaN ty=NaN w=8 h=8 vis=true
+              MaxWidthBox cls='' name='searchResultsContent' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_BoxLayout cls='search-statusbox' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+              Spinner cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='search-statustext' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+            FocusTrap cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+        ThumbnailsBox cls='workspace-thumbnails' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=51 vis=false
+          St_Bin cls='workspace-thumbnail-indicator' name='' x=0 y=0 tx=NaN ty=NaN w=6 h=6 vis=true
+          St_Bin cls='placeholder' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=0 vis=true
+        WorkspacesDisplay cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+  St_Widget cls='' name='screenShieldGroup' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+    St_Widget cls='' name='lockScreenGroup' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+    St_Widget cls='' name='lockDialogGroup' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+  St_BoxLayout cls='' name='panelBox' x=0 y=0 tx=0 ty=0 w=1280 h=28 vis=true
+    Panel cls='' name='panel' x=0 y=0 tx=0 ty=0 w=1280 h=28 vis=true
+      St_BoxLayout cls='' name='panelLeft' x=0 y=0 tx=0 ty=0 w=58 h=28 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=0 ty=0 w=58 h=28 vis=true
+          AppNameIndicator cls='panel-button' name='' x=0 y=0 tx=0 ty=0 w=58 h=28 vis=true
+            St_Label cls='macos-top-bar-appname' name='' x=8 y=4 tx=8 ty=4 w=42 h=20 vis=true text='桌面'
+              Clutter_Text cls='' name='' x=8 y=0 tx=16 ty=4 w=26 h=20 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=0 ty=0 w=64 h=8 vis=false
+          ActivitiesButton cls='panel-button' name='panelActivities' x=0 y=0 tx=0 ty=0 w=64 h=8 vis=true
+            WorkspaceIndicators cls='' name='' x=0 y=0 tx=12 ty=0 w=48 h=8 vis=true
+              WorkspaceDot cls='' name='' x=0 y=0 tx=15 ty=0 w=29 h=8 vis=true
+              WorkspaceDot cls='' name='' x=0 y=0 tx=NaN ty=NaN w=8 h=8 vis=true
+      St_BoxLayout cls='' name='panelCenter' x=565 y=0 tx=565 ty=0 w=151 h=28 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=565 ty=0 w=151 h=28 vis=true
+          DateMenuButton cls='panel-button clock-display' name='' x=0 y=0 tx=565 ty=0 w=151 h=28 vis=true
+            St_BoxLayout cls='clock-display-box' name='' x=8 y=0 tx=573 ty=0 w=135 h=28 vis=true
+              St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              St_Label cls='clock' name='' x=0 y=0 tx=573 ty=0 w=135 h=28 vis=true text='12月20日 15:40'
+              MessagesIndicator cls='messages-indicator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+      St_BoxLayout cls='' name='panelRight' x=1212 y=0 tx=1212 ty=0 w=68 h=28 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=1212 ty=0 w=0 h=28 vis=true
+          ScreenRecordingIndicator cls='panel-button screen-recording-indicator' name='' x=0 y=0 tx=NaN ty=NaN w=31 h=24 vis=false
+            St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=31 h=24 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=31 h=24 vis=true text='0:00'
+              St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=1212 ty=0 w=0 h=28 vis=true
+          ScreenSharingIndicator cls='panel-button screen-sharing-indicator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+            St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=1212 ty=0 w=0 h=28 vis=true
+          DwellClickIndicator cls='panel-button' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=0 vis=false
+            St_Icon cls='system-status-icon' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=0 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=1212 ty=0 w=0 h=28 vis=true
+          ATIndicator cls='panel-button' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=0 vis=false
+            St_Icon cls='system-status-icon' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=0 vis=true
+        St_Bin cls='' name='' x=0 y=0 tx=1212 ty=0 w=0 h=28 vis=true
+          InputSourceIndicator cls='panel-button' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=24 vis=false
+            InputSourceIndicatorContainer cls='system-status-icon' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=24 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=24 vis=false text='en'
+        St_Bin cls='' name='' x=0 y=0 tx=1212 ty=0 w=68 h=28 vis=true
+          QuickSettings cls='panel-button' name='' x=0 y=0 tx=1212 ty=0 w=68 h=28 vis=true
+            St_BoxLayout cls='panel-status-indicators-box' name='' x=8 y=0 tx=1220 ty=0 w=52 h=28 vis=true
+              RemoteAccessApplet cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              InputIndicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=1220 ty=0 w=24 h=28 vis=true
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              OutputIndicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              UnsafeModeIndicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+              Indicator cls='panel-status-indicators-box power-status' name='' x=28 y=0 tx=1248 ty=0 w=24 h=28 vis=true
+  MessageTray cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+    St_Widget cls='' name='notification-container' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+  St_Label cls='dash-label' name='' x=0 y=0 tx=NaN ty=NaN w=27 h=38 vis=false text=''
+    Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+  Meta_WindowGroup cls='' name='' x=0 y=0 tx=0 ty=0 w=0 h=0 vis=true
+  St_Widget cls='' name='modalDialogGroup' x=0 y=0 tx=0 ty=0 w=0 h=0 vis=true
+    EndSessionDialog cls='' name='' x=0 y=0 tx=NaN ty=NaN w=400 h=216 vis=false
+      Lightbox cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+      St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=400 h=216 vis=true
+        St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=400 h=216 vis=true
+          Dialog cls='' name='' x=0 y=0 tx=NaN ty=NaN w=400 h=216 vis=true
+            St_BoxLayout cls='modal-dialog end-session-dialog' name='' x=0 y=0 tx=NaN ty=NaN w=400 h=216 vis=true
+              St_BoxLayout cls='modal-dialog-content-box' name='' x=0 y=0 tx=NaN ty=NaN w=290 h=162 vis=true
+              St_Widget cls='modal-dialog-button-box' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=6 vis=true
+          Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    WelcomeDialog cls='' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=462 vis=false
+      Lightbox cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+      St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=462 vis=true
+        St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=462 vis=true
+          Dialog cls='' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=462 vis=true
+            St_BoxLayout cls='modal-dialog welcome-dialog' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=462 vis=true
+              St_BoxLayout cls='modal-dialog-content-box' name='' x=0 y=0 tx=NaN ty=NaN w=304 h=360 vis=true
+              St_Widget cls='modal-dialog-button-box' name='' x=0 y=0 tx=NaN ty=NaN w=188 h=54 vis=true
+          Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+  St_BoxLayout cls='' name='keyboardBox' x=0 y=800 tx=0 ty=800 w=1280 h=0 vis=true
+  St_Widget cls='' name='screenshotUIGroup' x=0 y=0 tx=0 ty=0 w=0 h=0 vis=true
+    St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+      St_Widget cls='screenshot-ui-screen-screenshot' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+      St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+    ScreenshotUI cls='' name='screenshot-ui' x=0 y=0 tx=NaN ty=NaN w=823 h=523 vis=false
+      UIAreaSelector cls='screenshot-ui-area-selector' name='' x=0 y=0 tx=NaN ty=NaN w=823 h=523 vis=true
+        UIAreaIndicator cls='' name='' x=0 y=0 tx=NaN ty=NaN w=800 h=500 vis=true
+          St_Widget cls='screenshot-ui-area-indicator-shade' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Widget cls='screenshot-ui-area-indicator-shade' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Widget cls='screenshot-ui-area-indicator-shade' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Widget cls='screenshot-ui-area-indicator-shade' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Widget cls='screenshot-ui-area-indicator-selection' name='' x=480 y=300 tx=NaN ty=NaN w=320 h=200 vis=true
+        St_Widget cls='screenshot-ui-area-selector-handle' name='' x=480 y=300 tx=NaN ty=NaN w=24 h=24 vis=true
+        St_Widget cls='screenshot-ui-area-selector-handle' name='' x=799 y=300 tx=NaN ty=NaN w=24 h=24 vis=true
+        St_Widget cls='screenshot-ui-area-selector-handle' name='' x=480 y=499 tx=NaN ty=NaN w=24 h=24 vis=true
+        St_Widget cls='screenshot-ui-area-selector-handle' name='' x=799 y=499 tx=NaN ty=NaN w=24 h=24 vis=true
+      St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+        UIWindowSelector cls='screenshot-ui-window-selector' name='' x=0 y=0 tx=NaN ty=NaN w=1280 h=772 vis=false
+          St_Widget cls='screenshot-ui-window-selector-window-container' name='' x=0 y=0 tx=NaN ty=NaN w=1280 h=772 vis=true
+        St_Button cls='screenshot-ui-screen-selector' name='' x=0 y=0 tx=NaN ty=NaN w=4 h=4 vis=false
+      St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=314 h=128 vis=true
+        St_BoxLayout cls='screenshot-ui-panel' name='' x=0 y=0 tx=NaN ty=NaN w=314 h=128 vis=true
+          St_Widget cls='screenshot-ui-type-button-container' name='' x=0 y=0 tx=NaN ty=NaN w=276 h=48 vis=true
+            IconLabelButton cls='screenshot-ui-type-button' name='' x=0 y=0 tx=NaN ty=NaN w=84 h=48 vis=true
+              St_BoxLayout cls='icon-label-button-container' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+            IconLabelButton cls='screenshot-ui-type-button' name='' x=0 y=0 tx=NaN ty=NaN w=84 h=48 vis=true
+              St_BoxLayout cls='icon-label-button-container' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+            IconLabelButton cls='screenshot-ui-type-button' name='' x=0 y=0 tx=NaN ty=NaN w=84 h=48 vis=true
+              St_BoxLayout cls='icon-label-button-container' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+          St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=54 h=48 vis=true
+            St_BoxLayout cls='screenshot-ui-shot-cast-container' name='' x=0 y=0 tx=NaN ty=NaN w=54 h=18 vis=true
+              St_Button cls='screenshot-ui-shot-cast-button' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=12 vis=true
+              St_Button cls='screenshot-ui-shot-cast-button' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=12 vis=true
+            St_Button cls='screenshot-ui-capture-button' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=48 vis=true
+              St_Widget cls='screenshot-ui-capture-button-circle' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=40 vis=true
+              St_Button cls='screenshot-ui-show-pointer-button' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=40 vis=true
+        St_Button cls='screenshot-ui-close-button' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=48 vis=true
+          St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=90 h=38 vis=false text='选择区域'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=90 h=38 vis=false text='选择屏幕'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=90 h=38 vis=false text='选择窗口'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=58 h=38 vis=false text='截图'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=90 h=38 vis=false text='录制屏幕'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=58 h=38 vis=false text='捕获'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+      Tooltip cls='screenshot-ui-tooltip' name='' x=0 y=0 tx=NaN ty=NaN w=90 h=38 vis=false text='显示指针'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+  St_Widget cls='' name='Dummy Cursor' x=0 y=0 tx=0 ty=0 w=0 h=0 vis=true
+  Meta_WindowGroup cls='' name='' x=0 y=0 tx=0 ty=0 w=0 h=0 vis=true
+  ScreenTransition cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+  Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=1 vis=false
+  OsdWindow cls='' name='' x=0 y=0 tx=NaN ty=NaN w=38 h=26 vis=false
+    St_BoxLayout cls='osd-window' name='' x=0 y=0 tx=NaN ty=NaN w=38 h=26 vis=true
+      St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+      St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+        St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+          Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+        BarLevel cls='level' name='' x=0 y=0 tx=NaN ty=NaN w=160 h=0 vis=false
+  St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+  Clutter_Actor cls='' name='' x=331 y=201 tx=331 ty=201 w=2 h=18 vis=true
+  IbusCandidatePopup cls='candidate-popup-boxpointer' name='' x=0 y=0 tx=NaN ty=NaN w=14 h=20 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=14 h=14 vis=true
+      St_BoxLayout cls='candidate-popup-content' name='' x=0 y=0 tx=NaN ty=NaN w=14 h=14 vis=true
+        St_Label cls='candidate-popup-text' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+          Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+        St_Label cls='candidate-popup-text' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+          Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+        CandidateArea cls='vertical' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-box' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=36 vis=false
+            St_Label cls='candidate-index' name='' x=0 y=0 tx=NaN ty=NaN w=7 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Label cls='candidate-label' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='candidate-page-button-box' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=41 vis=false
+            St_Button cls='candidate-page-button candidate-page-button-previous button' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=34 vis=true
+              St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Button cls='candidate-page-button candidate-page-button-next button' name='' x=0 y=0 tx=NaN ty=NaN w=12 h=34 vis=true
+              St_Icon cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+  BoxPointer cls='popup-menu-boxpointer popup-menu panel-menu' name='' x=0 y=0 tx=NaN ty=NaN w=708 h=434 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=708 h=428 vis=true
+      St_BoxLayout cls='popup-menu-content datemenu-popover' name='' x=0 y=0 tx=NaN ty=NaN w=708 h=428 vis=true
+        St_Widget cls='' name='' x=0 y=0 tx=NaN ty=NaN w=694 h=414 vis=true
+          St_BoxLayout cls='' name='calendarArea' x=0 y=0 tx=NaN ty=NaN w=694 h=494 vis=true
+            CalendarMessageList cls='message-list' name='' x=0 y=0 tx=NaN ty=NaN w=432 h=51 vis=true
+              Placeholder cls='message-list-placeholder' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=104 h=51 vis=true
+            St_Widget cls='datemenu-calendar-column' name='' x=0 y=0 tx=NaN ty=NaN w=254 h=406 vis=true
+              TodayButton cls='datemenu-today-button' name='' x=0 y=0 tx=NaN ty=NaN w=21 h=68 vis=true
+              Calendar cls='calendar' name='' x=0 y=0 tx=NaN ty=NaN w=254 h=288 vis=true
+              St_ScrollView cls='datemenu-displays-section vfade' name='' x=0 y=0 tx=NaN ty=NaN w=138 h=130 vis=true
+  BoxPointer cls='popup-menu-boxpointer popup-menu panel-menu' name='' x=0 y=0 tx=NaN ty=NaN w=220 h=188 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=102 h=182 vis=true
+      St_BoxLayout cls='popup-menu-content' name='' x=0 y=0 tx=NaN ty=NaN w=102 h=182 vis=true
+        PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=56 h=42 vis=true
+          St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='单击'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+        PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=56 h=42 vis=true
+          St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='双击'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+        PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=56 h=42 vis=true
+          St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='拖动'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+        PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+          St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='副键点击'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+  BoxPointer cls='popup-menu-boxpointer popup-menu panel-menu' name='' x=0 y=0 tx=NaN ty=NaN w=220 h=501 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=164 h=495 vis=true
+      St_BoxLayout cls='popup-menu-content' name='' x=0 y=0 tx=NaN ty=NaN w=164 h=495 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=134 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='高对比度'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=102 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='缩放'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=134 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='大号文本'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=150 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true text='屏幕阅读器'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=134 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='屏幕键盘'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=134 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='视觉响铃'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=118 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true text='粘滞键'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=118 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true text='慢速键'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=118 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true text='回弹键'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSwitchMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=134 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='鼠标按键'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+          St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+            Switch cls='toggle-switch' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=20 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Widget cls='handle' name='' x=0 y=0 tx=NaN ty=NaN w=20 h=20 vis=true
+        PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=104 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true text='无障碍设置'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true
+  BoxPointer cls='popup-menu-boxpointer popup-menu panel-menu' name='' x=0 y=0 tx=NaN ty=NaN w=220 h=184 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=169 h=178 vis=true
+      St_BoxLayout cls='popup-menu-content' name='' x=0 y=0 tx=NaN ty=NaN w=169 h=178 vis=true
+        LayoutMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=155 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=true
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='英语（美国）'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=24 vis=true text='en'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=24 vis=true
+        PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+        St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+        PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=120 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='显示键盘布局'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='键盘设置'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+  St_Widget cls='panel-menu' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+    BoxPointer cls='popup-menu-boxpointer popup-menu' name='' x=0 y=0 tx=NaN ty=NaN w=390 h=226 vis=true
+      St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+      St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=390 h=220 vis=true
+        St_BoxLayout cls='popup-menu-content quick-settings' name='' x=0 y=0 tx=NaN ty=NaN w=390 h=220 vis=true
+          St_Widget cls='quick-settings-grid' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=182 vis=true
+            SystemItem cls='quick-settings-system-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=38 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=38 vis=true
+            OutputStreamSlider cls='quick-slider' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=28 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=28 vis=true
+            InputStreamSlider cls='quick-slider' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=28 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=28 vis=true
+            BrightnessItem cls='quick-slider' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=28 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=28 vis=true
+            NMWiredToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=77 h=48 vis=true
+            NMWirelessToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=82 h=48 vis=true
+            NMModemToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=48 vis=true
+            NMBluetoothToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=48 vis=true
+            NMVpnToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=46 h=48 vis=true
+            BluetoothToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=77 h=48 vis=true
+            PowerProfilesToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=109 h=48 vis=true
+            NightLightToggle cls='quick-toggle button' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=59 h=24 vis=true
+            DarkModeToggle cls='quick-toggle button' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=91 h=24 vis=true
+            DoNotDisturbToggle cls='quick-toggle button' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=true
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=91 h=24 vis=true
+            KeyboardBrightnessToggle cls='quick-toggle-has-menu' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=77 h=48 vis=true
+            RfkillToggle cls='quick-toggle button' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=91 h=24 vis=true
+            RotationToggle cls='quick-toggle button' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=48 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=91 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            BackgroundAppsToggle cls='quick-toggle button background-apps-quick-toggle' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=40 vis=false
+              St_BoxLayout cls='' name='' x=0 y=0 tx=NaN ty=NaN w=123 h=24 vis=true
+    Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=352 h=0 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=98 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=98 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=50 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='关机'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=56 h=42 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='挂起'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=42 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true text='重启…'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=42 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true text='关机…'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true text='登出…'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=24 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=104 h=42 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true text='切换用户…'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=80 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=82 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='声音输出'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='声音设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=82 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='声音输入'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='声音设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=76 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=76 h=62 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=50 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='亮度'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=146 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=146 h=165 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=82 h=36 vis=true
+            St_Icon cls='icon active' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='有线连接'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=120 h=42 vis=true
+            NMWiredDeviceItem cls='' name='有线' x=0 y=0 tx=NaN ty=NaN w=120 h=42 vis=true
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+              St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=120 h=42 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='有线设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=158 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=158 h=459 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=58 h=36 vis=true
+            St_Icon cls='icon active' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=40 h=24 vis=true text='Wi–Fi'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=40 h=24 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            Spinner cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=132 h=336 vis=true
+            NMWirelessDeviceItem cls='' name='2402' x=0 y=0 tx=NaN ty=NaN w=132 h=336 vis=true
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+              St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=132 h=336 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='所有网络'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=146 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=146 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='移动设备连接'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=120 h=42 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='移动宽带设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=120 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='移动宽带设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=140 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=140 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='蓝牙网络共享'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='蓝牙设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=117 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=117 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=49 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=31 h=24 vis=true text='VPN'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=31 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=91 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=67 h=24 vis=true text='VPN 设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=67 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=264 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=264 h=291 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=50 h=36 vis=true
+            St_Icon cls='icon active' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='蓝牙'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=238 h=168 vis=true
+            BluetoothDeviceItem cls='popup-menu-item bt-device-item' name='' x=0 y=0 tx=NaN ty=NaN w=123 h=42 vis=true
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=67 h=24 vis=true text='BT5.0 KB'
+              St_Label cls='device-subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='连接'
+              Spinner cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+            BluetoothDeviceItem cls='popup-menu-item bt-device-item' name='' x=0 y=0 tx=NaN ty=NaN w=163 h=42 vis=true
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=107 h=24 vis=true text='Pro Controller'
+              St_Label cls='device-subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='连接'
+              Spinner cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+            BluetoothDeviceItem cls='popup-menu-item bt-device-item' name='' x=0 y=0 tx=NaN ty=NaN w=238 h=42 vis=true
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=182 h=24 vis=true text='Xbox Wireless Controller'
+              St_Label cls='device-subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='连接'
+              Spinner cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+            BluetoothDeviceItem cls='popup-menu-item bt-device-item' name='' x=0 y=0 tx=NaN ty=NaN w=184 h=42 vis=true
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=128 h=24 vis=true text='Xiaoxin Mplus 5.0'
+              St_Label cls='device-subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='连接'
+              Spinner cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+          PopupMenuItem cls='popup-menu-item popup-inactive-menu-item bt-menu-placeholder' name='' x=0 y=0 tx=NaN ty=NaN w=330 h=94 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=192 h=24 vis=true text='没有可连接或已连接的设备'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=192 h=24 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='蓝牙设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=249 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=82 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='性能模式'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=126 vis=true
+            PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=42 vis=true
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='性能'
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=true
+            PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=42 vis=true
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='平衡'
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=true
+            PopupImageMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=72 h=42 vis=true
+              St_Icon cls='popup-menu-icon' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='节电'
+              St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='电源设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=50 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=50 h=44 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=19 h=60 vis=false
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          SliderItem cls='popup-menu-item popup-inactive-menu-item keyboard-brightness-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=18 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            Slider cls='slider' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          DiscreteItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=48 h=82 vis=false
+            St_BoxLayout cls='keyboard-brightness-level' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=64 vis=true
+              St_Button cls='icon-button' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=40 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=24 vis=true text='关'
+            St_BoxLayout cls='keyboard-brightness-level' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=64 vis=false
+              St_Button cls='icon-button' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=40 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=24 vis=true text='低'
+            St_BoxLayout cls='keyboard-brightness-level' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=64 vis=false
+              St_Button cls='icon-button' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=40 vis=true
+              St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=24 vis=true text='高'
+      St_Widget cls='quick-toggle-menu-container' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=0 vis=false
+        St_BoxLayout cls='quick-toggle-menu' name='' x=0 y=0 tx=NaN ty=NaN w=114 h=123 vis=true
+          St_Widget cls='header' name='' x=0 y=0 tx=NaN ty=NaN w=82 h=36 vis=true
+            St_Icon cls='icon' name='' x=0 y=0 tx=NaN ty=NaN w=18 h=18 vis=true
+            St_Label cls='title' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='后台应用'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+            Clutter_Actor cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+            St_Label cls='subtitle' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          PopupMenuItem cls='popup-menu-item popup-inactive-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=200 h=42 vis=false
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=24 vis=true text='已知的无窗口运行的应用'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=176 h=24 vis=true
+          St_BoxLayout cls='popup-menu-section' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+          PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+            St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+          PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=88 h=42 vis=true
+            St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+            St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true text='应用设置'
+              Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=64 h=24 vis=true
+  BoxPointer cls='popup-menu-boxpointer popup-menu' name='' x=0 y=0 tx=NaN ty=NaN w=220 h=104 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=70 h=98 vis=true
+      St_BoxLayout cls='popup-menu-content' name='' x=0 y=0 tx=NaN ty=NaN w=70 h=98 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=56 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='复制'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=56 h=42 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true text='粘贴'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=32 h=24 vis=true
+  BoxPointer cls='popup-menu-boxpointer popup-menu background-menu' name='' x=0 y=0 tx=NaN ty=NaN w=220 h=156 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=113 h=156 vis=true
+      St_BoxLayout cls='popup-menu-content' name='' x=0 y=0 tx=NaN ty=NaN w=113 h=156 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=99 h=41 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=75 h=23 vis=true text='更换壁纸…'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=75 h=23 vis=true
+        PopupSeparatorMenuItem cls='popup-menu-item popup-inactive-menu-item popup-separator-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=24 h=19 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=false text=''
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=1 h=24 vis=true
+          St_Widget cls='popup-separator-menu-item-separator' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=1 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=84 h=41 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=23 vis=true text='显示设置'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=23 vis=true
+        PopupMenuItem cls='popup-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=54 h=41 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=30 h=23 vis=true text='设置'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=30 h=23 vis=true
+  St_Widget cls='macos-spotlight-overlay macos-spotlight-light' name='' x=0 y=0 tx=0 ty=0 w=1280 h=800 vis=true
+    St_BoxLayout cls='macos-spotlight-container' name='' x=300 y=180 tx=300 ty=180 w=680 h=227 vis=true
+      St_Entry cls='macos-spotlight-entry' name='' x=13 y=13 tx=313 ty=193 w=654 h=44 vis=true hint='搜索应用、设置和计算器…'
+        Clutter_Text cls='' name='' x=13 y=11 tx=326 ty=204 w=628 h=22 vis=true
+        St_Label cls='hint-text' name='' x=15 y=9 tx=328 ty=202 w=216 h=27 vis=true text='搜索应用、设置和计算器…'
+          Clutter_Text cls='' name='' x=0 y=0 tx=328 ty=202 w=216 h=27 vis=true
+      St_Label cls='macos-spotlight-section-title' name='' x=13 y=65 tx=313 ty=245 w=42 h=23 vis=true text='建议'
+        Clutter_Text cls='' name='' x=10 y=4 tx=323 ty=249 w=22 h=17 vis=true
+      St_BoxLayout cls='macos-spotlight-results' name='' x=13 y=96 tx=313 ty=276 w=654 h=118 vis=true
+        St_Button cls='macos-spotlight-row' name='' x=0 y=0 tx=313 ty=276 w=654 h=38 vis=true
+          St_BoxLayout cls='macos-spotlight-row-content' name='' x=10 y=7 tx=323 ty=283 w=634 h=24 vis=true
+            St_Icon cls='' name='' x=0 y=0 tx=323 ty=283 w=24 h=24 vis=true
+              Clutter_Actor cls='' name='' x=0 y=0 tx=323 ty=283 w=24 h=24 vis=true
+            St_Label cls='macos-spotlight-row-title' name='' x=34 y=1 tx=357 ty=284 w=600 h=22 vis=true text='文件'
+              Clutter_Text cls='' name='' x=0 y=0 tx=357 ty=284 w=600 h=22 vis=true
+        St_Button cls='macos-spotlight-row' name='' x=0 y=40 tx=313 ty=316 w=654 h=38 vis=true
+          St_BoxLayout cls='macos-spotlight-row-content' name='' x=10 y=7 tx=323 ty=323 w=634 h=24 vis=true
+            St_Icon cls='' name='' x=0 y=0 tx=323 ty=323 w=24 h=24 vis=true
+              Clutter_Actor cls='' name='' x=0 y=0 tx=323 ty=323 w=24 h=24 vis=true
+            St_Label cls='macos-spotlight-row-title' name='' x=34 y=1 tx=357 ty=324 w=600 h=22 vis=true text='计算器'
+              Clutter_Text cls='' name='' x=0 y=0 tx=357 ty=324 w=600 h=22 vis=true
+        St_Button cls='macos-spotlight-row' name='' x=0 y=80 tx=313 ty=356 w=654 h=38 vis=true
+          St_BoxLayout cls='macos-spotlight-row-content' name='' x=10 y=7 tx=323 ty=363 w=634 h=24 vis=true
+            St_Icon cls='' name='' x=0 y=0 tx=323 ty=363 w=24 h=24 vis=true
+              Clutter_Actor cls='' name='' x=0 y=0 tx=323 ty=363 w=24 h=24 vis=true
+            St_Label cls='macos-spotlight-row-title' name='' x=34 y=1 tx=357 ty=364 w=600 h=22 vis=true text='文本编辑器'
+              Clutter_Text cls='' name='' x=0 y=0 tx=357 ty=364 w=600 h=22 vis=true
+      St_Label cls='macos-spotlight-status' name='' x=0 y=0 tx=NaN ty=NaN w=84 h=22 vis=false text='无匹配结果'
+        Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=60 h=18 vis=true
+  BoxPointer cls='popup-menu-boxpointer popup-menu panel-menu macos-top-bar-appmenu' name='' x=0 y=0 tx=NaN ty=NaN w=220 h=82 vis=false
+    St_DrawingArea cls='' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=true
+    St_Bin cls='' name='' x=0 y=0 tx=NaN ty=NaN w=138 h=50 vis=true
+      St_BoxLayout cls='popup-menu-content' name='' x=0 y=0 tx=NaN ty=NaN w=138 h=50 vis=true
+        PopupMenuItem cls='popup-menu-item popup-inactive-menu-item' name='' x=0 y=0 tx=NaN ty=NaN w=116 h=28 vis=true
+          St_Icon cls='popup-menu-ornament' name='' x=0 y=0 tx=NaN ty=NaN w=16 h=0 vis=false
+          St_Label cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true text='没有活动窗口'
+            Clutter_Text cls='' name='' x=0 y=0 tx=NaN ty=NaN w=96 h=24 vis=true
+  Lightbox cls='lightbox' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false
+  Lightbox cls='lightbox' name='' x=0 y=0 tx=NaN ty=NaN w=0 h=0 vis=false

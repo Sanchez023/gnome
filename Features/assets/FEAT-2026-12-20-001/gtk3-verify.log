@@ -1,0 +1,22 @@
+PASS: light rest close dot present (#FF5F57)
+PASS: light rest close dot is ~12px (bbox 10x10)
+PASS: light rest minimize dot present (#FEBC2E)
+PASS: light rest minimize dot is ~12px (bbox 10x10)
+PASS: light rest maximize dot present (#28C840)
+PASS: light rest maximize dot is ~12px (bbox 10x10)
+PASS: left-to-right order close<minimize<maximize (centers [452.5, 492.5, 532.5])
+PASS: three dots share one titlebar row
+PASS: glyphs hidden at rest (dark pixels {'close': 0, 'minimize': 0, 'maximize': 0})
+PASS: hover close dot reaches #F2524A
+PASS: hovered dot stays at same position
+PASS: hovered close shows a dark glyph (16 dark pixels)
+PASS: non-hovered minimize keeps rest color
+PASS: non-hovered maximize keeps rest color
+PASS: pressed maximize reaches #1B9A2E
+PASS: pressed maximize shows glyph (28 dark pixels)
+PASS: focused small window has 3 full-color dots (found ['close', 'maximize', 'minimize'])
+PASS: backdrop big window has 3 dimmed (55%) dots (found ['backdrop_close', 'backdrop_maximize', 'backdrop_minimize'])
+PASS: focus and backdrop dot groups come from different windows
+PASS: dark theme shows 3 rest dots (found ['close', 'maximize', 'minimize'])
+PASS: dark theme glyphs hidden at rest (dark pixels {'close': 0, 'minimize': 0, 'maximize': 0})
+GTK3 TRAFFIC VERIFY: 21 passed, 0 failed

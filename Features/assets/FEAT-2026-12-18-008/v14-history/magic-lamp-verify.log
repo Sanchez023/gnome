@@ -1,0 +1,141 @@
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.0' (uid=1000 pid=337372 comm="gsettings set org.gnome.shell enabled-extensions [" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+fusermount3: failed to access mountpoint /run/user/1000/gvfs: Permission denied
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.8' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[337469]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337469]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Sources5' requested by ':1.14' (uid=1000 pid=337492 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.15' (uid=1000 pid=337505 comm="/usr/libexec/evolution-source-registry" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Calendar8' requested by ':1.14' (uid=1000 pid=337492 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+goa-daemon-Message: 12:18:19.974: goa-daemon version 3.58.0 starting
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.19' (uid=1000 pid=337516 comm="/usr/libexec/goa-daemon" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.Identity'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.18' (uid=1000 pid=337545 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.evolution.dataserver.AddressBook10' requested by ':1.18' (uid=1000 pid=337545 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.12' (uid=1000 pid=337476 comm="/usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.S" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.24' (uid=1000 pid=337604 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.24' (uid=1000 pid=337604 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.GPhoto2VolumeMonitor' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.AfcVolumeMonitor' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.29' (uid=1000 pid=337538 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gtk.vfs.GoaVolumeMonitor' requested by ':1.6' (uid=1000 pid=337405 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.26' (uid=1000 pid=337624 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.24' (uid=1000 pid=337604 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Activating service name='org.freedesktop.secrets' requested by ':1.24' (uid=1000 pid=337604 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+** Message: 12:18:20.317: couldn't access control socket: /run/user/1000/keyring/control: No such file or directory
+discover_other_daemon: 0dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.secrets'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+dbus-daemon[337370]: [session uid=1000 pid=337370 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+== mode: genie ==
+PASS: genie baseline scaleX (scaleX=1)
+PASS: genie baseline scaleY (scaleY=1)
+PASS: genie baseline opacity (opacity=255)
+PASS: genie baseline hasEffect (hasEffect=False)
+PASS: genie minimize hasEffect=true (hasEffect=True)
+PASS: genie minimize effectKind (effectKind='genie')
+PASS: genie minimize progress (progress=0.42688493416296147)
+PASS: genie minimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: genie minimize done hasEffect (hasEffect=False)
+PASS: genie minimize done scaleX (scaleX=1)
+PASS: genie minimize done opacity (opacity=255)
+PASS: genie unminimize hasEffect=true (hasEffect=True)
+PASS: genie unminimize effectKind (effectKind='genie')
+PASS: genie unminimize progress (progress=0.39001971228343224)
+PASS: genie unminimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: genie unminimize done hasEffect (hasEffect=False)
+PASS: genie unminimize done scaleX (scaleX=1)
+PASS: genie unminimize done opacity (opacity=255)
+== mode: scale ==
+PASS: scale baseline scaleX (scaleX=1)
+PASS: scale baseline scaleY (scaleY=1)
+PASS: scale baseline opacity (opacity=255)
+PASS: scale baseline hasEffect (hasEffect=False)
+PASS: scale minimize hasEffect=false (hasEffect=False)
+PASS: scale minimize mid scaleX (scaleX=0.5179435895893048)
+PASS: scale minimize mid opacity (opacity=124)
+PASS: scale minimize done hasEffect (hasEffect=False)
+PASS: scale minimize done scaleX (scaleX=1)
+PASS: scale minimize done opacity (opacity=255)
+PASS: scale unminimize hasEffect=false (hasEffect=False)
+PASS: scale unminimize mid scaleX (scaleX=0.7626630547947408)
+PASS: scale unminimize mid opacity (opacity=190)
+PASS: scale unminimize done hasEffect (hasEffect=False)
+PASS: scale unminimize done scaleX (scaleX=1)
+PASS: scale unminimize done opacity (opacity=255)
+== mode: suck ==
+PASS: suck baseline scaleX (scaleX=1)
+PASS: suck baseline scaleY (scaleY=1)
+PASS: suck baseline opacity (opacity=255)
+PASS: suck baseline hasEffect (hasEffect=False)
+PASS: suck minimize hasEffect=true (hasEffect=True)
+PASS: suck minimize effectKind (effectKind='suck')
+PASS: suck minimize progress (progress=0.4104760795458626)
+PASS: suck minimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: suck minimize done hasEffect (hasEffect=False)
+PASS: suck minimize done scaleX (scaleX=1)
+PASS: suck minimize done opacity (opacity=255)
+PASS: suck unminimize hasEffect=true (hasEffect=True)
+PASS: suck unminimize effectKind (effectKind='suck')
+PASS: suck unminimize progress (progress=0.4167856427632688)
+PASS: suck unminimize shader class (effectClass='Clutter_ShaderEffect')
+PASS: suck unminimize done hasEffect (hasEffect=False)
+PASS: suck unminimize done scaleX (scaleX=1)
+PASS: suck unminimize done opacity (opacity=255)
+== reduced-motion bypass ==
+PASS: genie reduced-motion hasEffect=false (hasEffect=False)
+PASS: genie reduced-motion scaleX (scaleX=1)
+PASS: genie reduced-motion opacity (opacity=255)
+PASS: genie reduced-motion unmin hasEffect=false (hasEffect=False)
+PASS: genie reduced-motion unmin scaleX (scaleX=1)
+PASS: scale reduced-motion hasEffect=false (hasEffect=False)
+PASS: scale reduced-motion scaleX (scaleX=1)
+PASS: scale reduced-motion opacity (opacity=255)
+PASS: scale reduced-motion unmin hasEffect=false (hasEffect=False)
+PASS: scale reduced-motion unmin scaleX (scaleX=1)
+PASS: suck reduced-motion hasEffect=false (hasEffect=False)
+PASS: suck reduced-motion scaleX (scaleX=1)
+PASS: suck reduced-motion opacity (opacity=255)
+PASS: suck reduced-motion unmin hasEffect=false (hasEffect=False)
+PASS: suck reduced-motion unmin scaleX (scaleX=1)
+== animations disabled bypass ==
+PASS: genie enable-animations=false hasEffect=false (hasEffect=False)
+PASS: genie enable-animations=false scaleX (scaleX=1)
+Gdk-Message: 12:18:39.464: Lost connection to Wayland compositor.
+Gdk-Message: 12:18:39.464: Lost connection to Wayland compositor.
+Gdk-Message: 12:18:39.464: Error reading events from display: Broken pipe
+MAGIC-LAMP SUMMARY: 69 passed, 0 failed
+MAGIC-LAMP VERIFY: ALL PASS
+A connection to the bus can't be made
+gnome-shell-calendar-server[337492]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting
+
+(evolution-calendar-factory:337545): libedbus-private-WARNING **: 12:18:39.827: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+
+(evolution-addressbook-factory:337590): libedbus-private-WARNING **: 12:18:39.827: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)

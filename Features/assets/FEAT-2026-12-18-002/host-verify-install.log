@@ -1,0 +1,39 @@
+
+== environment ==
+NAME=Ubuntu VERSION_ID=26.04
+PASS: Ubuntu 26.04
+gnome-shell: GNOME Shell 50.1
+== package files ==
+PASS: exists: /usr/share/glib-2.0/schemas/99-macos-ui.gschema.override
+PASS: exists: /usr/share/macos-ui/css/macos-ui-tokens.css
+PASS: exists: /usr/bin/macos-ui-user-css
+PASS: exists: /usr/lib/systemd/user/macos-ui-user-css.service
+PASS: exists: /etc/systemd/user/default.target.wants/macos-ui-user-css.service
+PASS: exists: /etc/skel/.config/gtk-4.0/gtk.css
+PASS: user-css script executable
+== schema ==
+PASS: glib-compile-schemas --strict
+PASS: button-layout default = 'close,minimize,maximize:'
+PASS: button-layout under XDG_CURRENT_DESKTOP=ubuntu:GNOME
+PASS: override does not touch a11y schemas
+== skel ==
+PASS: /etc/skel gtk.css has exactly one managed block
+PASS: skel contains tokens CSS
+== user css unit test ==
+PASS: fresh apply writes exactly one managed block
+PASS: traffic-light CSS payload present
+PASS: end marker present
+PASS: second apply is byte-identical
+PASS: existing content + double apply keeps single block
+PASS: user content preserved
+PASS: user content stays before managed block
+PASS: remove strips block and keeps user content
+PASS: remove deletes file that only held the managed block
+PASS: status returns 0 when block present
+PASS: status returns non-zero when absent
+PASS: missing payload triggers cleanup, no crash
+
+ALL PASS
+PASS: verify-user-css.sh
+
+INSTALL VERIFY: ALL PASS

@@ -1,0 +1,17 @@
+== live RDP verification after installing macos-ui-shell 0.10.0 + relogin ==
+date: 2026-12-20T15:33:21+08:00
+host: lyobin-MS-7D76
+package: macos-ui-shell 0.10.0 (installed)
+gnome-shell:   96253 /usr/bin/gnome-shell --mode=ubuntu
+enabled-extensions: ['ding@rastersoft.com', 'ubuntu-dock@ubuntu.com', 'tiling-assistant@ubuntu.com', 'snapd-search-provider@canonical.com', 'web-search-provider@ubuntu.com', 'macos-top-bar@macos-ui.local', 'macos-spotlight@macos-ui.local', 'macos-magic-lamp@macos-ui.local', 'macos-global-menu@macos-ui.local', 'macos-gestures@macos-ui.local', 'macos-motion@macos-ui.local']
+gsettings enable-animations: true
+gsettings reduced-motion: 'no-preference'
+motion restore-animations: true
+Introspect.AnimationsEnabled: (<true>,)
+state macos-motion:  'state': <1.0>  'error': <''> 
+state macos-global-menu:  'state': <1.0>  'error': <''> 
+state macos-spotlight:  'state': <1.0>  'error': <''> 
+state macos-magic-lamp:  'state': <1.0>  'error': <''> 
+state macos-top-bar:  'state': <1.0>  'error': <''> 
+== errors in current Shell session journal ==
+(end)

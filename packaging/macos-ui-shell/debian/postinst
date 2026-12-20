@@ -1,0 +1,21 @@
+#!/bin/sh
+# postinst for macos-ui-shell: recompile GSettings schemas so the default
+# enabled-extensions list takes effect for new sessions.
+set -e
+
+if [ "$1" = "configure" ]; then
+  if command -v glib-compile-schemas >/dev/null 2>&1 && [ -d /usr/share/glib-2.0/schemas ]; then
+    if ! glib-compile-schemas /usr/share/glib-2.0/schemas; then
+      echo "macos-ui-shell: error: glib-compile-schemas failed for /usr/share/glib-2.0/schemas" >&2
+      exit 1
+    fi
+  fi
+  if command -v dconf >/dev/null 2>&1; then
+    if ! dconf update; then
+      echo "macos-ui-shell: error: dconf update failed" >&2
+      exit 1
+    fi
+  fi
+fi
+
+exit 0

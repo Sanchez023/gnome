@@ -1,0 +1,152 @@
+#!/bin/sh
+# prerm for macos-ui-defaults: on removal, strip the managed CSS block from
+# every human user's gtk-4.0/gtk.css and gtk-3.0/gtk.css (content outside each
+# block is kept).
+#
+# XDG_CONFIG_HOME handling: the package installs into ~/.config, but a user may
+# relocate their config root. We probe the user's environment via runuser and
+# inspect ~/.config/environment.d/*.conf, then clean both the default
+# ~/.config location and any detected custom location. Only files carrying a
+# valid managed-block marker are modified (the helper verifies markers first).
+# Limitation: a custom XDG_CONFIG_HOME exported only from an interactive shell
+# rc file cannot be discovered from a package maintainer script; the default
+# ~/.config location is still cleaned.
+set -e
+
+NL='
+'
+CR=$(printf '\r')
+
+is_valid_config_home() {
+  iv_path="$1"
+  case "$iv_path" in
+    /*) ;;
+    *) return 1 ;;
+  esac
+  case "$iv_path" in
+    *"$NL"*|*"$CR"*) return 1 ;;
+  esac
+  case "/$iv_path/" in
+    */../*) return 1 ;;
+  esac
+  return 0
+}
+
+# Normalize a raw XDG_CONFIG_HOME value (strip quotes, expand ~ or $HOME).
+normalize_config_home() {
+  nc_raw="$1"
+  nc_home="$2"
+  case "$nc_raw" in
+    \"*\") nc_raw=${nc_raw#\"}; nc_raw=${nc_raw%\"} ;;
+    \'*\') nc_raw=${nc_raw#\'}; nc_raw=${nc_raw%\'} ;;
+  esac
+  case "$nc_raw" in
+    '~') nc_raw="$nc_home" ;;
+    '~/'*) nc_raw="$nc_home/${nc_raw#\~/}" ;;
+    '$HOME') nc_raw="$nc_home" ;;
+    '$HOME/'*) nc_raw="$nc_home/${nc_raw#\$HOME/}" ;;
+    '${HOME}') nc_raw="$nc_home" ;;
+    '${HOME}/'*) nc_raw="$nc_home/${nc_raw#\$\{HOME\}/}" ;;
+  esac
+  is_valid_config_home "$nc_raw" || return 1
+  while [ "$nc_raw" != "/" ] && [ "${nc_raw%/}" != "$nc_raw" ]; do
+    nc_raw=${nc_raw%/}
+  done
+  printf '%s\n' "$nc_raw"
+}
+
+# Read the last XDG_CONFIG_HOME assignment from ~/.config/environment.d/*.conf.
+read_environ_d_xdg() {
+  re_home="$1"
+  [ -d "$re_home/.config/environment.d" ] || return 0
+  re_found=""
+  for re_file in "$re_home/.config/environment.d"/*.conf; do
+    [ -f "$re_file" ] && [ -r "$re_file" ] || continue
+    re_raw=$(awk '
+      { sub(/\r$/, "") }
+      /^[[:space:]]*XDG_CONFIG_HOME[[:space:]]*=/ {
+        line = $0
+        sub(/^[[:space:]]*XDG_CONFIG_HOME[[:space:]]*=[[:space:]]*/, "", line)
+        sub(/[[:space:]]+$/, "", line)
+        val = line
+      }
+      END { if (val != "") print val }
+    ' "$re_file") || continue
+    [ -n "$re_raw" ] || continue
+    if re_norm=$(normalize_config_home "$re_raw" "$re_home"); then
+      re_found="$re_norm"
+    fi
+  done
+  if [ -n "$re_found" ]; then
+    printf '%s\n' "$re_found"
+  fi
+  return 0
+}
+
+# Return a validated custom XDG_CONFIG_HOME for the user, or nothing.
+probe_user_xdg_config_home() {
+  pu_name="$1"
+  pu_home="$2"
+  pu_raw=$(runuser -u "$pu_name" -- env HOME="$pu_home" \
+    sh -c 'printf "%s" "${XDG_CONFIG_HOME:-}"' 2>/dev/null) || pu_raw=""
+  if [ -n "$pu_raw" ]; then
+    if pu_norm=$(normalize_config_home "$pu_raw" "$pu_home"); then
+      printf '%s\n' "$pu_norm"
+      return 0
+    fi
+  fi
+  pu_envd=$(read_environ_d_xdg "$pu_home") || pu_envd=""
+  if [ -n "$pu_envd" ]; then
+    printf '%s\n' "$pu_envd"
+  fi
+  return 0
+}
+
+process_config_dir() {
+  pcd_name="$1"
+  pcd_home="$2"
+  pcd_cfg="$3"
+  pcd_has=0
+  for pcd_gtk in gtk-4.0 gtk-3.0; do
+    pcd_css="$pcd_cfg/$pcd_gtk/gtk.css"
+    if [ -f "$pcd_css" ] || [ -L "$pcd_css" ]; then
+      pcd_has=1
+      break
+    fi
+  done
+  [ "$pcd_has" -eq 1 ] || return 0
+  if ! runuser -u "$pcd_name" -- env HOME="$pcd_home" XDG_CONFIG_HOME="$pcd_cfg" \
+      /usr/bin/macos-ui-user-css remove; then
+    echo "macos-ui-defaults: warning: failed to clean managed CSS blocks for $pcd_name under $pcd_cfg" >&2
+  fi
+  return 0
+}
+
+cleanup_user_css() {
+  [ -x /usr/bin/macos-ui-user-css ] || return 0
+  [ "$(id -u)" = "0" ] || return 0
+  command -v runuser >/dev/null 2>&1 || return 0
+  command -v getent >/dev/null 2>&1 || return 0
+  getent passwd | while IFS=: read -r name _pass uid gid _gecos home shell; do
+    case "$uid" in
+      ''|*[!0-9]*) continue ;;
+    esac
+    [ "$uid" -gt 0 ] || continue
+    [ -d "$home" ] || continue
+    case "$shell" in
+      */nologin|*/false|'') continue ;;
+    esac
+    cu_custom=$(probe_user_xdg_config_home "$name" "$home") || cu_custom=""
+    process_config_dir "$name" "$home" "$home/.config"
+    if [ -n "$cu_custom" ] && [ "$cu_custom" != "$home/.config" ]; then
+      process_config_dir "$name" "$home" "$cu_custom"
+    fi
+  done
+  return 0
+}
+
+if [ "$1" = "remove" ]; then
+  cleanup_user_css
+fi
+
+exit 0

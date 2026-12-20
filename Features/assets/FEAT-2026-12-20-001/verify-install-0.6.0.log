@@ -1,0 +1,89 @@
+== environment ==
+NAME=Ubuntu VERSION_ID=26.04
+PASS: Ubuntu 26.04
+gnome-shell: GNOME Shell 50.1
+== package files ==
+PASS: exists: /usr/share/glib-2.0/schemas/99-macos-ui.gschema.override
+PASS: exists: /usr/share/macos-ui/css/macos-ui-tokens.css
+PASS: exists: /usr/share/macos-ui/css/macos-ui-tokens-gtk3.css
+PASS: exists: /usr/bin/macos-ui-user-css
+PASS: exists: /usr/lib/systemd/user/macos-ui-user-css.service
+PASS: exists: /etc/systemd/user/default.target.wants/macos-ui-user-css.service
+PASS: exists: /etc/skel/.config/gtk-4.0/gtk.css
+PASS: exists: /etc/skel/.config/gtk-3.0/gtk.css
+PASS: user-css script executable
+== schema ==
+PASS: glib-compile-schemas --strict
+PASS: button-layout default = 'close,minimize,maximize:'
+PASS: button-layout under XDG_CURRENT_DESKTOP=ubuntu:GNOME
+PASS: override does not touch a11y schemas
+== skel ==
+PASS: /etc/skel/.config/gtk-4.0/gtk.css has exactly one managed block
+PASS: /etc/skel/.config/gtk-4.0/gtk.css contains traffic-light tokens
+PASS: /etc/skel/.config/gtk-3.0/gtk.css has exactly one managed block
+PASS: /etc/skel/.config/gtk-3.0/gtk.css contains traffic-light tokens
+== user css unit test ==
+PASS: fresh apply creates gtk-4.0/gtk.css
+PASS: fresh apply creates gtk-3.0/gtk.css
+PASS: gtk-4.0 has exactly one managed block
+PASS: gtk-3.0 has exactly one managed block
+PASS: GTK4 payload (traffic-light color) present
+PASS: GTK3 payload (titlebutton + traffic-light color) present
+PASS: end markers present in both targets
+PASS: status exits 0 when both targets present
+PASS: status lists gtk-4.0 and gtk-3.0 present
+PASS: second apply is byte-identical for both targets
+PASS: existing content + double apply keeps one block per target
+PASS: user content preserved in both targets
+PASS: user content stays before managed blocks
+PASS: remove strips blocks and keeps user content in both targets
+PASS: status returns non-zero when both absent
+PASS: remove deletes files containing only the managed block
+PASS: remove is a no-op when a target is absent
+PASS: apply gtk-3.0 touches only gtk-3.0
+PASS: status gtk-3.0 present exits 0
+PASS: status partial deployment returns non-zero
+PASS: remove gtk-3.0 leaves other target absent
+PASS: missing GTK3 payload cleans only gtk-3.0 and keeps gtk-4.0
+PASS: apply fails on malformed (unterminated) block
+PASS: malformed file left byte-identical after apply
+PASS: remove fails on malformed block
+PASS: malformed file left byte-identical after remove
+PASS: status reports malformed target
+PASS: stray END rejected
+PASS: duplicate blocks rejected
+PASS: legacy MACOS_UI_CSS_SRC alias still works for GTK4
+PASS: unknown target exits 2
+PASS: bad command exits 2
+
+ALL PASS
+PASS: verify-user-css.sh
+== M2: macOS-style shortcuts (FEAT-2026-12-18-003) ==
+PASS: close includes <Super>w (['<Alt>F4', '<Super>w'])
+PASS: close keeps <Alt>F4
+PASS: minimize includes <Super>h (['<Super>h'])
+PASS: minimize does not claim <Super>m
+PASS: ubuntu close includes <Super>w
+PASS: ubuntu minimize includes <Super>h
+PASS: ubuntu minimize does not claim <Super>m
+PASS: keyd example installed (not enabled)
+== M3: input-source switching keeps GNOME native Super+Space (FEAT-2026-12-18-006) ==
+PASS: switch-input-source uses native <Super>space (['<Super>space', 'XF86Keyboard'])
+PASS: switch-input-source keeps XF86Keyboard
+PASS: Ctrl+space freed from input-source switching
+PASS: switch-input-source-backward uses native Shift+Super+space (['<Shift><Super>space', '<Shift>XF86Keyboard'])
+PASS: switch-input-source-backward keeps Shift
+PASS: Shift+Ctrl+space freed from input-source switching
+== M2: bottom dock defaults (FEAT-2026-12-18-004) ==
+PASS: dock dock-position = 'BOTTOM'
+PASS: dock dock-fixed = false
+PASS: dock autohide = false
+PASS: dock intellihide = true
+PASS: dock intellihide-mode = 'ALL_WINDOWS'
+PASS: dock custom-theme-shrink = true
+PASS: dock icon-size-fixed = true
+PASS: dock running-indicator-style = 'DOTS'
+PASS: dock extend-height = false
+PASS: dock dash-max-icon-size = 48
+
+INSTALL VERIFY: ALL PASS

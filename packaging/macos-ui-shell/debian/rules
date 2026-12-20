@@ -1,0 +1,58 @@
+#!/usr/bin/make -f
+export DH_VERBOSE = 1
+
+PKGDIR = debian/macos-ui-shell
+EXTDIR = $(PKGDIR)/usr/share/gnome-shell/extensions
+SCHEMADIR = $(PKGDIR)/usr/share/glib-2.0/schemas
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	@true
+
+override_dh_auto_build:
+	@true
+
+override_dh_auto_test:
+	@true
+
+override_dh_auto_install:
+	install -d \
+	  $(EXTDIR)/macos-top-bar@macos-ui.local \
+	  $(EXTDIR)/macos-spotlight@macos-ui.local \
+	  $(EXTDIR)/macos-magic-lamp@macos-ui.local \
+	  $(EXTDIR)/macos-global-menu@macos-ui.local \
+	  $(EXTDIR)/macos-gestures@macos-ui.local \
+	  $(EXTDIR)/macos-motion@macos-ui.local \
+	  $(SCHEMADIR)
+	install -m 0644 src/extensions/macos-top-bar@macos-ui.local/metadata.json $(EXTDIR)/macos-top-bar@macos-ui.local/
+	install -m 0644 src/extensions/macos-top-bar@macos-ui.local/extension.js $(EXTDIR)/macos-top-bar@macos-ui.local/
+	install -m 0644 src/extensions/macos-top-bar@macos-ui.local/stylesheet.css $(EXTDIR)/macos-top-bar@macos-ui.local/
+	install -m 0644 src/extensions/macos-spotlight@macos-ui.local/metadata.json $(EXTDIR)/macos-spotlight@macos-ui.local/
+	install -m 0644 src/extensions/macos-spotlight@macos-ui.local/extension.js $(EXTDIR)/macos-spotlight@macos-ui.local/
+	install -m 0644 src/extensions/macos-spotlight@macos-ui.local/stylesheet.css $(EXTDIR)/macos-spotlight@macos-ui.local/
+	install -m 0644 src/extensions/macos-magic-lamp@macos-ui.local/metadata.json $(EXTDIR)/macos-magic-lamp@macos-ui.local/
+	install -m 0644 src/extensions/macos-magic-lamp@macos-ui.local/extension.js $(EXTDIR)/macos-magic-lamp@macos-ui.local/
+	install -m 0644 src/extensions/macos-magic-lamp@macos-ui.local/stylesheet.css $(EXTDIR)/macos-magic-lamp@macos-ui.local/
+	install -m 0644 src/extensions/macos-global-menu@macos-ui.local/metadata.json $(EXTDIR)/macos-global-menu@macos-ui.local/
+	install -m 0644 src/extensions/macos-global-menu@macos-ui.local/extension.js $(EXTDIR)/macos-global-menu@macos-ui.local/
+	install -m 0644 src/extensions/macos-global-menu@macos-ui.local/stylesheet.css $(EXTDIR)/macos-global-menu@macos-ui.local/
+	install -m 0644 src/extensions/macos-gestures@macos-ui.local/metadata.json $(EXTDIR)/macos-gestures@macos-ui.local/
+	install -m 0644 src/extensions/macos-gestures@macos-ui.local/extension.js $(EXTDIR)/macos-gestures@macos-ui.local/
+	install -m 0644 src/extensions/macos-gestures@macos-ui.local/stylesheet.css $(EXTDIR)/macos-gestures@macos-ui.local/
+	install -m 0644 src/extensions/macos-motion@macos-ui.local/metadata.json $(EXTDIR)/macos-motion@macos-ui.local/
+	install -m 0644 src/extensions/macos-motion@macos-ui.local/extension.js $(EXTDIR)/macos-motion@macos-ui.local/
+	install -m 0644 src/extensions/macos-motion@macos-ui.local/stylesheet.css $(EXTDIR)/macos-motion@macos-ui.local/
+	install -m 0644 src/schemas/org.gnome.shell.extensions.macos-spotlight.gschema.xml $(SCHEMADIR)/
+	install -m 0644 src/schemas/org.gnome.shell.extensions.macos-magic-lamp.gschema.xml $(SCHEMADIR)/
+	install -m 0644 src/schemas/org.gnome.shell.extensions.macos-motion.gschema.xml $(SCHEMADIR)/
+	install -m 0644 src/99-macos-ui-shell.gschema.override $(SCHEMADIR)/
+	# gettext catalogs (FEAT-2026-12-20-005): system language, default English
+	for loc in zh_CN; do \
+	  for uuid in macos-top-bar@macos-ui.local macos-spotlight@macos-ui.local; do \
+	    install -d $(EXTDIR)/$$uuid/locale/$$loc/LC_MESSAGES || exit 1; \
+	    msgfmt --check --output-file=$(EXTDIR)/$$uuid/locale/$$loc/LC_MESSAGES/$$uuid.mo \
+	      src/locale/$$loc/LC_MESSAGES/$$uuid.po || exit 1; \
+	  done; \
+	done

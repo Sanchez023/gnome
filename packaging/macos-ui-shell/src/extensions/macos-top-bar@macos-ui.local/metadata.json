@@ -1,0 +1,9 @@
+{
+  "uuid": "macos-top-bar@macos-ui.local",
+  "name": "macOS-style Top Bar",
+  "description": "Left-focused application name with a real app/window actions menu (new window, window list, minimize, maximize/restore, close, quit), native centered clock and right status area (Ubuntu 26.04 / GNOME 50).",
+  "shell-version": [
+    "50"
+  ],
+  "version": 4
+}

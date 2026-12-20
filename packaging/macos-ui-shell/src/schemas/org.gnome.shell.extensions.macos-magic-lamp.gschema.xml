@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.macos-magic-lamp.MinimizeEffect">
+    <value nick="genie" value="0"/>
+    <value nick="scale" value="1"/>
+    <value nick="suck" value="2"/>
+  </enum>
+  <schema id="org.gnome.shell.extensions.macos-magic-lamp"
+          path="/org/gnome/shell/extensions/macos-magic-lamp/">
+    <key name="minimize-effect"
+         enum="org.gnome.shell.extensions.macos-magic-lamp.MinimizeEffect">
+      <default>'genie'</default>
+      <summary>Window minimize/unminimize animation effect</summary>
+      <description>
+        Select the animation used when minimizing and restoring ordinary
+        windows: "genie" (funnel/magic-lamp, default), "scale" (uniform
+        shrink/fade) or "suck" (vortex swirl into the Dock icon).
+      </description>
+    </key>
+  </schema>
+</schemalist>

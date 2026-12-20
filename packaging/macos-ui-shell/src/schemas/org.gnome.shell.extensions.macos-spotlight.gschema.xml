@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.macos-spotlight"
+          path="/org/gnome/shell/extensions/macos-spotlight/">
+    <key name="toggle-spotlight" type="as">
+      <default>['&lt;Super&gt;slash']</default>
+      <summary>Toggle the Spotlight-style launcher</summary>
+      <description>
+        Key combination that opens or closes the Spotlight-style search overlay.
+        Defaults to Super+slash so GNOME's native Super+Space input-source
+        switching stays untouched (BUG-2026-12-20-002).
+      </description>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,2 @@
+# Approved L2 patches for the macos-ui-patches channel.
+# One <feature-id> per line. Empty (comments only) = empty channel: publish-repo.sh refuses to publish.

@@ -1,0 +1,64 @@
+/* macOS-style top bar (DESIGN.md v1.1 detail metrics; Yaru base colors kept) */
+#panel {
+  height: 28px;
+  font-weight: 500;
+}
+
+#panel .panel-button {
+  /* Yaru's 3px transparent border clipped the fill to a 22px/3px-radius capsule.
+   * 2px transparent border + 8px outer radius yields the 24px/6px visible pill
+   * from the compact-control tier while keeping the 28px panel hit box. */
+  border: 2px solid transparent;
+  border-radius: 8px;
+  -natural-hpadding: 8px;
+  -minimum-hpadding: 4px;
+}
+
+.macos-top-bar-appname {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 8px;
+}
+
+/* Application menu (FEAT-2026-12-20-003): same geometry language as the
+ * global menu popup (DESIGN.md §5 / v1.3): surface R=16 = padding 10 + item
+ * radius 6; item h=28, inline inset 10, item gap 2; separator 1px inset 10
+ * with 6px vertical margin. */
+.macos-top-bar-appmenu .popup-menu-content {
+  border-radius: 16px;
+  padding: 10px;
+  spacing: 2px;
+  box-shadow: 0 12px 32px 0 rgba(0, 0, 0, 0.18);
+}
+
+.macos-top-bar-appmenu .popup-menu-item {
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 6px;
+}
+
+.macos-top-bar-appmenu .popup-separator-menu-item {
+  min-height: 0;
+  padding: 6px 10px;
+  border-radius: 0;
+}
+
+/* Active/selected item: deep accent fill + white text (Ubuntu accent derived) */
+.macos-top-bar-appmenu .popup-menu-item:hover,
+.macos-top-bar-appmenu .popup-menu-item:selected,
+.macos-top-bar-appmenu .popup-menu-item:checked,
+.macos-top-bar-appmenu .popup-menu-item:active {
+  color: #ffffff;
+  background-color: st-mix(#000000, -st-accent-color, 20%);
+}
+
+.macos-top-bar-appmenu .popup-menu-item:hover:hover,
+.macos-top-bar-appmenu .popup-menu-item:selected:hover,
+.macos-top-bar-appmenu .popup-menu-item:active:hover {
+  background-color: st-mix(#000000, -st-accent-color, 26%);
+}
+
+.macos-top-bar-appmenu .popup-menu-item:insensitive {
+  opacity: 0.5;
+  background-color: transparent;
+}

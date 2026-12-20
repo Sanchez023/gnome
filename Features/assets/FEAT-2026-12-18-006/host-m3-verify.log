@@ -1,0 +1,33 @@
+
+== M2: bottom dock defaults (FEAT-2026-12-18-004) ==
+PASS: dock dock-position = 'BOTTOM'
+PASS: dock dock-fixed = false
+PASS: dock autohide = false
+PASS: dock intellihide = true
+PASS: dock intellihide-mode = 'ALL_WINDOWS'
+PASS: dock custom-theme-shrink = true
+PASS: dock icon-size-fixed = true
+PASS: dock running-indicator-style = 'DOTS'
+PASS: dock extend-height = false
+
+INSTALL VERIFY: ALL PASS
+=====
+PASS: package does not ship modes/ubuntu.json
+PASS: /usr/share/gnome-shell/modes/ubuntu.json still owned by gnome-shell-common
+== schema / defaults ==
+PASS: glib-compile-schemas --strict
+PASS: spotlight toggle keybinding default <Super>space (['<Super>space'])
+PASS: default enabled-extensions includes macos-top-bar@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-top-bar@macos-ui.local
+PASS: default enabled-extensions includes macos-spotlight@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-spotlight@macos-ui.local
+== dependency range ==
+PASS: Depends gnome-shell (>= 50~)
+PASS: Depends gnome-shell (<< 51~)
+
+SHELL INSTALL VERIFY: ALL PASS
+=====
+input-source=['<Ctrl>space', 'XF86Keyboard']
+spotlight-key=['<Super>space']
+ii  macos-ui-defaults 0.3.0        all          System-wide macOS-style defaults for Ubuntu 26.04 GNOME 50 (L0 layer)
+ii  macos-ui-shell    0.2.1        all          System-wide macOS-style GNOME Shell extensions (L1 layer)

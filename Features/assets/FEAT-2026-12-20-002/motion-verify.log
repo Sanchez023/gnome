@@ -1,0 +1,103 @@
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.0' (uid=1000 pid=98549 comm="gsettings set org.gnome.shell enabled-extensions [" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.10' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[98657]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98657]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Sources5' requested by ':1.16' (uid=1000 pid=98687 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.17' (uid=1000 pid=98700 comm="/usr/libexec/evolution-source-registry" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.14' (uid=1000 pid=98671 comm="/usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.S" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.19' (uid=1000 pid=98738 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Calendar8' requested by ':1.16' (uid=1000 pid=98687 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.19' (uid=1000 pid=98738 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+goa-daemon-Message: 14:52:11.850: goa-daemon version 3.58.0 starting
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.22' (uid=1000 pid=98723 comm="/usr/libexec/goa-daemon" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.23' (uid=1000 pid=98739 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.Identity'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.evolution.dataserver.AddressBook10' requested by ':1.21' (uid=1000 pid=98753 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.GPhoto2VolumeMonitor' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.AfcVolumeMonitor' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.GoaVolumeMonitor' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.7' (uid=1000 pid=98588 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.28' (uid=1000 pid=98765 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.19' (uid=1000 pid=98738 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/libexec/xdg-desktop-portal:98738): xdg-desktop-portal-WARNING **: 14:52:12.161: Failed to connect to PipeWire: Couldn't connect to PipeWire
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Activating service name='org.freedesktop.secrets' requested by ':1.19' (uid=1000 pid=98738 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+** Message: 14:52:12.164: couldn't access control socket: /home/lyobin/motion-work/motionhome/run/keyring/control: No such file or directory
+discover_other_daemon: 0dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.secrets'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+dbus-daemon[98547]: [session uid=1000 pid=98547 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+== environment ==
+prefs-before={"stEnableAnimations":true,"gsEnableAnimations":true,"reducedMotion":"no-preference","hardwareAccelerated":true,"forceAnimations":false}
+PASS: user settings allow animation before inhibit (stEnableAnimations=True, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=False)
+PASS: force_animations is untouched while macos-motion is disabled (stEnableAnimations=True, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=False)
+== baseline: GNOME inhibited + macos-motion disabled ==
+prefs-inhibited={"stEnableAnimations":false,"gsEnableAnimations":true,"reducedMotion":"no-preference","hardwareAccelerated":true,"forceAnimations":false}
+PASS: inhibit suppresses St.Settings while user setting stays true (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=False)
+PASS: baseline ease() is instant under inhibit (opacity=0, adjustmentValue=None, ageMs=124, hasTransition=False)
+PASS: baseline maximize snaps (no motion samples) (samples=44, maxScaleDev=0.000, maxTrans=0.00, everResizing=True)
+== macos-motion enabled while Shell is still inhibited ==
+prefs-motion={"stEnableAnimations":false,"gsEnableAnimations":true,"reducedMotion":"no-preference","hardwareAccelerated":true,"forceAnimations":true}
+PASS: St.Settings stays inhibited when inhibit was called directly (wrappers cover JS eases) (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=True)
+PASS: motion raises global.force_animations while policy is active (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=True)
+PASS: ease() animates while inhibit is active (opacity=127, adjustmentValue=None, ageMs=125, hasTransition=True)
+PASS: ease() still animates on a second probe (opacity=143, adjustmentValue=None, ageMs=126, hasTransition=True)
+PASS: ease_property() animates while inhibit is active (opacity=143, adjustmentValue=None, ageMs=125, hasTransition=True)
+PASS: St.Adjustment.ease() animates while inhibit is active (opacity=255, adjustmentValue=56.25, ageMs=126, hasTransition=False)
+PASS: maximize animates (native 250ms size-change transition) (samples=44, maxScaleDev=0.453, maxTrans=290.00, everResizing=True)
+PASS: unmaximize animates (native 250ms size-change transition) (samples=44, maxScaleDev=0.829, maxTrans=290.00, everResizing=True)
+== policy: user settings and restore-animations key ==
+PASS: enable-animations=false keeps ease() instant (opacity=0, adjustmentValue=None, ageMs=127, hasTransition=False)
+PASS: enable-animations=false releases force_animations (stEnableAnimations=False, gsEnableAnimations=False, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=False)
+PASS: enable-animations=true restores animation (opacity=127, adjustmentValue=None, ageMs=126, hasTransition=True)
+PASS: enable-animations=true re-acquires force_animations (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=True)
+PASS: reduced-motion=reduce keeps ease() instant (opacity=0, adjustmentValue=None, ageMs=126, hasTransition=False)
+PASS: reduced-motion=reduce releases force_animations (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='reduce', hardwareAccelerated=True, forceAnimations=False)
+PASS: reduced-motion=no-preference restores animation (opacity=128, adjustmentValue=None, ageMs=126, hasTransition=True)
+PASS: restore-animations=false keeps ease() instant (opacity=0, adjustmentValue=None, ageMs=126, hasTransition=False)
+PASS: restore-animations=false releases force_animations (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=False)
+PASS: restore-animations=true restores animation (opacity=127, adjustmentValue=None, ageMs=126, hasTransition=True)
+== restore on disable / re-enable ==
+PASS: disabling macos-motion restores instant baseline (opacity=0, adjustmentValue=None, ageMs=126, hasTransition=False)
+PASS: disabling macos-motion restores force_animations (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=False)
+PASS: re-enabling macos-motion restores animation (opacity=128, adjustmentValue=None, ageMs=126, hasTransition=True)
+PASS: re-enabling macos-motion re-acquires force_animations (stEnableAnimations=False, gsEnableAnimations=True, reducedMotion='no-preference', hardwareAccelerated=True, forceAnimations=True)
+Gdk-Message: 14:52:38.391: Lost connection to Wayland compositor.
+Gdk-Message: 14:52:38.391: Lost connection to Wayland compositor.
+Gdk-Message: 14:52:38.391: Error reading events from display: Broken pipe
+MOTION SUMMARY: 27 passed, 0 failed
+MOTION VERIFY: ALL PASS
+A connection to the bus can't be made
+gnome-shell-calendar-server[98687]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting
+
+(evolution-addressbook-factory:98817): libedbus-private-WARNING **: 14:52:38.749: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+
+(evolution-calendar-factory:98753): libedbus-private-WARNING **: 14:52:38.752: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)

@@ -1,0 +1,109 @@
+/* macOS-style traffic lights for GTK3 CSD window controls
+ * Target: ~/.config/gtk-3.0/gtk.css (GTK_STYLE_PROVIDER_PRIORITY_USER = 800).
+ *
+ * Applies to GtkHeaderBar, Handy.HeaderBar (headerbar.titlebar.windowhandle)
+ * and custom .titlebar:not(headerbar) widgets because it matches the button's
+ * .titlebutton + .close/.minimize/.maximize classes directly.
+ * GTK3-only CSS: no variables, :is/:where/:has, @media, !important,
+ * windowcontrols node or -gtk-icon-size.
+ * Layout/hit area is untouched: button padding, min-size, margin and border
+ * width are not modified; only the background paint and glyph color are set.
+ * Dot = 12px circle centered in the existing 30x30 button box; change the
+ * background-size below to 16px to match libadwaita's rendered 16px dots.
+ */
+
+/* 1. Neutralize Yaru's grey radial-gradient button backgrounds and flat states */
+button.titlebutton:not(.appmenu).close,
+button.titlebutton:not(.appmenu).minimize,
+button.titlebutton:not(.appmenu).maximize {
+  background-image: none;
+  background-color: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  text-shadow: none;
+  -gtk-icon-shadow: none;
+  color: transparent;
+}
+
+/* 2. Rest dots: 12px circle with 1px inner stroke, centered in existing hit box */
+button.titlebutton:not(.appmenu):not(:disabled).close {
+  background-image: radial-gradient(circle closest-side, #ff5f57 0%, #ff5f57 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+  background-size: 12px 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+button.titlebutton:not(.appmenu):not(:disabled).minimize {
+  background-image: radial-gradient(circle closest-side, #febc2e 0%, #febc2e 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+  background-size: 12px 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+button.titlebutton:not(.appmenu):not(:disabled).maximize {
+  background-image: radial-gradient(circle closest-side, #28c840 0%, #28c840 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+  background-size: 12px 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 3. Dot colors on pointer hover (active rules follow hover so :active wins) */
+button.titlebutton:not(.appmenu):not(:disabled).close:hover {
+  background-image: radial-gradient(circle closest-side, #f2524a 0%, #f2524a 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+}
+button.titlebutton:not(.appmenu):not(:disabled).minimize:hover {
+  background-image: radial-gradient(circle closest-side, #f0aa1b 0%, #f0aa1b 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+}
+button.titlebutton:not(.appmenu):not(:disabled).maximize:hover {
+  background-image: radial-gradient(circle closest-side, #22b337 0%, #22b337 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+}
+button.titlebutton:not(.appmenu):not(:disabled).close:active {
+  background-image: radial-gradient(circle closest-side, #d94138 0%, #d94138 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+}
+button.titlebutton:not(.appmenu):not(:disabled).minimize:active {
+  background-image: radial-gradient(circle closest-side, #d49210 0%, #d49210 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+}
+button.titlebutton:not(.appmenu):not(:disabled).maximize:active {
+  background-image: radial-gradient(circle closest-side, #1b9a2e 0%, #1b9a2e 80%, rgba(0, 0, 0, 0.14) 84%, rgba(0, 0, 0, 0.14) 98%, transparent 100%);
+}
+
+/* 4. Native symbolic glyph: hidden at rest, visible on hovered/pressed dot only.
+ * (GTK3 has no container :hover/ancestor prelight, so all-three group glyph
+ * display is not expressible in CSS; the glyph is the native
+ * window-close/minimize/maximize/restore-symbolic icon.) */
+button.titlebutton:not(.appmenu).close image,
+button.titlebutton:not(.appmenu).minimize image,
+button.titlebutton:not(.appmenu).maximize image {
+  color: transparent;
+  -gtk-icon-shadow: none;
+}
+button.titlebutton:not(.appmenu):not(:disabled).close:hover image,
+button.titlebutton:not(.appmenu):not(:disabled).minimize:hover image,
+button.titlebutton:not(.appmenu):not(:disabled).maximize:hover image {
+  color: rgba(0, 0, 0, 0.62);
+}
+button.titlebutton:not(.appmenu):not(:disabled).close:active image,
+button.titlebutton:not(.appmenu):not(:disabled).minimize:active image,
+button.titlebutton:not(.appmenu):not(:disabled).maximize:active image {
+  color: rgba(0, 0, 0, 0.70);
+}
+
+/* 5. Unfocused window: dim the whole dot group to 55%, restore while interacting */
+button.titlebutton:not(.appmenu).close:backdrop,
+button.titlebutton:not(.appmenu).minimize:backdrop,
+button.titlebutton:not(.appmenu).maximize:backdrop {
+  opacity: 0.55;
+}
+button.titlebutton:not(.appmenu).close:backdrop:hover,
+button.titlebutton:not(.appmenu).minimize:backdrop:hover,
+button.titlebutton:not(.appmenu).maximize:backdrop:hover,
+button.titlebutton:not(.appmenu).close:backdrop:active,
+button.titlebutton:not(.appmenu).minimize:backdrop:active,
+button.titlebutton:not(.appmenu).maximize:backdrop:active {
+  opacity: 1;
+}
+
+/* 6. Disabled/unavailable buttons show no dot or glyph */
+button.titlebutton:not(.appmenu).close:disabled image,
+button.titlebutton:not(.appmenu).minimize:disabled image,
+button.titlebutton:not(.appmenu).maximize:disabled image {
+  color: transparent;
+}

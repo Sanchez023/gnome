@@ -1,0 +1,4 @@
+dpkg: ii  macos-ui-defaults 0.1.0        all          System-wide macOS-style defaults for Ubuntu 26.04 GNOME 50 (L0 layer)
+user-unit: enabled / active
+lyobin-ubuntu-layout: 'close,minimize,maximize:'
+lyobin-gtk-css-marker: 1

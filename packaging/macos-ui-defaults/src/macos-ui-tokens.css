@@ -1,0 +1,78 @@
+/* macos-ui tokens — libadwaita traffic-light window controls (FEAT-2026-12-18-001)
+ *
+ * Installed to /usr/share/macos-ui/css/macos-ui-tokens.css and copied (inline) into
+ * each user's ~/.config/gtk-4.0/gtk.css inside the macos-ui managed block.
+ * User CSS loads at GTK_STYLE_PROVIDER_PRIORITY_USER (800), which beats
+ * libadwaita's built-in stylesheet (priority 200) regardless of specificity.
+ *
+ * DESIGN.md v1.1: classic macOS traffic-light hues (close #FF5F57, minimize
+ * #FEBC2E, maximize #28C840), dial colors deepen on hover/active, all three
+ * glyphs (× / − / +) appear when the pointer enters the window controls group,
+ * and the whole group dims to 0.55 on a backdrop (unfocused) window.
+ * Palette is intentionally theme-independent (semantic colors, as in macOS).
+ */
+
+windowcontrols > button > image {
+  border-radius: 100%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.14), 0 0 0 0.5px rgba(0, 0, 0, 0.08);
+  color: transparent; /* glyph hidden at rest */
+  -gtk-icon-shadow: none;
+  padding: 2px;
+  min-width: 12px;
+  min-height: 12px;
+  -gtk-icon-size: 12px;
+}
+
+windowcontrols > button.close > image {
+  background-color: #ff5f57;
+}
+
+windowcontrols > button.minimize > image {
+  background-color: #febc2e;
+}
+
+windowcontrols > button.maximize > image {
+  background-color: #28c840;
+}
+
+/* Show all three glyphs once the pointer is in the window controls group
+ * (falls back to per-button hover if the toolkit doesn't set :hover on the
+ * container). */
+windowcontrols:hover > button > image,
+windowcontrols > button:hover > image,
+windowcontrols > button:active > image {
+  color: rgba(0, 0, 0, 0.55);
+}
+
+windowcontrols > button.close:hover > image {
+  background-color: #f2524a;
+}
+
+windowcontrols > button.minimize:hover > image {
+  background-color: #f0aa1b;
+}
+
+windowcontrols > button.maximize:hover > image {
+  background-color: #22b337;
+}
+
+windowcontrols > button.close:active > image {
+  background-color: #d94138;
+}
+
+windowcontrols > button.minimize:active > image {
+  background-color: #d49210;
+}
+
+windowcontrols > button.maximize:active > image {
+  background-color: #1b9a2e;
+}
+
+/* Backdrop (unfocused) window: dim the group until hovered. */
+windowcontrols > button:backdrop > image {
+  opacity: 0.55;
+}
+windowcontrols:hover > button:backdrop > image,
+windowcontrols > button:backdrop:hover > image {
+  opacity: 1;
+}

@@ -1,0 +1,17 @@
+== live RDP animation-inhibit baseline: ubuntu 26.04 / GNOME Shell 50.1 ==
+date: 2026-12-20T14:51:38+08:00
+host: lyobin-MS-7D76
+gsettings enable-animations: true
+gsettings reduced-motion: 'no-preference'
+session-id: 10
+Id=10
+Remote=yes
+RemoteHost=127.0.0.1
+Service=gdm-password
+Type=wayland
+Active=yes
+Shell Introspect.AnimationsEnabled: (<false>,)
+gnome-shell: 21259 /usr/bin/gnome-shell --mode=ubuntu
+gnome-remote-desktop handover: 21583 /usr/libexec/gnome-remote-desktop-daemon --handover
+mutter remote desktop session objects: /org/gnome/Mutter/RemoteDesktop/Session/u1
+mutter screen cast session objects: /org/gnome/Mutter/ScreenCast/Session/u1

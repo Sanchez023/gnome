@@ -1,0 +1,34 @@
+PASS: fresh apply creates gtk-4.0/gtk.css
+PASS: fresh apply creates gtk-3.0/gtk.css
+PASS: gtk-4.0 has exactly one managed block
+PASS: gtk-3.0 has exactly one managed block
+PASS: GTK4 payload (traffic-light color) present
+PASS: GTK3 payload (titlebutton + traffic-light color) present
+PASS: end markers present in both targets
+PASS: status exits 0 when both targets present
+PASS: status lists gtk-4.0 and gtk-3.0 present
+PASS: second apply is byte-identical for both targets
+PASS: existing content + double apply keeps one block per target
+PASS: user content preserved in both targets
+PASS: user content stays before managed blocks
+PASS: remove strips blocks and keeps user content in both targets
+PASS: status returns non-zero when both absent
+PASS: remove deletes files containing only the managed block
+PASS: remove is a no-op when a target is absent
+PASS: apply gtk-3.0 touches only gtk-3.0
+PASS: status gtk-3.0 present exits 0
+PASS: status partial deployment returns non-zero
+PASS: remove gtk-3.0 leaves other target absent
+PASS: missing GTK3 payload cleans only gtk-3.0 and keeps gtk-4.0
+PASS: apply fails on malformed (unterminated) block
+PASS: malformed file left byte-identical after apply
+PASS: remove fails on malformed block
+PASS: malformed file left byte-identical after remove
+PASS: status reports malformed target
+PASS: stray END rejected
+PASS: duplicate blocks rejected
+PASS: legacy MACOS_UI_CSS_SRC alias still works for GTK4
+PASS: unknown target exits 2
+PASS: bad command exits 2
+
+ALL PASS

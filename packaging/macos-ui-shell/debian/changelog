@@ -1,0 +1,243 @@
+macos-ui-shell (0.13.0) resolute; urgency=medium
+
+  * FEAT-2026-12-20-003 / ADR-0007: app-name menu keyboard, accessibility and
+    lifecycle completion (macos-top-bar metadata version 4):
+    - Keyboard: keep the last focused app/window context while Ctrl+Alt+Tab ->
+      Top Bar moves key focus into the panel/menu (window input focus is
+      unset); update the label on key-focus changes; rebuild an open menu once
+      100 ms after focus changes so a closing window does not leave stale
+      action items; never rebuild the open menu on menu-item focus changes.
+    - Accessibility: explicit accessible_name on every app menu item, the
+      window submenu and the empty-state item (AT-SPI exposes named menu
+      items including "Quit <app>" and "No active window").
+    - Tests: verify-app-menu.sh now runs 45 assertions including the full
+      keyboard flow (Ctrl+Alt+Tab -> Top Bar -> menu navigation/submenu/
+      activation/Esc, focused-item screenshot), window list switch and
+      minimize; new verify-app-menu-states.sh + app-menu-states.py cover
+      AT-SPI names/roles, window-close-while-menu-open, disable/re-enable
+      rollback, dark/high-contrast/2x text-scaling screenshots and geometry
+      (62 PASS / 0 FAIL in an en_US headless session).
+    - Feature FEAT-2026-12-20-003 moved to verified; AC-1..AC-6 all passed.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 16:20:00 +0000
+
+macos-ui-shell (0.12.0) resolute; urgency=medium
+
+  * FEAT-2026-12-20-004 / DESIGN.md v1.8: common display compatibility:
+    - Spotlight placement now reads the monitor work area (excludes panel/
+      Dock struts) instead of raw monitor height: width = min(680, 90% work
+      width), horizontal center on monitor, top = 20% work height snapped to
+      4px, and the card is clamped upward (4px grid, >=12px bottom safety) if
+      it would cross the work area bottom on short logical viewports.
+    - Top bar app-name width cap is responsive: min(240px, max(96px, 16vw))
+      (240px on wide screens, 153px at 960x540, 163px at 1024x768); truncation
+      is scheduled on idle after Pango layout so long names are always capped
+      and never collide with the centered clock/global menu.
+    - Verified with tests/display-compat/verify-display-sizes.sh across 15
+      logical viewports (960x540 through 3840x2160, 16:9/16:10/4:3/21:9).
+
+  * FEAT-2026-12-20-005 / DESIGN.md v1.8: UI strings follow system language:
+    - macos-top-bar and macos-spotlight call Extension.initTranslations() and
+      use gettext for Desktop, app-menu actions (New Window/Windows/Minimize/
+      Maximize/Restore/Close Window/Quit %s/No active window) and Spotlight
+      hint/Suggestions/Searching…/No results/No suggestions; source msgids are
+      English, so en_US and other untranslated locales render English.
+    - add zh_CN .po catalogs compiled with msgfmt into each extension's
+      locale/zh_CN/LC_MESSAGES/<uuid>.mo; no hardcoded Chinese UI strings left
+      in extension sources; metadata versions bumped to 3.
+    - app-name menu test is locale-aware; verified en_US and zh_CN.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 15:45:00 +0000
+
+macos-ui-shell (0.11.0) resolute; urgency=medium
+
+  * FEAT-2026-12-20-003 / ADR-0007: app-name menu with real app/window actions
+    (macos-top-bar, metadata version 2):
+    - Clicking the focused application name in the top bar now opens an
+      application menu built from public Shell/Mutter APIs instead of a
+      non-interactive placeholder: New Window (when can_open_new_window),
+      Windows submenu (>1 task window; active window marked, activates via
+      Main.activateWindow), Minimize, Maximize/Restore, Close Window and
+      Quit <app> (Shell.App.request_quit). Items appear only when the
+      focused app/window advertises the capability; with no focused window
+      the menu shows a disabled "没有活动窗口" entry.
+    - The menu is rebuilt on every open so window list and states are fresh;
+      popup geometry matches the global menu (R16/padding 10/item 28/R6/gap 2)
+      via .macos-top-bar-appmenu; native PopupMenu keyboard/a11y is kept.
+    - No synthetic File/Edit menus; no gnome-shell/mutter patches.
+    - Target-machine headless run of tests/window-controls/verify-app-menu.sh:
+      33 passed / 0 failed (menu items, no synthetic File/Edit, maximize/restore,
+      new window, window list switching, minimize, quit, no-focus state,
+      global-menu regression); keyboard/a11y/theme-scale/uninstall checks
+      pending; feature stays implemented.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 16:00:00 +0000
+
+macos-ui-shell (0.10.0) resolute; urgency=medium
+
+  * FEAT-2026-12-18-008 / DESIGN.md v1.6: Suck minimize/unminimize effect
+    rework and shader performance:
+    - Suck shader: twist concentrated near the Dock icon (falls to zero at
+      the far window corner instead of tilting the whole window), radial
+      stretch with compensated suction (e^2 acceleration), vertical squash
+      plus an extra 0.5x below the icon centre (gated in over e 0..0.15 so
+      progress=0 stays an exact identity) that folds the lower swirl back
+      above the target instead of swinging past the bottom screen edge;
+      tail alpha fade over e 0.82..1; ~1.5px screen-space edge feather with
+      ky compensation; vector rotation removes atan() and unused uniforms
+      (targetR replaces targetW/targetH). Genie keeps an exact identity at
+      progress=0 too.
+    - Shader quad is now a tight bounding box (window union icon target plus
+      Genie's horizontal feather margin; forward-mapped 12x12x49 silhouette
+      bounds +8px for Suck) rather than the whole monitor; Genie/Suck
+      animation ticks are frame-synced through Clutter.Timeline instead of a
+      16ms GLib timeout; set_uniform_value reuses one GObject.Value; Scale
+      restores position and minimize/unminimize share one resting window
+      rect.
+    - Robustness: native _shouldAnimateActor skip conditions are preserved
+      first (skipNextEffect, workspace gesture, overview, settings); active
+      animations are finished before a new completion; kill-window-effects
+      releases custom animations; setup/connect/start/tick/timeline-stop
+      failures forward the original completion; mode lookup is prototype
+      safe. Animation restart re-entrancy is queued.
+    - tests/magic-lamp/verify-effects.sh adds quad bounds, scaleY/position/
+      visible/minimized assertions, Suck mid-flight interruption (with active
+      effect preconditions) and enable-animations=false over all 3 modes;
+      harness WindowState fixes minimized (Meta.Window.minimized) and reports
+      visible/width/height/quadWidth/quadHeight. Target-machine headless
+      verification passed: verify-effects.sh 155/0 (tight quads, position/
+      visible/minimized restore, Suck mid-flight interruption, reduced-motion
+      and animations-off over all 3 modes) and capture-effects.sh re-shot
+      m5-* frames; v1.4 frames archived under v14-history/. Final system
+      package reinstall and remaining AC-2/3/5/6/9 stay pending; feature
+      stays implemented.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 14:40:00 +0000
+
+macos-ui-shell (0.9.0) resolute; urgency=medium
+
+  * FEAT-2026-12-20-002 / ADR-0006 / DESIGN.md v1.7: restore Shell transitions
+    suppressed by remote-desktop / software-rendered sessions:
+    - new extension macos-motion@macos-ui.local raises Shell's public
+      global.force_animations switch (the `gnome-shell --force-animation`
+      lever) while the user's own settings allow motion (enable-animations=true
+      and reduced-motion != 'reduce'), so Main.AnimationsSettings lifts the
+      St.Settings inhibit: St CSS transitions (panel, menus, buttons, switches,
+      Dock hover), wiggle, Introspect, screenShield timing and Dock icon
+      animations return alongside all JS transitions. It also wraps Shell's
+      public Clutter/St easing entry points (set_easing_duration,
+      set_easing_delay, ease_property, ease_property_async,
+      St.Adjustment.ease/easeAsync) and passes animationRequired:true as
+      defence when St.Settings is inhibited directly. This keeps native
+      maximize/unmaximize/tile/fullscreen, map/destroy, workspace switch,
+      overview, menus, Dock intellihide and Spotlight transitions animating
+      under RDP/VNC/llvmpipe inhibit; force_animations and prototypes are
+      restored on disable.
+    - new schema org.gnome.shell.extensions.macos-motion key
+      restore-animations (default true).
+    - macos-spotlight reads user GSettings directly (and honours reduced-motion)
+      instead of St.Settings.enable_animations.
+    - macos-global-menu hover-switch now debounces 80ms and uses the native
+      BoxPointer FULL open/close animation instead of snapping.
+    - enabled-extensions default adds macos-motion@macos-ui.local.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 14:30:00 +0000
+
+macos-ui-shell (0.8.0) resolute; urgency=medium
+
+  * BUG-2026-12-20-002 / FEAT-2026-12-18-006: macos-spotlight default
+    toggle-spotlight changed from <Super>space to <Super>slash so GNOME's
+    native Super+Space input-source switching is no longer overridden;
+    verify-install.sh asserts the new default and that Super+space is free.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.7.0) resolute; urgency=medium
+
+  * macos-magic-lamp@macos-ui.local: add selectable macOS minimize effects
+    (FEAT-2026-12-18-008 scope extension, DESIGN.md v1.4 §2.7/§11.4):
+    - new schema org.gnome.shell.extensions.macos-magic-lamp with key
+      minimize-effect enum: genie (default, existing funnel/tuck), scale
+      (uniform shrink/fade toward icon) and suck (vortex/funnel vertex warp).
+    - per-mode durations: genie 380/300ms, scale 300/220ms, suck 400/320ms;
+      ease-out cubic 16ms tick; reduced-motion/animations-off bypasses all.
+    - fallback icon geometry now targets a 48px Dock-like slot at the bottom
+      center when Meta.Window.get_icon_geometry() is unavailable (headless or
+      Dock disabled); DeformEffect failure falls back to scale.
+    - harness WindowState reports opacity, effectKind and effectClass.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 19 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.6.2) resolute; urgency=medium
+
+  * DESIGN.md v1.3 unified geometry language (corners + item spacing):
+    - Global menu: style the actual .popup-menu-content surface with radius 16
+      = 10px padding + 6px item radius (exact concentric, 10px corner clearance),
+      2px gap between 28px items, separator block 6+1+6px with 10px line inset,
+      and apply the same class/geometry to submenus (previously Yaru's 20px
+      surface leaked through with only a ~4px diagonal corner clearance).
+    - Spotlight: card radius 20 (concentric with 12px padding and 8px row
+      radius); search field outer height 44px (42px content + 1px borders);
+      status block uses 4px top padding; card height is natural BoxLayout
+      height so bottom inset equals the 12px top/left/right inset.
+    - Top bar: 2px transparent border + 8px outer radius gives the 24px/6px
+      visible button pill (previously clipped to 22px/3px by Yaru's 3px
+      border).
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 19 Dec 2026 11:40:00 +0000
+
+
+macos-ui-shell (0.6.0) resolute; urgency=medium
+
+  * DESIGN.md v1.1 detail pass (Ubuntu/Yaru base colors, surfaces and orange
+    accent preserved; only sizes, spacing, radii, states and motion tuned):
+    - Spotlight: 44px / 10px rounded-rect search field (not 999px pill),
+      16px / 12px card with hairline border and soft deep elevation, 38px
+      rows, solid accent-derived selection (#000 mixed 20% into system accent)
+      with white text, 160ms translate/scale/ease-out open + 100ms fade close,
+      "建议" section with usage/favorites suggestions (never alphabetical).
+    - Top bar: 28px height, 13px medium/semibold weights (not bold), app name
+      max 240px, tighter panel-button padding and 6px radius.
+    - Global menu: 13px/500 titles, 10px/6px-radius dropdowns, 28px items,
+      accent-fill active items with white text.
+    - Magic lamp, gestures unchanged.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.4.0) resolute; urgency=medium
+
+  * M4: add macos-gestures@macos-ui.local (FEAT-2026-12-18-009, ADR-0003):
+    capture-phase touchpad handling that keeps native 3-finger swipes, adds
+    4-finger pinch-in to open the app grid and pinch-out to close the
+    overview, and swallows unmapped 4-finger swipes; enabled by default.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.3.0) resolute; urgency=medium
+
+  * M3: add macos-magic-lamp@macos-ui.local (FEAT-2026-12-18-008, ADR-0002)
+    and macos-global-menu@macos-ui.local (FEAT-2026-12-18-007, ADR-0001);
+    enable bar, spotlight, magic lamp, global menu by default for new users.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.2.0) resolute; urgency=medium
+
+  * M3: add macos-spotlight@macos-ui.local (FEAT-2026-12-18-006) with its
+    schema org.gnome.shell.extensions.macos-spotlight.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.1.1) resolute; urgency=medium
+
+  * Fix top bar extension lifecycle: measure/ellipsize after map, disconnect
+    WindowTracker on destroy.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-shell (0.1.0) resolute; urgency=medium
+
+  * Initial package: macos-top-bar@macos-ui.local (FEAT-2026-12-18-005) and
+    default enablement override (FEAT-2026-12-18-010).
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000

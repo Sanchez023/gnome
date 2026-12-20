@@ -1,0 +1,36 @@
+PASS: DESIGN.md defines --space-0-5
+PASS: DESIGN.md defines --space-1-5
+PASS: DESIGN.md defines --space-2-5
+PASS: DESIGN.md defines --radius-none
+PASS: DESIGN.md defines --radius-3xl
+PASS: DESIGN.md defines --radius-full
+PASS: DESIGN.md states concentric nested-radius law
+PASS: DESIGN.md publishes component geometry matrix
+PASS: menu surface radius = 16px (got 16.0)
+PASS: menu surface padding = 10px (got 10.0)
+PASS: menu surface spacing = 2px (got 2.0)
+PASS: menu item radius = 6px (got 6.0)
+PASS: menu item height = 28px (got 28.0)
+PASS: menu concentric: 16.0 = padding 10.0 + item radius 6.0
+PASS: menu separator wrapper: min-height 0, padding 6px 10px
+PASS: menu submenus share macos-global-menu-content class
+PASS: menu corner-to-item inset >= 10px (got 10.0)
+PASS: Spotlight card radius = 20px (got 20.0)
+PASS: Spotlight card padding = 12px (got 12.0)
+PASS: Spotlight card block spacing = 8px (got 8.0)
+PASS: Spotlight entry content height 42px + 1px borders = 44px outer (got 42.0/42.0)
+PASS: Spotlight entry radius = 10px (got 10.0)
+PASS: Spotlight entry horizontal padding = 12px (got 0 12px)
+PASS: Spotlight entry control rule: 10.0 <= (20.0-12.0)+2 and <= 44/4
+PASS: Spotlight row radius = 8px (got 8.0)
+PASS: Spotlight row: 6px 10px padding + 26px content = 38px (got 6px 10px/26.0)
+PASS: Spotlight concentric: card 20.0 = padding 12.0 + row radius 8.0
+PASS: Spotlight result row gap = 2px
+PASS: Spotlight section title padding 4/10/2/10
+PASS: Spotlight status block padding 4px 12px 0 12px
+PASS: Spotlight card uses natural St layout height
+PASS: Spotlight top offset snapped to 4px grid
+PASS: top bar height = 28px (got 28.0)
+PASS: top bar button outer radius 8px / border 2px (got 8.0/2.0)
+PASS: top bar visible pill = 24px high / 6px radius (28-4, 8-2)
+GEOMETRY VERIFY: ALL PASS

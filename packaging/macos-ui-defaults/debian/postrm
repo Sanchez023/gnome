@@ -1,0 +1,17 @@
+#!/bin/sh
+# postrm for macos-ui-defaults: recompile schemas/dconf DBs so Ubuntu defaults
+# are restored after removal or purge.
+set -e
+
+if command -v glib-compile-schemas >/dev/null 2>&1 && [ -d /usr/share/glib-2.0/schemas ]; then
+  if ! glib-compile-schemas /usr/share/glib-2.0/schemas; then
+    echo "macos-ui-defaults: warning: glib-compile-schemas failed after removal" >&2
+  fi
+fi
+if command -v dconf >/dev/null 2>&1; then
+  if ! dconf update; then
+    echo "macos-ui-defaults: warning: dconf update failed after removal" >&2
+  fi
+fi
+
+exit 0

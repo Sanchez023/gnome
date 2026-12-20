@@ -1,0 +1,29 @@
+== version computation & no-epoch policy ==
+PASS: patch-version computes 50.1-0ubuntu1.5+macos1~ubuntu26.04.1
+PASS: no epoch in computed version
+PASS: patch-version rejects epoch base
+== Debian version ordering (no epoch; SRU always wins) ==
+PASS: patched > base (50.1-0ubuntu1.5+macos1~ubuntu26.04.1 > 50.1-0ubuntu1.5)
+PASS: next SRU > patched (50.1-0ubuntu1.6 > 50.1-0ubuntu1.5+macos1~ubuntu26.04.1) — security upload wins
+PASS: later SRU (50.1-0ubuntu2) > patched
+== publish-repo version validation ==
+PASS: publish-repo accepts policy version
+PASS: publish-repo rejects epoch version
+PASS: publish-repo rejects non-series version
+== empty channel refuses to publish ==
+PASS: empty channel refused (exit 11)
+== check-sru detection (dry-run overrides) ==
+PASS: check-sru: no rebuild needed when archive == base
+PASS: check-sru: detects newer SRU with REBUILD_NEEDED and exit 10
+PASS: check-sru --dry-run does not write alert file
+== rebuild dry-run (no network/build) ==
+PASS: rebuild --dry-run computes policy version and plan
+PASS: rebuild --dry-run does not fetch/build
+
+PATCH CHANNEL TESTS: ALL PASS
+===ALERT-NONDRY===
+REBUILD_NEEDED gnome-shell base=50.1-0ubuntu1.5 archive=50.1-0ubuntu1.6
+OK: mutter archive=50.1-0ubuntu2.6 base=50.1-0ubuntu2.6
+rc=10
+[2026-12-18T13:19:46Z] patch build yielded to Ubuntu archive update:
+REBUILD_NEEDED gnome-shell base=50.1-0ubuntu1.5 archive=50.1-0ubuntu1.6

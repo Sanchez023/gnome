@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-gestures@macos-ui.local",
+  "name": "macOS-style Trackpad Gestures",
+  "description": "Distinguishes 3-finger and 4-finger touchpad gestures: keeps native 3-finger overview/workspace swipes and adds 4-finger pinch to open/close the app grid; swallows unmapped 4-finger swipes to avoid double-triggering 3-finger actions.",
+  "shell-version": ["50"],
+  "version": 1
+}

@@ -1,0 +1,67 @@
+macos-ui-defaults (0.6.0) resolute; urgency=medium
+
+  * FEAT-2026-12-20-001: extend managed user CSS to GTK3 CSD titlebar
+    traffic lights:
+    - add /usr/share/macos-ui/css/macos-ui-tokens-gtk3.css payload;
+    - macos-ui-user-css now manages both ~/.config/gtk-4.0/gtk.css and
+      ~/.config/gtk-3.0/gtk.css (per-target apply/remove/status, malformed
+      marker guard, atomic writes, missing-payload per-target cleanup, legacy
+      MACOS_UI_CSS_SRC compatibility);
+    - /etc/skel seeds both gtk-4.0/gtk.css and gtk-3.0/gtk.css;
+    - prerm cleans both files for every human user; user service description
+      updated (existing RemainAfterExit sessions need re-login or unit restart);
+    - verify-user-css.sh / verify-install.sh / verify-uninstall.sh updated.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 14:20:00 +0000
+
+macos-ui-defaults (0.5.0) resolute; urgency=medium
+
+  * BUG-2026-12-20-001 / FEAT-2026-12-18-003: drop <Super>m from the minimize
+    keybinding and keep only the stock <Super>h. GNOME Shell's default
+    toggle-message-tray keybinding also claims <Super>m, so minimize must not
+    double-bind it. verify-install.sh now asserts minimize contains <Super>h
+    and does not contain <Super>m.
+  * BUG-2026-12-20-002 / FEAT-2026-12-18-006: stop overriding switch-input-source
+    and switch-input-source-backward so GNOME's native Super+Space /
+    Shift+Super+Space input-source switching is restored; verify-install.sh
+    asserts the native bindings. Spotlight moves to Super+slash in
+    macos-ui-shell 0.8.0.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Sun, 20 Dec 2026 12:00:00 +0000
+
+macos-ui-defaults (0.4.0) resolute; urgency=medium
+
+  * DESIGN.md v1.1 detail pass: increase Dock icons to 48px
+    (dash-max-icon-size=48) while keeping Ubuntu/Yaru base colors and the
+    default Ubuntu orange accent (no accent-color override).
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-defaults (0.3.0) resolute; urgency=medium
+
+  * M3 prerequisite (FEAT-2026-12-18-006): move input-source switching from
+    Super+Space to Ctrl+Space (and Shift+Ctrl+Space backward) so Super+Space
+    is free for the Spotlight-style launcher; XF86Keyboard bindings kept.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-defaults (0.2.0) resolute; urgency=medium
+
+  * M2 additions:
+    - FEAT-2026-12-18-003: macOS-style system shortcuts (Super+W close,
+      Super+M minimize; stock bindings kept as secondary).
+    - FEAT-2026-12-18-004: bottom floating auto-hiding Ubuntu Dock defaults
+      (dock-position BOTTOM, dock-fixed false, intellihide ALL_WINDOWS,
+      custom-theme-shrink, icon-size-fixed, DOTS indicator, autohide false).
+    - Install optional keyd example at /usr/share/macos-ui/keyd/.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000
+
+macos-ui-defaults (0.1.0) resolute; urgency=medium
+
+  * Initial M1 pilot build: system-wide button-layout default
+    (close,minimize,maximize: on the left) and managed libadwaita
+    traffic-light CSS block for all users.
+  * Implements FEAT-2026-12-18-001 and FEAT-2026-12-18-002.
+
+ -- macOS-style GNOME UI Maintainers <macos-ui@localhost>  Fri, 18 Dec 2026 12:00:00 +0000

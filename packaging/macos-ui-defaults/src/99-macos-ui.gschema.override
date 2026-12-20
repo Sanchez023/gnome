@@ -1,0 +1,43 @@
+# macos-ui-defaults — system-wide GSettings defaults for Ubuntu 26.04 (GNOME 50).
+# Per-desktop groups ([schema:ubuntu]) are selected when XDG_CURRENT_DESKTOP
+# contains "ubuntu" (Ubuntu session sets DesktopNames=ubuntu;GNOME, so the
+# session sees XDG_CURRENT_DESKTOP=ubuntu:GNOME). Explicit per-user dconf
+# values always take precedence over these defaults.
+
+# FEAT-2026-12-18-001: window controls left, order close,minimize,maximize
+[org.gnome.desktop.wm.preferences]
+button-layout='close,minimize,maximize:'
+
+[org.gnome.desktop.wm.preferences:ubuntu]
+button-layout='close,minimize,maximize:'
+
+# FEAT-2026-12-18-003: macOS-style system shortcuts (Super = Cmd).
+# Super+Tab (app switch) and Super+Above_Tab (same-app windows) are already
+# GNOME/Ubuntu defaults; add Super+W (close), keeping the stock bindings as
+# secondary choices. minimize only keeps the stock Super+H: Super+M is already
+# GNOME Shell's toggle-message-tray default and must not be double-bound
+# (BUG-2026-12-20-001). switch-input-source / switch-input-source-backward are
+# NOT overridden: GNOME's native Super+Space / Shift+Super+Space are kept
+# (BUG-2026-12-20-002), and the Spotlight launcher uses Super+slash instead.
+# Physical key mapping is unchanged.
+[org.gnome.desktop.wm.keybindings]
+close=['<Alt>F4', '<Super>w']
+minimize=['<Super>h']
+
+[org.gnome.desktop.wm.keybindings:ubuntu]
+close=['<Alt>F4', '<Super>w']
+minimize=['<Super>h']
+
+# FEAT-2026-12-18-004: bottom floating auto-hiding Ubuntu Dock (Dash to Dock fork).
+# Other Ubuntu dock defaults (click actions, scroll action, etc.) are left intact.
+[org.gnome.shell.extensions.dash-to-dock:ubuntu]
+dock-position='BOTTOM'
+dock-fixed=false
+autohide=false
+intellihide=true
+intellihide-mode='ALL_WINDOWS'
+custom-theme-shrink=true
+icon-size-fixed=true
+running-indicator-style='DOTS'
+extend-height=false
+dash-max-icon-size=48

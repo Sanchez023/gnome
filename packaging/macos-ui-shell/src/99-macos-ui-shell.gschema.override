@@ -1,0 +1,10 @@
+# macos-ui-shell — enable shipped system extensions by default (FEAT-2026-12-18-010).
+# Explicit per-user dconf values for org.gnome.shell enabled-extensions win over
+# these defaults (existing users keep their own list; see verify-install notes).
+# File sorts before 99-macos-ui.gschema.override; keys do not overlap.
+
+[org.gnome.shell]
+enabled-extensions=['macos-top-bar@macos-ui.local', 'macos-spotlight@macos-ui.local', 'macos-magic-lamp@macos-ui.local', 'macos-global-menu@macos-ui.local', 'macos-gestures@macos-ui.local', 'macos-motion@macos-ui.local']
+
+[org.gnome.shell:ubuntu]
+enabled-extensions=['macos-top-bar@macos-ui.local', 'macos-spotlight@macos-ui.local', 'macos-magic-lamp@macos-ui.local', 'macos-global-menu@macos-ui.local', 'macos-gestures@macos-ui.local', 'macos-motion@macos-ui.local']

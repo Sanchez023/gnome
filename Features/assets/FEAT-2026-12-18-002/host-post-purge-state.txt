@@ -1,0 +1,5 @@
+lyobin-gtk.css: drwx------  2 lyobin lyobin 4096 Dec 18 18:35 .
+drwx------ 37 lyobin lyobin 4096 Dec  1 11:23 ..
+ubuntu-layout: ':minimize,maximize,close'
+global-layout: 'appmenu:close'
+user-unit-state: not-found

@@ -1,0 +1,223 @@
+{
+ "passes": [
+  "light rest close dot present (#FF5F57)",
+  "light rest close dot is ~12px (bbox 10x10)",
+  "light rest minimize dot present (#FEBC2E)",
+  "light rest minimize dot is ~12px (bbox 10x10)",
+  "light rest maximize dot present (#28C840)",
+  "light rest maximize dot is ~12px (bbox 10x10)",
+  "left-to-right order close<minimize<maximize (centers [452.5, 492.5, 532.5])",
+  "three dots share one titlebar row",
+  "glyphs hidden at rest (dark pixels {'close': 0, 'minimize': 0, 'maximize': 0})",
+  "hover close dot reaches #F2524A",
+  "hovered dot stays at same position",
+  "hovered close shows a dark glyph (16 dark pixels)",
+  "non-hovered minimize keeps rest color",
+  "non-hovered maximize keeps rest color",
+  "pressed maximize reaches #1B9A2E",
+  "pressed maximize shows glyph (28 dark pixels)",
+  "focused small window has 3 full-color dots (found ['close', 'maximize', 'minimize'])",
+  "backdrop big window has 3 dimmed (55%) dots (found ['backdrop_close', 'backdrop_maximize', 'backdrop_minimize'])",
+  "focus and backdrop dot groups come from different windows",
+  "dark theme shows 3 rest dots (found ['close', 'maximize', 'minimize'])",
+  "dark theme glyphs hidden at rest (dark pixels {'close': 0, 'minimize': 0, 'maximize': 0})"
+ ],
+ "fails": [],
+ "details": {
+  "light_rest": {
+   "close": {
+    "bbox": [
+     448,
+     291,
+     457,
+     300
+    ],
+    "center": [
+     452.5,
+     295.5
+    ],
+    "pixels": 76
+   },
+   "minimize": {
+    "bbox": [
+     488,
+     291,
+     497,
+     300
+    ],
+    "center": [
+     492.5,
+     295.5
+    ],
+    "pixels": 76
+   },
+   "maximize": {
+    "bbox": [
+     528,
+     291,
+     537,
+     300
+    ],
+    "center": [
+     532.5,
+     295.5
+    ],
+    "pixels": 80
+   }
+  },
+  "light_rest_glyph_dark_pixels": {
+   "close": 0,
+   "minimize": 0,
+   "maximize": 0
+  },
+  "hover_close_blob": {
+   "bbox": [
+    448,
+    291,
+    457,
+    300
+   ],
+   "center": [
+    452.5,
+    295.5
+   ],
+   "pixels": 40
+  },
+  "active_max_blob": {
+   "bbox": [
+    528,
+    291,
+    537,
+    300
+   ],
+   "center": [
+    532.5,
+    295.5
+   ],
+   "pixels": 52
+  },
+  "backdrop_focus": {
+   "close": {
+    "bbox": [
+     507,
+     331,
+     516,
+     340
+    ],
+    "center": [
+     511.5,
+     335.5
+    ],
+    "pixels": 76
+   },
+   "minimize": {
+    "bbox": [
+     547,
+     331,
+     556,
+     340
+    ],
+    "center": [
+     551.5,
+     335.5
+    ],
+    "pixels": 76
+   },
+   "maximize": {
+    "bbox": [
+     587,
+     331,
+     596,
+     340
+    ],
+    "center": [
+     591.5,
+     335.5
+    ],
+    "pixels": 76
+   }
+  },
+  "backdrop_dim": {
+   "backdrop_close": {
+    "bbox": [
+     248,
+     151,
+     257,
+     160
+    ],
+    "center": [
+     252.5,
+     155.5
+    ],
+    "pixels": 80
+   },
+   "backdrop_minimize": {
+    "bbox": [
+     288,
+     12,
+     762,
+     444
+    ],
+    "center": [
+     525.0,
+     228.0
+    ],
+    "pixels": 108
+   },
+   "backdrop_maximize": {
+    "bbox": [
+     328,
+     151,
+     337,
+     160
+    ],
+    "center": [
+     332.5,
+     155.5
+    ],
+    "pixels": 80
+   }
+  },
+  "dark_rest": {
+   "close": {
+    "bbox": [
+     448,
+     291,
+     457,
+     300
+    ],
+    "center": [
+     452.5,
+     295.5
+    ],
+    "pixels": 76
+   },
+   "minimize": {
+    "bbox": [
+     488,
+     291,
+     497,
+     300
+    ],
+    "center": [
+     492.5,
+     295.5
+    ],
+    "pixels": 76
+   },
+   "maximize": {
+    "bbox": [
+     528,
+     291,
+     537,
+     300
+    ],
+    "center": [
+     532.5,
+     295.5
+    ],
+    "pixels": 76
+   }
+  }
+ }
+}

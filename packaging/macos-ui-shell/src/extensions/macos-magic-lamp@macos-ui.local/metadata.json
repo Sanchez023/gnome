@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-magic-lamp@macos-ui.local",
+  "name": "macOS-style Minimize Effects (Genie / Scale / Suck)",
+  "description": "Genie (magic lamp), Scale and Suck minimize/unminimize animations for ordinary top-level windows (extension monkeypatch; no Shell package patch). Select via org.gnome.shell.extensions.macos-magic-lamp minimize-effect.",
+  "settings-schema": "org.gnome.shell.extensions.macos-magic-lamp",
+  "shell-version": ["50"],
+  "version": 3
+}

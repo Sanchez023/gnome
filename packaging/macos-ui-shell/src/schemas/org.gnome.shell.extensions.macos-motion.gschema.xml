@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.macos-motion"
+          path="/org/gnome/shell/extensions/macos-motion/">
+    <key name="restore-animations" type="b">
+      <default>true</default>
+      <summary>Restore transitions suppressed by remote/software sessions</summary>
+      <description>
+        GNOME Shell inhibits all of its own transitions when a remote desktop
+        session asks for disable-animations (GNOME Remote Desktop RDP/VNC) or
+        when rendering is not hardware accelerated. When this key is true, the
+        macOS-style shell restores the native transition durations (JS eases,
+        St CSS transitions, maximize/unmaximize, workspace switch, overview,
+        menus, Dock and Spotlight) as long as the user's own settings allow
+        motion (org.gnome.desktop.interface enable-animations=true and
+        org.gnome.desktop.a11y.interface reduced-motion != 'reduce'). It uses
+        Shell's public global.force_animations switch plus animationRequired
+        easing wrappers. Set to false to keep GNOME's baseline behaviour.
+      </description>
+    </key>
+  </schema>
+</schemalist>

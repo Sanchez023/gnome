@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-global-menu@macos-ui.local",
+  "name": "macOS-style Global Menu Bar",
+  "description": "Shows the focused GTK application's exported org.gtk.Menus menubar in the top bar (only real exported menus; no synthetic menus).",
+  "shell-version": ["50"],
+  "version": 2
+}

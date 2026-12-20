@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-spotlight@macos-ui.local",
+  "name": "macOS-style Spotlight Launcher",
+  "description": "Spotlight-style floating search overlay over GNOME Shell search providers (Super+slash).",
+  "settings-schema": "org.gnome.shell.extensions.macos-spotlight",
+  "shell-version": ["50"],
+  "version": 3
+}

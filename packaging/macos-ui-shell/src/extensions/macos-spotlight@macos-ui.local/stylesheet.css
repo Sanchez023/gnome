@@ -1,0 +1,154 @@
+/* macOS-style Spotlight overlay — DESIGN.md v1.1 detail metrics.
+ * Ubuntu/Yaru base is preserved: neutral light/dark surfaces matching Yaru
+ * (#FFFFFF / #2C2C2E) and the system accent (-st-accent-color, default Ubuntu
+ * orange) for focus rings and solid selected fills.
+ * Light values are the base rules; .macos-spotlight-dark overrides them. */
+
+.macos-spotlight-overlay {
+  background-color: rgba(0, 0, 0, 0.20);
+}
+
+/* Card: R=20 = padding 12 + row radius 8 (exact concentric, DESIGN.md v1.3),
+ * soft deep elevation, 1px hairline border. */
+.macos-spotlight-container {
+  border-radius: 20px;
+  padding: 12px;
+  spacing: 8px;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  color: #1d1d1f;
+  box-shadow: 0 24px 64px 0 rgba(0, 0, 0, 0.28);
+}
+
+.macos-spotlight-dark .macos-spotlight-container {
+  background-color: #2c2c2e;
+  border-color: rgba(255, 255, 255, 0.12);
+  color: #f5f5f7;
+  box-shadow: 0 24px 64px 0 rgba(0, 0, 0, 0.50);
+}
+
+/* Search field: detached bordered control, outer height 44px (42px content +
+ * 1px border top/bottom), radius 10px (largest token <= h/4; 2px optical
+ * allowance over the 8px concentric ideal), inline inset 12px. */
+.macos-spotlight-entry {
+  margin: 0;
+  padding: 0 12px;
+  min-height: 42px;
+  height: 42px;
+  border-radius: 10px;
+  font-size: 18px;
+  background-color: #ffffff;
+  color: #1d1d1f;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.macos-spotlight-dark .macos-spotlight-entry {
+  background-color: #3a3a3c;
+  color: #f5f5f7;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.macos-spotlight-entry:focus {
+  border-color: -st-accent-color;
+  box-shadow: 0 0 0 3px st-transparentize(-st-accent-color, 0.72);
+}
+
+.macos-spotlight-dark .macos-spotlight-entry:focus {
+  box-shadow: 0 0 0 3px st-transparentize(-st-accent-color, 0.62);
+}
+
+.macos-spotlight-entry StLabel.hint-text {
+  font-size: 18px;
+  color: #6e6e73;
+}
+
+.macos-spotlight-dark .macos-spotlight-entry StLabel.hint-text {
+  color: #a1a1a6;
+}
+
+.macos-spotlight-section-title {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px 2px 10px;
+  color: rgba(29, 29, 31, 0.62);
+}
+
+.macos-spotlight-dark .macos-spotlight-section-title {
+  color: rgba(245, 245, 247, 0.62);
+}
+
+.macos-spotlight-results {
+  spacing: 2px;
+}
+
+.macos-spotlight-row {
+  padding: 6px 10px;
+  min-height: 26px;
+  border-radius: 8px;
+}
+
+.macos-spotlight-row:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+.macos-spotlight-dark .macos-spotlight-row:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+/* Selected row: solid accent-derived fill + white text (Ubuntu orange deepened).
+ * Kept after both light/dark hover rules and repeated for :hover/dark selectors
+ * with sufficient specificity so .macos-spotlight-dark ...:hover (0,3,0) can
+ * never override the selected fill. */
+.macos-spotlight-row:selected,
+.macos-spotlight-row:selected:hover,
+.macos-spotlight-dark .macos-spotlight-row:selected,
+.macos-spotlight-dark .macos-spotlight-row:selected:hover {
+  background-color: st-mix(#000000, -st-accent-color, 20%);
+}
+
+.macos-spotlight-row:selected .macos-spotlight-row-title,
+.macos-spotlight-row:selected:hover .macos-spotlight-row-title,
+.macos-spotlight-dark .macos-spotlight-row:selected .macos-spotlight-row-title,
+.macos-spotlight-dark .macos-spotlight-row:selected:hover .macos-spotlight-row-title {
+  color: #ffffff;
+}
+
+.macos-spotlight-row:selected .macos-spotlight-row-description,
+.macos-spotlight-row:selected:hover .macos-spotlight-row-description,
+.macos-spotlight-dark .macos-spotlight-row:selected .macos-spotlight-row-description,
+.macos-spotlight-dark .macos-spotlight-row:selected:hover .macos-spotlight-row-description {
+  color: rgba(255, 255, 255, 0.82);
+  opacity: 1;
+}
+
+/* DESIGN: title -> right-hand meta minimum gap is 16px; shared row-content
+ * spacing also gives the 24px icon -> title gap a comfortable 16px. */
+.macos-spotlight-row-content {
+  spacing: 16px;
+}
+
+.macos-spotlight-row-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1d1d1f;
+}
+
+.macos-spotlight-dark .macos-spotlight-row-title {
+  color: #f5f5f7;
+}
+
+.macos-spotlight-row-description {
+  font-size: 12px;
+  opacity: 0.7;
+  color: #6e6e73;
+}
+
+.macos-spotlight-dark .macos-spotlight-row-description {
+  color: #a1a1a6;
+}
+
+.macos-spotlight-status {
+  font-size: 12px;
+  opacity: 0.75;
+  padding: 4px 12px 0 12px;
+}

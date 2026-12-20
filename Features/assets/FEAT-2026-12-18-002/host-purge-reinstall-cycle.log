@@ -1,0 +1,65 @@
+
+== purge ==
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 299284 files and directories currently installed.)
+Removing macos-ui-defaults (0.2.0)…
+Removing macos-ui-shell (0.1.1)…
+Processing triggers for libglib2.0-0t64:i386 (2.88.0-1ubuntu0.1)…
+Processing triggers for libglib2.0-0t64:amd64 (2.88.0-1ubuntu0.1)…
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 299264 files and directories currently installed.)
+Purging configuration files for macos-ui-shell (0.1.1)…
+Purging configuration files for macos-ui-defaults (0.2.0)…
+== post-purge settings (root defaults) ==
+layout-global='appmenu:close'
+layout-ubuntu=':minimize,maximize,close'
+close=['<Alt>F4']
+minimize=['<Super>h']
+enabled-ext=@as []
+dock-pos='LEFT'
+dock-fixed=true
+== uninstall scripts ==
+== removed files ==
+PASS: removed: /usr/share/glib-2.0/schemas/99-macos-ui.gschema.override
+PASS: removed: /usr/share/macos-ui
+PASS: removed: /usr/bin/macos-ui-user-css
+PASS: removed: /usr/lib/systemd/user/macos-ui-user-css.service
+PASS: removed: /etc/systemd/user/default.target.wants/macos-ui-user-css.service
+PASS: removed: /etc/skel/.config/gtk-4.0/gtk.css
+== schema defaults restored ==
+PASS: schema compile clean after removal
+PASS: global button-layout restored to stock default 'appmenu:close'
+PASS: Ubuntu-session button-layout restored to ':minimize,maximize,close'
+== existing users' gtk.css cleaned ==
+PASS: no managed block: /home/lyobin/.config/gtk-4.0/gtk.css
+
+UNINSTALL VERIFY: ALL PASS
+----
+== removed files ==
+PASS: removed: /usr/share/gnome-shell/extensions/macos-top-bar@macos-ui.local
+PASS: removed: /usr/share/glib-2.0/schemas/99-macos-ui-shell.gschema.override
+== schema defaults restored ==
+PASS: schema compile clean after removal
+PASS: enabled-extensions no longer contains macos-top-bar@macos-ui.local (@as [])
+PASS: ubuntu enabled-extensions no longer contains macos-top-bar@macos-ui.local (@as [])
+== upstream files untouched ==
+PASS: modes/ubuntu.json still present
+PASS: modes/ubuntu.json still owned by gnome-shell-common
+
+SHELL UNINSTALL VERIFY: ALL PASS
+== reinstall ==
+Unpacking macos-ui-shell (0.1.1)…
+Setting up macos-ui-shell (0.1.1)…
+Setting up macos-ui-defaults (0.2.0)…
+Processing triggers for libglib2.0-0t64:i386 (2.88.0-1ubuntu0.1)…
+Processing triggers for libglib2.0-0t64:amd64 (2.88.0-1ubuntu0.1)…
+== post-reinstall verify ==
+PASS: dock running-indicator-style = 'DOTS'
+PASS: dock extend-height = false
+
+INSTALL VERIFY: ALL PASS
+PASS: Depends gnome-shell (>= 50~)
+PASS: Depends gnome-shell (<< 51~)
+
+SHELL INSTALL VERIFY: ALL PASS
+== final ==
+ii  macos-ui-defaults 0.2.0        all          System-wide macOS-style defaults for Ubuntu 26.04 GNOME 50 (L0 layer)
+ii  macos-ui-shell    0.1.1        all          System-wide macOS-style GNOME Shell extensions (L1 layer)

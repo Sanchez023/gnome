@@ -1,0 +1,68 @@
+/* macOS-style global menu bar (DESIGN.md v1.3 geometry language; Yaru base kept).
+ * Geometry: menu surface R=16 = padding 10 + item radius 6 (exact concentric;
+ * 10px clearance from outer edge/corner to item fill, up from 6px);
+ * item h=28, inline inset 10, item gap 2; separator 1px line, 10px inset,
+ * 6px vertical margin (13px block) replacing the 2px item gap. */
+
+.macos-global-menu-title {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 0 8px;
+}
+
+/* The extension adds .macos-global-menu-content to the BoxPointer actor;
+ * style the inner St.BoxLayout .popup-menu-content so Yaru's 16.8/20px radius
+ * does not leak through. Also match when the class lands on the content box
+ * itself (submenu / newer Shell actor structures). */
+.macos-global-menu-content .popup-menu-content,
+.popup-menu-content.macos-global-menu-content {
+  border-radius: 16px;
+  padding: 10px;
+  spacing: 2px;
+  box-shadow: 0 12px 32px 0 rgba(0, 0, 0, 0.18);
+}
+
+.macos-global-menu-content .popup-menu-item {
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 6px;
+}
+
+/* Separator wrapper also carries .popup-menu-item; reset its 28px pill
+ * metrics so the 1px line has 8px inset and 6px margin above/below. */
+.macos-global-menu-content .popup-separator-menu-item {
+  min-height: 0;
+  padding: 6px 10px;
+  border-radius: 0;
+}
+
+/* Active/selected menu item: deep accent fill + white text (Ubuntu accent derived) */
+.macos-global-menu-content .popup-menu-item:hover,
+.macos-global-menu-content .popup-menu-item:selected,
+.macos-global-menu-content .popup-menu-item:checked,
+.macos-global-menu-content .popup-menu-item:active {
+  color: #ffffff;
+  background-color: st-mix(#000000, -st-accent-color, 20%);
+}
+
+.macos-global-menu-content .popup-menu-item:hover:hover,
+.macos-global-menu-content .popup-menu-item:selected:hover,
+.macos-global-menu-content .popup-menu-item:active:hover {
+  background-color: st-mix(#000000, -st-accent-color, 26%);
+}
+
+/* Keyboard focus ring for navigable items. */
+.macos-global-menu-content .popup-menu-item:focus {
+  box-shadow: inset 0 0 0 2px st-mix(#ffffff, -st-accent-color, 35%);
+}
+
+/* Disabled items stay visually quiet even when hovered/selected/active; the
+ * later, equal-or-higher specificity rule overrides the white text above. */
+.macos-global-menu-content .popup-menu-item:insensitive,
+.macos-global-menu-content .popup-menu-item:insensitive:hover,
+.macos-global-menu-content .popup-menu-item:insensitive:selected,
+.macos-global-menu-content .popup-menu-item:insensitive:active {
+  opacity: 0.7;
+  background-color: transparent;
+  color: #8a8a8a;
+}

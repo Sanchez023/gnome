@@ -1,0 +1,18 @@
+# macos-ui-defaults — optional keyd example for macOS-like physical key positions.
+# NOT installed as /etc/keyd/default.conf and keyd is NOT enabled by this package.
+# Copy to /etc/keyd/default.conf, enable keyd (`systemctl enable --now keyd`),
+# then verify with `keyd.rvaiya monitor` (Ubuntu binary name) before relying on it.
+#
+# Swaps the physical Alt and Super keys so the key next to the space bar acts
+# as Super (Cmd) and the Windows key acts as Alt (Option). When remapping Meta,
+# the upstream keyd macOS example also recommends disabling GNOME's overlay key:
+#   gsettings set org.gnome.mutter overlay-key ''
+#
+# Keep a TTY open to recover if a mapping misbehaves.
+
+[ids]
+*
+
+[main]
+leftalt = leftmeta
+leftmeta = leftalt

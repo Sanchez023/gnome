@@ -1,0 +1,447 @@
+#!/bin/sh
+# macos-ui-user-css — maintain the package-managed CSS block in the current
+# user's GTK configuration files:
+#   ~/.config/gtk-4.0/gtk.css  (GTK4 / libadwaita traffic lights)
+#   ~/.config/gtk-3.0/gtk.css  (GTK3 CSD headerbar traffic lights)
+# Content outside the block is preserved in place (prefix before the block and
+# suffix after it keep their order). Idempotent: re-running apply yields
+# identical files. A malformed managed block is detected and left untouched
+# instead of swallowing trailing user CSS.
+#
+# If a target path is a symbolic link, the link itself is preserved and the
+# managed block is updated in the resolved target file. Existing target file
+# permissions are preserved; newly created targets use mode 0644.
+#
+# Usage: macos-ui-user-css apply|remove|status [gtk-4.0|gtk-3.0 ...]
+# With no target arguments both targets are processed (gtk-4.0, then gtk-3.0).
+#
+# Environment overrides (used by tests):
+#   MACOS_UI_CSS_SRC_GTK4  GTK4 payload (falls back to legacy MACOS_UI_CSS_SRC)
+#   MACOS_UI_CSS_SRC_GTK3  GTK3 payload
+#   XDG_CONFIG_HOME        config root (default $HOME/.config)
+set -u
+
+SRC_GTK4="${MACOS_UI_CSS_SRC_GTK4:-${MACOS_UI_CSS_SRC:-/usr/share/macos-ui/css/macos-ui-tokens.css}}"
+SRC_GTK3="${MACOS_UI_CSS_SRC_GTK3:-/usr/share/macos-ui/css/macos-ui-tokens-gtk3.css}"
+START='/* >>> macos-ui-managed-block v1:start >>> */'
+END='/* <<< macos-ui-managed-block v1:end <<< */'
+
+CONFIG_HOME="${XDG_CONFIG_HOME:-${HOME:?HOME is not set}/.config}"
+
+# Globals shared by helper functions (POSIX sh has no local variables).
+tmp_out=""
+BLOCK_START=""
+BLOCK_END=""
+nl='
+'
+
+cleanup_tmp() {
+  if [ -n "${tmp_out:-}" ]; then
+    rm -f -- "$tmp_out" 2>/dev/null || true
+    tmp_out=""
+  fi
+}
+
+trap 'cleanup_tmp' 0
+trap 'cleanup_tmp; exit 1' HUP INT TERM
+
+usage() {
+  echo "Usage: $0 apply|remove|status [gtk-4.0|gtk-3.0 ...]" >&2
+  exit 2
+}
+
+target_path() {
+  case "$1" in
+    gtk-4.0) printf '%s/gtk-4.0/gtk.css\n' "$CONFIG_HOME" ;;
+    gtk-3.0) printf '%s/gtk-3.0/gtk.css\n' "$CONFIG_HOME" ;;
+    *) return 1 ;;
+  esac
+}
+
+target_src() {
+  case "$1" in
+    gtk-4.0) printf '%s\n' "$SRC_GTK4" ;;
+    gtk-3.0) printf '%s\n' "$SRC_GTK3" ;;
+    *) return 1 ;;
+  esac
+}
+
+# Resolve a symlink chain (including dangling final targets) to the path of
+# the real file we should read/write. The symlink itself is never replaced.
+resolve_target() {
+  rt_path="$1"
+  if command -v readlink >/dev/null 2>&1; then
+    rt_can=$(readlink -f -- "$rt_path" 2>/dev/null) || rt_can=""
+    if [ -n "$rt_can" ]; then
+      printf '%s\n' "$rt_can"
+      return 0
+    fi
+  fi
+  rt_i=0
+  while [ -L "$rt_path" ]; do
+    rt_i=$((rt_i + 1))
+    [ "$rt_i" -le 40 ] || return 1
+    rt_link=$(readlink -- "$rt_path" 2>/dev/null) || return 1
+    [ -n "$rt_link" ] || return 1
+    case "$rt_link" in
+      /*) rt_path="$rt_link" ;;
+      *) rt_path="$(dirname -- "$rt_path")/$rt_link" ;;
+    esac
+  done
+  printf '%s\n' "$rt_path"
+  return 0
+}
+
+# Print the existing file's mode via stat, falling back to 0644.
+get_file_mode() {
+  gm_mode=""
+  if command -v stat >/dev/null 2>&1; then
+    gm_mode=$(stat -c '%a' -- "$1" 2>/dev/null) || gm_mode=""
+    if [ -z "$gm_mode" ]; then
+      gm_mode=$(stat -f '%Lp' -- "$1" 2>/dev/null) || gm_mode=""
+    fi
+  fi
+  case "$gm_mode" in
+    ''|*[!0-7]*) gm_mode=0644 ;;
+  esac
+  printf '%s\n' "$gm_mode"
+}
+
+# Validate managed-block markers in a readable regular file.
+# Return 0 = no markers, 1 = exactly one ordered START/END pair, 2 = malformed.
+# On return 1, sets BLOCK_START/BLOCK_END to the marker line numbers.
+validate_markers() {
+  vm_file="$1"
+  BLOCK_START=""
+  BLOCK_END=""
+  vm_res=$(awk -v s="$START" -v e="$END" '
+    BEGIN { sa = 0; ea = 0; sx = 0; ex = 0; sl = 0; el = 0 }
+    {
+      if (index($0, s) > 0) sa++
+      if (index($0, e) > 0) ea++
+      if ($0 == s) { sx++; sl = NR }
+      if ($0 == e) { ex++; el = NR }
+    }
+    END {
+      if (sa == 0 && ea == 0) { print "0"; exit }
+      if (sx != sa || ex != ea) { print "2"; exit }
+      if (sx == 1 && ex == 1 && sl < el) { print "1 " sl " " el; exit }
+      print "2"
+    }
+  ' "$vm_file") || return 2
+  vm_status=${vm_res%% *}
+  case "$vm_status" in
+    0) return 0 ;;
+    1)
+      vm_rest=${vm_res#* }
+      BLOCK_START=${vm_rest%% *}
+      BLOCK_END=${vm_rest#* }
+      case "$BLOCK_START" in ''|*[!0-9]*) return 2 ;; esac
+      case "$BLOCK_END" in ''|*[!0-9]*) return 2 ;; esac
+      return 1
+      ;;
+    *) return 2 ;;
+  esac
+}
+
+append_managed_block() {
+  ab_src="$1"
+  ab_out="$2"
+  printf '%s\n' "$START" >> "$ab_out" || return 1
+  cat -- "$ab_src" >> "$ab_out" || return 1
+  printf '\n%s\n' "$END" >> "$ab_out" || return 1
+  return 0
+}
+
+remove_target() {
+  rt_target="$1"
+  rt_file=$(target_path "$rt_target") || return 1
+  if [ -L "$rt_file" ]; then
+    rt_real=$(resolve_target "$rt_file") || {
+      echo "macos-ui-user-css: $rt_target: cannot resolve symlink $rt_file" >&2
+      return 1
+    }
+  else
+    rt_real="$rt_file"
+  fi
+  if [ ! -e "$rt_real" ]; then
+    return 0
+  fi
+  if [ ! -f "$rt_real" ] || [ ! -r "$rt_real" ]; then
+    echo "macos-ui-user-css: $rt_target: cannot read $rt_file" >&2
+    return 1
+  fi
+  validate_markers "$rt_real"
+  rt_v=$?
+  if [ "$rt_v" -eq 2 ]; then
+    echo "macos-ui-user-css: $rt_target: malformed managed block in $rt_file; left untouched" >&2
+    return 1
+  fi
+  if [ "$rt_v" -eq 0 ]; then
+    return 0
+  fi
+
+  rt_dir=$(dirname -- "$rt_real")
+  rt_mode=$(get_file_mode "$rt_real")
+  tmp_out=$(mktemp "$rt_dir/.gtk.css.XXXXXX") || {
+    tmp_out=""
+    echo "macos-ui-user-css: $rt_target: cannot create temporary file in $rt_dir" >&2
+    return 1
+  }
+  if [ "$BLOCK_START" -gt 1 ]; then
+    head -n $((BLOCK_START - 1)) -- "$rt_real" > "$tmp_out" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $rt_target: failed to read $rt_file" >&2
+      return 1
+    }
+  else
+    : > "$tmp_out" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $rt_target: failed to write temporary file in $rt_dir" >&2
+      return 1
+    }
+  fi
+  tail -n +$((BLOCK_END + 1)) -- "$rt_real" >> "$tmp_out" || {
+    cleanup_tmp
+    echo "macos-ui-user-css: $rt_target: failed to read $rt_file" >&2
+    return 1
+  }
+
+  grep -q '[^[:space:]]' "$tmp_out"
+  rt_grep=$?
+  if [ "$rt_grep" -gt 1 ]; then
+    cleanup_tmp
+    echo "macos-ui-user-css: $rt_target: failed to inspect cleaned content" >&2
+    return 1
+  fi
+  if [ "$rt_grep" -eq 0 ]; then
+    chmod "$rt_mode" "$tmp_out" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $rt_target: failed to set permissions on $rt_file" >&2
+      return 1
+    }
+    cmp -s -- "$tmp_out" "$rt_real"
+    rt_cmp=$?
+    if [ "$rt_cmp" -eq 0 ]; then
+      cleanup_tmp
+      return 0
+    fi
+    if [ "$rt_cmp" -ne 1 ]; then
+      cleanup_tmp
+      echo "macos-ui-user-css: $rt_target: cannot compare $rt_file" >&2
+      return 1
+    fi
+    mv -f -- "$tmp_out" "$rt_real" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $rt_target: cannot replace $rt_file" >&2
+      return 1
+    }
+    tmp_out=""
+  else
+    cleanup_tmp
+    rm -f -- "$rt_real" || {
+      echo "macos-ui-user-css: $rt_target: cannot remove $rt_file" >&2
+      return 1
+    }
+  fi
+  return 0
+}
+
+apply_target() {
+  at_target="$1"
+  at_file=$(target_path "$at_target") || return 1
+  at_src=$(target_src "$at_target") || return 1
+
+  # Missing/unreadable/empty payload: clean up only this target (old fallback).
+  if [ ! -f "$at_src" ] || [ ! -r "$at_src" ] || [ ! -s "$at_src" ]; then
+    remove_target "$at_target"
+    return $?
+  fi
+  if grep -qF -- "$START" "$at_src" 2>/dev/null || grep -qF -- "$END" "$at_src" 2>/dev/null; then
+    echo "macos-ui-user-css: $at_target: payload $at_src contains managed-block markers" >&2
+    return 1
+  fi
+
+  if [ -L "$at_file" ]; then
+    at_real=$(resolve_target "$at_file") || {
+      echo "macos-ui-user-css: $at_target: cannot resolve symlink $at_file" >&2
+      return 1
+    }
+  else
+    at_real="$at_file"
+  fi
+
+  at_v=0
+  if [ -e "$at_real" ] || [ -L "$at_real" ]; then
+    if [ ! -f "$at_real" ] || [ ! -r "$at_real" ]; then
+      echo "macos-ui-user-css: $at_target: cannot read $at_file" >&2
+      return 1
+    fi
+    validate_markers "$at_real"
+    at_v=$?
+    if [ "$at_v" -eq 2 ]; then
+      echo "macos-ui-user-css: $at_target: malformed managed block in $at_file; left untouched" >&2
+      return 1
+    fi
+  fi
+
+  at_dir=$(dirname -- "$at_real")
+  at_mode=0644
+  if [ -e "$at_real" ]; then
+    at_mode=$(get_file_mode "$at_real")
+  fi
+  umask 022
+  mkdir -p -- "$at_dir" || {
+    echo "macos-ui-user-css: $at_target: cannot create directory $at_dir" >&2
+    return 1
+  }
+  tmp_out=$(mktemp "$at_dir/.gtk.css.XXXXXX") || {
+    tmp_out=""
+    echo "macos-ui-user-css: $at_target: cannot create temporary file in $at_dir" >&2
+    return 1
+  }
+
+  if [ "$at_v" -eq 1 ]; then
+    if [ "$BLOCK_START" -gt 1 ]; then
+      head -n $((BLOCK_START - 1)) -- "$at_real" > "$tmp_out" || {
+        cleanup_tmp
+        echo "macos-ui-user-css: $at_target: failed to read $at_file" >&2
+        return 1
+      }
+    else
+      : > "$tmp_out" || {
+        cleanup_tmp
+        echo "macos-ui-user-css: $at_target: failed to write temporary file in $at_dir" >&2
+        return 1
+      }
+    fi
+    append_managed_block "$at_src" "$tmp_out" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $at_target: cannot write managed block" >&2
+      return 1
+    }
+    tail -n +$((BLOCK_END + 1)) -- "$at_real" >> "$tmp_out" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $at_target: failed to read $at_file" >&2
+      return 1
+    }
+  else
+    if [ -e "$at_real" ]; then
+      cat -- "$at_real" > "$tmp_out" || {
+        cleanup_tmp
+        echo "macos-ui-user-css: $at_target: failed to read $at_file" >&2
+        return 1
+      }
+      if [ -s "$at_real" ]; then
+        at_last=$( (tail -c 1 -- "$at_real" && printf x) 2>/dev/null ) || {
+          cleanup_tmp
+          echo "macos-ui-user-css: $at_target: failed to read $at_file" >&2
+          return 1
+        }
+        case "$at_last" in
+          *"$nl"x) ;;
+          *) printf '\n' >> "$tmp_out" || {
+               cleanup_tmp
+               echo "macos-ui-user-css: $at_target: failed to write temporary file in $at_dir" >&2
+               return 1
+             } ;;
+        esac
+      fi
+    else
+      : > "$tmp_out" || {
+        cleanup_tmp
+        echo "macos-ui-user-css: $at_target: failed to write temporary file in $at_dir" >&2
+        return 1
+      }
+    fi
+    append_managed_block "$at_src" "$tmp_out" || {
+      cleanup_tmp
+      echo "macos-ui-user-css: $at_target: cannot write managed block" >&2
+      return 1
+    }
+  fi
+
+  chmod "$at_mode" "$tmp_out" || {
+    cleanup_tmp
+    echo "macos-ui-user-css: $at_target: failed to set permissions on $at_file" >&2
+    return 1
+  }
+  if [ -f "$at_real" ]; then
+    cmp -s -- "$tmp_out" "$at_real"
+    at_cmp=$?
+    if [ "$at_cmp" -eq 0 ]; then
+      cleanup_tmp
+      return 0
+    fi
+    if [ "$at_cmp" -ne 1 ]; then
+      cleanup_tmp
+      echo "macos-ui-user-css: $at_target: cannot compare $at_file" >&2
+      return 1
+    fi
+  fi
+  mv -f -- "$tmp_out" "$at_real" || {
+    cleanup_tmp
+    echo "macos-ui-user-css: $at_target: cannot replace $at_file" >&2
+    return 1
+  }
+  tmp_out=""
+  return 0
+}
+
+status_target() {
+  st_target="$1"
+  st_file=$(target_path "$st_target") || return 1
+  if [ -L "$st_file" ]; then
+    st_real=$(resolve_target "$st_file") || {
+      echo "$st_target: unreadable"
+      return 1
+    }
+  else
+    st_real="$st_file"
+  fi
+  if [ ! -e "$st_real" ]; then
+    echo "$st_target: absent"
+    return 1
+  fi
+  if [ ! -f "$st_real" ] || [ ! -r "$st_real" ]; then
+    echo "$st_target: unreadable"
+    return 1
+  fi
+  validate_markers "$st_real"
+  st_v=$?
+  case "$st_v" in
+    1) echo "$st_target: present"; return 0 ;;
+    0) echo "$st_target: absent"; return 1 ;;
+    *) echo "$st_target: malformed"; return 1 ;;
+  esac
+}
+
+cmd="${1:-}"
+[ "$#" -gt 0 ] && shift
+case "$cmd" in
+  apply|remove|status) ;;
+  *) usage ;;
+esac
+
+targets=""
+if [ "$#" -eq 0 ]; then
+  targets="gtk-4.0 gtk-3.0"
+else
+  for t in "$@"; do
+    case "$t" in
+      gtk-4.0|gtk-3.0) ;;
+      *) usage ;;
+    esac
+    targets="$targets $t"
+  done
+fi
+
+rc=0
+for t in $targets; do
+  case "$cmd" in
+    apply) apply_target "$t" || rc=1 ;;
+    remove) remove_target "$t" || rc=1 ;;
+    status) status_target "$t" || rc=1 ;;
+  esac
+done
+exit "$rc"

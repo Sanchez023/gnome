@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-ui-pointer@harness.local",
+  "name": "macos-ui pointer harness (test only)",
+  "description": "Test-only virtual pointer D-Bus helper for headless evidence capture. Not shipped by any package.",
+  "shell-version": ["50"],
+  "version": 1
+}

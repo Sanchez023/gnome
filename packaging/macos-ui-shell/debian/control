@@ -1,0 +1,20 @@
+Source: macos-ui-shell
+Section: gnome
+Priority: optional
+Maintainer: macOS-style GNOME UI Maintainers <macos-ui@localhost>
+Build-Depends: debhelper-compat (= 13), gettext
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: macos-ui-shell
+Architecture: all
+Depends: gnome-shell (>= 50~), gnome-shell (<< 51~), libglib2.0-bin, dconf-cli, ${misc:Depends}
+Description: System-wide macOS-style GNOME Shell extensions (L1 layer)
+ System extensions for Ubuntu 26.04 LTS (GNOME 50.1, Wayland) installed under
+ /usr/share/gnome-shell/extensions and enabled by default through a GSettings
+ override for all users without a custom enabled-extensions list.
+ .
+ Ships macos-top-bar (FEAT-005), macos-spotlight (FEAT-006),
+ macos-global-menu (FEAT-007), macos-magic-lamp (FEAT-008),
+ macos-gestures (FEAT-009), macos-motion (FEAT-2026-12-20-002) and implements
+ the L1 delivery mechanism of FEAT-2026-12-18-010.

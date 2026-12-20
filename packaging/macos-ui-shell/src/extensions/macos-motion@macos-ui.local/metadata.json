@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-motion@macos-ui.local",
+  "name": "macOS-style Motion Continuity (restore Shell transitions in remote/software sessions)",
+  "description": "Keeps GNOME Shell's built-in transitions (window map/destroy/size-change, maximize/unmaximize/tile/fullscreen, workspace switch, overview, menus, Dock intellihide, Spotlight) animating when GNOME suppresses animations for remote-desktop or software-rendered sessions, while still honouring the user's own enable-animations and reduced-motion settings. Uses public Clutter/St easing hooks only; no Shell package patch.",
+  "settings-schema": "org.gnome.shell.extensions.macos-motion",
+  "shell-version": ["50"],
+  "version": 1
+}

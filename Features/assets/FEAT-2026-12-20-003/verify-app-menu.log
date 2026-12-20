@@ -1,0 +1,121 @@
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.0' (uid=1000 pid=214448 comm="gsettings set org.gnome.shell enabled-extensions [" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.6' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[214535]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214535]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Sources5' requested by ':1.12' (uid=1000 pid=214563 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.13' (uid=1000 pid=214576 comm="/usr/libexec/evolution-source-registry" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.10' (uid=1000 pid=214547 comm="/usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.S" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.15' (uid=1000 pid=214608 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Calendar8' requested by ':1.12' (uid=1000 pid=214563 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.15' (uid=1000 pid=214608 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+goa-daemon-Message: 16:15:28.482: goa-daemon version 3.58.0 starting
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.17' (uid=1000 pid=214597 comm="/usr/libexec/goa-daemon" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.19' (uid=1000 pid=214609 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.Identity'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.evolution.dataserver.AddressBook10' requested by ':1.18' (uid=1000 pid=214628 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.GPhoto2VolumeMonitor' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.AfcVolumeMonitor' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.GoaVolumeMonitor' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.3' (uid=1000 pid=214464 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.24' (uid=1000 pid=214635 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.15' (uid=1000 pid=214608 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/libexec/xdg-desktop-portal:214608): xdg-desktop-portal-WARNING **: 16:15:28.800: Failed to connect to PipeWire: Couldn't connect to PipeWire
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Activating service name='org.freedesktop.secrets' requested by ':1.15' (uid=1000 pid=214608 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+** Message: 16:15:28.804: couldn't access control socket: /home/lyobin/macos-ui-work/appmenu-home/run/keyring/control: No such file or directory
+discover_other_daemon: 0dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.secrets'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+dbus-daemon[214445]: [session uid=1000 pid=214445 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+
+(/usr/libexec/xdg-desktop-portal:214608): xdg-desktop-portal-WARNING **: 16:15:33.855: A backend call failed: Inhibiting other than idle not supported
+/home/lyobin/macos-ui-work/out-host/app-menu-open.png
+/home/lyobin/macos-ui-work/out-host/app-menu-keyboard-focus.png
+PASS: focused app reported (Text Editor)
+PASS: top bar app name indicator is present
+menu texts: ['Close Window', 'Maximize', 'Minimize', 'New Window', 'Quit Text Editor']
+PASS: menu shows Quit <app>
+PASS: menu shows Minimize
+PASS: menu shows Maximize/Restore
+PASS: menu shows Close Window
+PASS: no synthetic File/Edit menus for a non-exporting app
+PASS: screenshot of the open app menu captured
+PASS: top bar app name indicator is present
+PASS: Maximize item is clickable
+PASS: clicking Maximize maximizes the window
+PASS: top bar app name indicator is present
+PASS: menu rebuilds on open and shows Restore for maximized window
+PASS: clicking Restore unmaximizes the window
+PASS: top bar app name indicator is present
+PASS: New Window item is clickable
+PASS: top bar app name indicator is present
+PASS: Windows submenu appears once the app has >1 window
+window submenu item centers: [(208, 120), (167, 148), (121, 305)]
+PASS: top bar app name indicator is present
+PASS: clicking a window list entry switches to that window
+PASS: top bar app name indicator is present
+PASS: Minimize item is clickable
+window ids around minimize: 2995924904 2995924905
+PASS: clicking Minimize minimizes the focused window (focus moves to the other window)
+PASS: Ctrl+Alt+Tab -> Top Bar focuses the app name button and keeps the app context
+KBD after Return: {'cls': 'popup-menu-boxpointer popup-menu panel-menu macos-top-bar-appmenu', 'name': '', 'text': None, 'label': None, 'role': 38, 'aname': None} items: ['Close Window', 'Maximize', 'Minimize', 'New Window', 'Quit Text Editor', 'Windows']
+PASS: Return on the focused app name opens the app menu
+PASS: Down focuses the first menu item (New Window)
+PASS: Down moves focus to the Windows submenu item
+PASS: screenshot of the keyboard-focused menu item captured
+PASS: Right opens the Windows submenu and focuses a window entry
+PASS: Left returns from the submenu to the Windows item
+PASS: Up moves focus back to New Window
+PASS: Esc closes the app menu and returns focus to the app name button
+PASS: Esc again returns focus from the top bar to the window
+PASS: Down moves focus to the Maximize/Restore item
+PASS: Enter activates the focused menu item with the real window effect
+PASS: top bar app name indicator is present
+PASS: Quit item is clickable
+PASS: clicking Quit exits the application process
+PASS: no focused window remains after Quit
+PASS: top bar app name indicator is present
+PASS: no focused window shows disabled No active window item
+PASS: GTK3 menu test app focused (menubar-test-app.py)
+PASS: global menu still shows real exported File/Edit/View titles
+PASS: top bar app name indicator is present
+PASS: app menu and global menu titles coexist for an exporting app
+SUMMARY: 45 passed, 0 failed
+verify-app-menu exit=0
+Gdk-Message: 16:16:27.778: Lost connection to Wayland compositor.
+Gdk-Message: 16:16:27.778: Lost connection to Wayland compositor.
+Gdk-Message: 16:16:27.778: Error reading events from display: Broken pipe
+A connection to the bus can't be made
+gnome-shell-calendar-server[214563]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting
+
+(evolution-calendar-factory:214628): libedbus-private-WARNING **: 16:16:27.814: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+
+(evolution-addressbook-factory:214687): libedbus-private-WARNING **: 16:16:27.815: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)

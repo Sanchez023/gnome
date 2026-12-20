@@ -1,0 +1,26 @@
+
+== environment ==
+NAME=Ubuntu VERSION_ID=26.04
+PASS: Ubuntu 26.04
+gnome-shell: GNOME Shell 50.1
+== package files ==
+PASS: exists: /usr/share/gnome-shell/extensions/macos-top-bar@macos-ui.local/metadata.json
+PASS: exists: /usr/share/gnome-shell/extensions/macos-top-bar@macos-ui.local/extension.js
+PASS: exists: /usr/share/gnome-shell/extensions/macos-top-bar@macos-ui.local/stylesheet.css
+PASS: exists: /usr/share/glib-2.0/schemas/99-macos-ui-shell.gschema.override
+== metadata ==
+PASS: metadata uuid matches directory
+PASS: metadata shell-version declares 50
+PASS: extension directory basename equals uuid
+== package ownership / no upstream file takeover ==
+PASS: package does not ship modes/ubuntu.json
+PASS: /usr/share/gnome-shell/modes/ubuntu.json still owned by gnome-shell-common
+== schema / defaults ==
+PASS: glib-compile-schemas --strict
+PASS: default enabled-extensions includes macos-top-bar@macos-ui.local (['macos-top-bar@macos-ui.local'])
+PASS: ubuntu-mode enabled-extensions includes macos-top-bar@macos-ui.local (['macos-top-bar@macos-ui.local'])
+== dependency range ==
+PASS: Depends gnome-shell (>= 50~)
+PASS: Depends gnome-shell (<< 51~)
+
+SHELL INSTALL VERIFY: ALL PASS

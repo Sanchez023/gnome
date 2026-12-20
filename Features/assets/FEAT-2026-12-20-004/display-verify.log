@@ -1,0 +1,593 @@
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.0' (uid=1000 pid=117821 comm="python3 /home/lyobin/macos-ui-work/tests/display-c" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.5' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[117904]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117904]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Sources5' requested by ':1.11' (uid=1000 pid=117929 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.OnlineAccounts' requested by ':1.12' (uid=1000 pid=117942 comm="/usr/libexec/evolution-source-registry" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.evolution.dataserver.Calendar8' requested by ':1.11' (uid=1000 pid=117929 comm="/usr/libexec/gnome-shell-calendar-server" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.CalendarServer'
+goa-daemon-Message: 15:38:44.159: goa-daemon version 3.58.0 starting
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Identity' requested by ':1.14' (uid=1000 pid=117953 comm="/usr/libexec/goa-daemon" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.OnlineAccounts'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Identity'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.evolution.dataserver.AddressBook10' requested by ':1.15' (uid=1000 pid=117978 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.15' (uid=1000 pid=117978 comm="/usr/libexec/evolution-calendar-factory" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.9' (uid=1000 pid=117913 comm="/usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.S" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.GPhoto2VolumeMonitor' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.25' (uid=1000 pid=117976 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.GPhoto2VolumeMonitor'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.AfcVolumeMonitor' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.AfcVolumeMonitor'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gtk.vfs.GoaVolumeMonitor' requested by ':1.2' (uid=1000 pid=117829 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gtk.vfs.GoaVolumeMonitor'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.23' (uid=1000 pid=118055 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/libexec/xdg-desktop-portal:118031): xdg-desktop-portal-WARNING **: 15:38:44.509: Failed to connect to PipeWire: Couldn't connect to PipeWire
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.secrets' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+** Message: 15:38:44.512: couldn't access control socket: /home/lyobin/macos-ui-work/displayhome/runtime/keyring/control: No such file or directory
+discover_other_daemon: 0dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.secrets'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:38:48.728: Lost connection to Wayland compositor.
+Gdk-Message: 15:38:48.728: Lost connection to Wayland compositor.
+Gdk-Message: 15:38:48.728: Error reading events from display: Broken pipe
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.45' (uid=1000 pid=118831 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.45' (uid=1000 pid=118831 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.50' (uid=1000 pid=118915 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.59' (uid=1000 pid=119208 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:38:54.046: Error reading events from display: Broken pipe
+Gdk-Message: 15:38:54.046: Lost connection to Wayland compositor.
+Gdk-Message: 15:38:54.046: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.63' (uid=1000 pid=120235 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.63' (uid=1000 pid=120235 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.68' (uid=1000 pid=120320 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.77' (uid=1000 pid=120614 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:38:59.398: Error reading events from display: Broken pipe
+Gdk-Message: 15:38:59.398: Lost connection to Wayland compositor.
+Gdk-Message: 15:38:59.398: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.81' (uid=1000 pid=121111 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.81' (uid=1000 pid=121111 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.86' (uid=1000 pid=121193 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.95' (uid=1000 pid=121485 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:04.771: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:04.771: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:04.771: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.99' (uid=1000 pid=122032 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.99' (uid=1000 pid=122032 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.104' (uid=1000 pid=122118 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.113' (uid=1000 pid=122406 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:10.150: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:10.150: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:10.150: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.117' (uid=1000 pid=122802 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.117' (uid=1000 pid=122802 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.122' (uid=1000 pid=122907 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.131' (uid=1000 pid=123195 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:15.577: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:15.577: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:15.577: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.135' (uid=1000 pid=123596 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.135' (uid=1000 pid=123596 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.140' (uid=1000 pid=123680 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.149' (uid=1000 pid=123973 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:21.026: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:21.026: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:21.026: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.153' (uid=1000 pid=124460 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.153' (uid=1000 pid=124460 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.158' (uid=1000 pid=124545 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.167' (uid=1000 pid=124835 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:26.484: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:26.484: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:26.484: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.171' (uid=1000 pid=125223 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.171' (uid=1000 pid=125223 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.176' (uid=1000 pid=125306 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.185' (uid=1000 pid=125599 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:32.015: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:32.015: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:32.015: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.189' (uid=1000 pid=126093 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.189' (uid=1000 pid=126093 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.194' (uid=1000 pid=126179 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.203' (uid=1000 pid=126467 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:37.631: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:37.631: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:37.631: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.207' (uid=1000 pid=126947 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.207' (uid=1000 pid=126947 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.212' (uid=1000 pid=127028 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.221' (uid=1000 pid=127323 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:43.307: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:43.307: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:43.307: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.225' (uid=1000 pid=128407 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.225' (uid=1000 pid=128407 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.230' (uid=1000 pid=128494 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.239' (uid=1000 pid=128784 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:49.295: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:49.295: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:49.295: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.243' (uid=1000 pid=129652 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.243' (uid=1000 pid=129652 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.248' (uid=1000 pid=129735 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.257' (uid=1000 pid=130030 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:39:55.383: Lost connection to Wayland compositor.
+Gdk-Message: 15:39:55.383: Error reading events from display: Broken pipe
+Gdk-Message: 15:39:55.383: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.261' (uid=1000 pid=130671 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.261' (uid=1000 pid=130671 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.266' (uid=1000 pid=130756 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.275' (uid=1000 pid=131046 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:40:01.639: Lost connection to Wayland compositor.
+Gdk-Message: 15:40:01.639: Error reading events from display: Broken pipe
+Gdk-Message: 15:40:01.639: Lost connection to Wayland compositor.
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Screencast' requested by ':1.279' (uid=1000 pid=131539 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Shell.Notifications' requested by ':1.279' (uid=1000 pid=131539 comm="gnome-shell --headless --wayland --no-x11 --virtua" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.284' (uid=1000 pid=131709 comm="ibus-daemon --panel disable" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Notifications'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.21' (uid=1000 pid=118031 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.291' (uid=1000 pid=131785 comm="/usr/libexec/xdg-desktop-portal-gnome" label="unconfined")
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+dbus-daemon[117820]: [session uid=1000 pid=117820 pidfd=5] Successfully activated service 'org.gnome.Shell.Screencast'
+Gdk-Message: 15:40:08.627: Lost connection to Wayland compositor.
+Gdk-Message: 15:40:08.627: Error reading events from display: Broken pipe
+Gdk-Message: 15:40:08.627: Lost connection to Wayland compositor.
+== display 960x540 ==
+PASS: 960x540: GNOME Shell Wayland socket ready
+PASS: 960x540: harness D-Bus ready
+PASS: 960x540: monitor logical size 960x540
+PASS: 960x540: work area available 960x512 @(0,28)
+PASS: 960x540: top bar app name label visible
+PASS: 960x540: app name panel button visible x=0 y=0 w=169 h=28
+PASS: 960x540: clock button visible x=413 y=0 w=134 h=28
+PASS: 960x540: global menu titles visible in top bar (3)
+PASS: 960x540: top bar height 28px (app button h=28.0)
+PASS: 960x540: clock centered (clock center=480.0, screen mid=480.0)
+PASS: 960x540: left group (4 items) clears clock (right=338, clock left=413)
+PASS: 960x540: long app name truncated to responsive cap 153px (got 153)
+PASS: 960x540: right status area clears clock (status left=892)
+PASS: 960x540: Spotlight card visible x=140 y=128 w=680 h=384
+PASS: 960x540: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 960x540: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 960x540: Spotlight horizontally centered (x=140, expect 140)
+PASS: 960x540: Spotlight top = 20% workarea clamped/4px (128, expect 128, preferred 128)
+PASS: 960x540: Spotlight card inside work area (top=128, bottom=512, workarea y=28..540)
+PASS: 960x540: Spotlight bottom safety margin >=8px (bottom=512, wa_bottom=540)
+== display 1024x768 ==
+PASS: 1024x768: GNOME Shell Wayland socket ready
+PASS: 1024x768: harness D-Bus ready
+PASS: 1024x768: monitor logical size 1024x768
+PASS: 1024x768: work area available 1024x740 @(0,28)
+PASS: 1024x768: top bar app name label visible
+PASS: 1024x768: app name panel button visible x=0 y=0 w=179 h=28
+PASS: 1024x768: clock button visible x=445 y=0 w=134 h=28
+PASS: 1024x768: global menu titles visible in top bar (3)
+PASS: 1024x768: top bar height 28px (app button h=28.0)
+PASS: 1024x768: clock centered (clock center=512.0, screen mid=512.0)
+PASS: 1024x768: left group (4 items) clears clock (right=348, clock left=445)
+PASS: 1024x768: long app name truncated to responsive cap 163px (got 163)
+PASS: 1024x768: right status area clears clock (status left=956)
+PASS: 1024x768: Spotlight card visible x=172 y=176 w=680 h=384
+PASS: 1024x768: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1024x768: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1024x768: Spotlight horizontally centered (x=172, expect 172)
+PASS: 1024x768: Spotlight top = 20% workarea clamped/4px (176, expect 176, preferred 176)
+PASS: 1024x768: Spotlight card inside work area (top=176, bottom=560, workarea y=28..768)
+PASS: 1024x768: Spotlight bottom safety margin >=8px (bottom=560, wa_bottom=768)
+== display 1280x720 ==
+PASS: 1280x720: GNOME Shell Wayland socket ready
+PASS: 1280x720: harness D-Bus ready
+PASS: 1280x720: monitor logical size 1280x720
+PASS: 1280x720: work area available 1280x692 @(0,28)
+PASS: 1280x720: top bar app name label visible
+PASS: 1280x720: app name panel button visible x=0 y=0 w=220 h=28
+PASS: 1280x720: clock button visible x=573 y=0 w=134 h=28
+PASS: 1280x720: global menu titles visible in top bar (3)
+PASS: 1280x720: top bar height 28px (app button h=28.0)
+PASS: 1280x720: clock centered (clock center=640.0, screen mid=640.0)
+PASS: 1280x720: left group (4 items) clears clock (right=389, clock left=573)
+PASS: 1280x720: long app name truncated to responsive cap 204px (got 204)
+PASS: 1280x720: right status area clears clock (status left=1212)
+PASS: 1280x720: Spotlight card visible x=300 y=164 w=680 h=384
+PASS: 1280x720: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1280x720: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1280x720: Spotlight horizontally centered (x=300, expect 300)
+PASS: 1280x720: Spotlight top = 20% workarea clamped/4px (164, expect 164, preferred 164)
+PASS: 1280x720: Spotlight card inside work area (top=164, bottom=548, workarea y=28..720)
+PASS: 1280x720: Spotlight bottom safety margin >=8px (bottom=548, wa_bottom=720)
+== display 1280x800 ==
+PASS: 1280x800: GNOME Shell Wayland socket ready
+PASS: 1280x800: harness D-Bus ready
+PASS: 1280x800: monitor logical size 1280x800
+PASS: 1280x800: work area available 1280x772 @(0,28)
+PASS: 1280x800: top bar app name label visible
+PASS: 1280x800: app name panel button visible x=0 y=0 w=220 h=28
+PASS: 1280x800: clock button visible x=573 y=0 w=134 h=28
+PASS: 1280x800: global menu titles visible in top bar (3)
+PASS: 1280x800: top bar height 28px (app button h=28.0)
+PASS: 1280x800: clock centered (clock center=640.0, screen mid=640.0)
+PASS: 1280x800: left group (4 items) clears clock (right=389, clock left=573)
+PASS: 1280x800: long app name truncated to responsive cap 204px (got 204)
+PASS: 1280x800: right status area clears clock (status left=1212)
+PASS: 1280x800: Spotlight card visible x=300 y=180 w=680 h=384
+PASS: 1280x800: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1280x800: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1280x800: Spotlight horizontally centered (x=300, expect 300)
+PASS: 1280x800: Spotlight top = 20% workarea clamped/4px (180, expect 180, preferred 180)
+PASS: 1280x800: Spotlight card inside work area (top=180, bottom=564, workarea y=28..800)
+PASS: 1280x800: Spotlight bottom safety margin >=8px (bottom=564, wa_bottom=800)
+== display 1366x768 ==
+PASS: 1366x768: GNOME Shell Wayland socket ready
+PASS: 1366x768: harness D-Bus ready
+PASS: 1366x768: monitor logical size 1366x768
+PASS: 1366x768: work area available 1366x740 @(0,28)
+PASS: 1366x768: top bar app name label visible
+PASS: 1366x768: app name panel button visible x=0 y=0 w=234 h=28
+PASS: 1366x768: clock button visible x=616 y=0 w=134 h=28
+PASS: 1366x768: global menu titles visible in top bar (3)
+PASS: 1366x768: top bar height 28px (app button h=28.0)
+PASS: 1366x768: clock centered (clock center=683.0, screen mid=683.0)
+PASS: 1366x768: left group (4 items) clears clock (right=403, clock left=616)
+PASS: 1366x768: long app name truncated to responsive cap 218px (got 218)
+PASS: 1366x768: right status area clears clock (status left=1298)
+PASS: 1366x768: Spotlight card visible x=343 y=176 w=680 h=384
+PASS: 1366x768: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1366x768: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1366x768: Spotlight horizontally centered (x=343, expect 343)
+PASS: 1366x768: Spotlight top = 20% workarea clamped/4px (176, expect 176, preferred 176)
+PASS: 1366x768: Spotlight card inside work area (top=176, bottom=560, workarea y=28..768)
+PASS: 1366x768: Spotlight bottom safety margin >=8px (bottom=560, wa_bottom=768)
+== display 1440x900 ==
+PASS: 1440x900: GNOME Shell Wayland socket ready
+PASS: 1440x900: harness D-Bus ready
+PASS: 1440x900: monitor logical size 1440x900
+PASS: 1440x900: work area available 1440x872 @(0,28)
+PASS: 1440x900: top bar app name label visible
+PASS: 1440x900: app name panel button visible x=0 y=0 w=246 h=28
+PASS: 1440x900: clock button visible x=653 y=0 w=134 h=28
+PASS: 1440x900: global menu titles visible in top bar (3)
+PASS: 1440x900: top bar height 28px (app button h=28.0)
+PASS: 1440x900: clock centered (clock center=720.0, screen mid=720.0)
+PASS: 1440x900: left group (4 items) clears clock (right=415, clock left=653)
+PASS: 1440x900: long app name truncated to responsive cap 230px (got 230)
+PASS: 1440x900: right status area clears clock (status left=1372)
+PASS: 1440x900: Spotlight card visible x=380 y=200 w=680 h=384
+PASS: 1440x900: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1440x900: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1440x900: Spotlight horizontally centered (x=380, expect 380)
+PASS: 1440x900: Spotlight top = 20% workarea clamped/4px (200, expect 200, preferred 200)
+PASS: 1440x900: Spotlight card inside work area (top=200, bottom=584, workarea y=28..900)
+PASS: 1440x900: Spotlight bottom safety margin >=8px (bottom=584, wa_bottom=900)
+== display 1536x864 ==
+PASS: 1536x864: GNOME Shell Wayland socket ready
+PASS: 1536x864: harness D-Bus ready
+PASS: 1536x864: monitor logical size 1536x864
+PASS: 1536x864: work area available 1536x836 @(0,28)
+PASS: 1536x864: top bar app name label visible
+PASS: 1536x864: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 1536x864: clock button visible x=701 y=0 w=134 h=28
+PASS: 1536x864: global menu titles visible in top bar (3)
+PASS: 1536x864: top bar height 28px (app button h=28.0)
+PASS: 1536x864: clock centered (clock center=768.0, screen mid=768.0)
+PASS: 1536x864: left group (4 items) clears clock (right=425, clock left=701)
+PASS: 1536x864: long app name truncated to responsive cap 240px (got 240)
+PASS: 1536x864: right status area clears clock (status left=1468)
+PASS: 1536x864: Spotlight card visible x=428 y=192 w=680 h=384
+PASS: 1536x864: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1536x864: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1536x864: Spotlight horizontally centered (x=428, expect 428)
+PASS: 1536x864: Spotlight top = 20% workarea clamped/4px (192, expect 192, preferred 192)
+PASS: 1536x864: Spotlight card inside work area (top=192, bottom=576, workarea y=28..864)
+PASS: 1536x864: Spotlight bottom safety margin >=8px (bottom=576, wa_bottom=864)
+== display 1600x900 ==
+PASS: 1600x900: GNOME Shell Wayland socket ready
+PASS: 1600x900: harness D-Bus ready
+PASS: 1600x900: monitor logical size 1600x900
+PASS: 1600x900: work area available 1600x872 @(0,28)
+PASS: 1600x900: top bar app name label visible
+PASS: 1600x900: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 1600x900: clock button visible x=733 y=0 w=134 h=28
+PASS: 1600x900: global menu titles visible in top bar (3)
+PASS: 1600x900: top bar height 28px (app button h=28.0)
+PASS: 1600x900: clock centered (clock center=800.0, screen mid=800.0)
+PASS: 1600x900: left group (4 items) clears clock (right=425, clock left=733)
+PASS: 1600x900: long app name truncated to responsive cap 240px (got 240)
+PASS: 1600x900: right status area clears clock (status left=1532)
+PASS: 1600x900: Spotlight card visible x=460 y=200 w=680 h=384
+PASS: 1600x900: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1600x900: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1600x900: Spotlight horizontally centered (x=460, expect 460)
+PASS: 1600x900: Spotlight top = 20% workarea clamped/4px (200, expect 200, preferred 200)
+PASS: 1600x900: Spotlight card inside work area (top=200, bottom=584, workarea y=28..900)
+PASS: 1600x900: Spotlight bottom safety margin >=8px (bottom=584, wa_bottom=900)
+== display 1707x1067 ==
+PASS: 1707x1067: GNOME Shell Wayland socket ready
+PASS: 1707x1067: harness D-Bus ready
+PASS: 1707x1067: monitor logical size 1707x1067
+PASS: 1707x1067: work area available 1707x1039 @(0,28)
+PASS: 1707x1067: top bar app name label visible
+PASS: 1707x1067: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 1707x1067: clock button visible x=787 y=0 w=134 h=28
+PASS: 1707x1067: global menu titles visible in top bar (3)
+PASS: 1707x1067: top bar height 28px (app button h=28.0)
+PASS: 1707x1067: clock centered (clock center=854.0, screen mid=853.5)
+PASS: 1707x1067: left group (4 items) clears clock (right=425, clock left=787)
+PASS: 1707x1067: long app name truncated to responsive cap 240px (got 240)
+PASS: 1707x1067: right status area clears clock (status left=1639)
+PASS: 1707x1067: Spotlight card visible x=513 y=232 w=680 h=384
+PASS: 1707x1067: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1707x1067: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1707x1067: Spotlight horizontally centered (x=513, expect 513)
+PASS: 1707x1067: Spotlight top = 20% workarea clamped/4px (232, expect 232, preferred 232)
+PASS: 1707x1067: Spotlight card inside work area (top=232, bottom=616, workarea y=28..1067)
+PASS: 1707x1067: Spotlight bottom safety margin >=8px (bottom=616, wa_bottom=1067)
+== display 1920x1080 ==
+PASS: 1920x1080: GNOME Shell Wayland socket ready
+PASS: 1920x1080: harness D-Bus ready
+PASS: 1920x1080: monitor logical size 1920x1080
+PASS: 1920x1080: work area available 1920x1052 @(0,28)
+PASS: 1920x1080: top bar app name label visible
+PASS: 1920x1080: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 1920x1080: clock button visible x=893 y=0 w=134 h=28
+PASS: 1920x1080: global menu titles visible in top bar (3)
+PASS: 1920x1080: top bar height 28px (app button h=28.0)
+PASS: 1920x1080: clock centered (clock center=960.0, screen mid=960.0)
+PASS: 1920x1080: left group (4 items) clears clock (right=425, clock left=893)
+PASS: 1920x1080: long app name truncated to responsive cap 240px (got 240)
+PASS: 1920x1080: right status area clears clock (status left=1852)
+PASS: 1920x1080: Spotlight card visible x=620 y=236 w=680 h=384
+PASS: 1920x1080: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1920x1080: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1920x1080: Spotlight horizontally centered (x=620, expect 620)
+PASS: 1920x1080: Spotlight top = 20% workarea clamped/4px (236, expect 236, preferred 236)
+PASS: 1920x1080: Spotlight card inside work area (top=236, bottom=620, workarea y=28..1080)
+PASS: 1920x1080: Spotlight bottom safety margin >=8px (bottom=620, wa_bottom=1080)
+== display 1920x1200 ==
+PASS: 1920x1200: GNOME Shell Wayland socket ready
+PASS: 1920x1200: harness D-Bus ready
+PASS: 1920x1200: monitor logical size 1920x1200
+PASS: 1920x1200: work area available 1920x1172 @(0,28)
+PASS: 1920x1200: top bar app name label visible
+PASS: 1920x1200: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 1920x1200: clock button visible x=893 y=0 w=134 h=28
+PASS: 1920x1200: global menu titles visible in top bar (3)
+PASS: 1920x1200: top bar height 28px (app button h=28.0)
+PASS: 1920x1200: clock centered (clock center=960.0, screen mid=960.0)
+PASS: 1920x1200: left group (4 items) clears clock (right=425, clock left=893)
+PASS: 1920x1200: long app name truncated to responsive cap 240px (got 240)
+PASS: 1920x1200: right status area clears clock (status left=1852)
+PASS: 1920x1200: Spotlight card visible x=620 y=260 w=680 h=384
+PASS: 1920x1200: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 1920x1200: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 1920x1200: Spotlight horizontally centered (x=620, expect 620)
+PASS: 1920x1200: Spotlight top = 20% workarea clamped/4px (260, expect 260, preferred 260)
+PASS: 1920x1200: Spotlight card inside work area (top=260, bottom=644, workarea y=28..1200)
+PASS: 1920x1200: Spotlight bottom safety margin >=8px (bottom=644, wa_bottom=1200)
+== display 2560x1440 ==
+PASS: 2560x1440: GNOME Shell Wayland socket ready
+PASS: 2560x1440: harness D-Bus ready
+PASS: 2560x1440: monitor logical size 2560x1440
+PASS: 2560x1440: work area available 2560x1412 @(0,28)
+PASS: 2560x1440: top bar app name label visible
+PASS: 2560x1440: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 2560x1440: clock button visible x=1213 y=0 w=134 h=28
+PASS: 2560x1440: global menu titles visible in top bar (3)
+PASS: 2560x1440: top bar height 28px (app button h=28.0)
+PASS: 2560x1440: clock centered (clock center=1280.0, screen mid=1280.0)
+PASS: 2560x1440: left group (4 items) clears clock (right=425, clock left=1213)
+PASS: 2560x1440: long app name truncated to responsive cap 240px (got 240)
+PASS: 2560x1440: right status area clears clock (status left=2492)
+PASS: 2560x1440: Spotlight card visible x=940 y=308 w=680 h=384
+PASS: 2560x1440: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 2560x1440: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 2560x1440: Spotlight horizontally centered (x=940, expect 940)
+PASS: 2560x1440: Spotlight top = 20% workarea clamped/4px (308, expect 308, preferred 308)
+PASS: 2560x1440: Spotlight card inside work area (top=308, bottom=692, workarea y=28..1440)
+PASS: 2560x1440: Spotlight bottom safety margin >=8px (bottom=692, wa_bottom=1440)
+== display 2560x1600 ==
+PASS: 2560x1600: GNOME Shell Wayland socket ready
+PASS: 2560x1600: harness D-Bus ready
+PASS: 2560x1600: monitor logical size 2560x1600
+PASS: 2560x1600: work area available 2560x1572 @(0,28)
+PASS: 2560x1600: top bar app name label visible
+PASS: 2560x1600: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 2560x1600: clock button visible x=1213 y=0 w=134 h=28
+PASS: 2560x1600: global menu titles visible in top bar (3)
+PASS: 2560x1600: top bar height 28px (app button h=28.0)
+PASS: 2560x1600: clock centered (clock center=1280.0, screen mid=1280.0)
+PASS: 2560x1600: left group (4 items) clears clock (right=425, clock left=1213)
+PASS: 2560x1600: long app name truncated to responsive cap 240px (got 240)
+PASS: 2560x1600: right status area clears clock (status left=2492)
+PASS: 2560x1600: Spotlight card visible x=940 y=340 w=680 h=384
+PASS: 2560x1600: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 2560x1600: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 2560x1600: Spotlight horizontally centered (x=940, expect 940)
+PASS: 2560x1600: Spotlight top = 20% workarea clamped/4px (340, expect 340, preferred 340)
+PASS: 2560x1600: Spotlight card inside work area (top=340, bottom=724, workarea y=28..1600)
+PASS: 2560x1600: Spotlight bottom safety margin >=8px (bottom=724, wa_bottom=1600)
+== display 3440x1440 ==
+PASS: 3440x1440: GNOME Shell Wayland socket ready
+PASS: 3440x1440: harness D-Bus ready
+PASS: 3440x1440: monitor logical size 3440x1440
+PASS: 3440x1440: work area available 3440x1412 @(0,28)
+PASS: 3440x1440: top bar app name label visible
+PASS: 3440x1440: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 3440x1440: clock button visible x=1653 y=0 w=134 h=28
+PASS: 3440x1440: global menu titles visible in top bar (3)
+PASS: 3440x1440: top bar height 28px (app button h=28.0)
+PASS: 3440x1440: clock centered (clock center=1720.0, screen mid=1720.0)
+PASS: 3440x1440: left group (4 items) clears clock (right=425, clock left=1653)
+PASS: 3440x1440: long app name truncated to responsive cap 240px (got 240)
+PASS: 3440x1440: right status area clears clock (status left=3372)
+PASS: 3440x1440: Spotlight card visible x=1380 y=308 w=680 h=384
+PASS: 3440x1440: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 3440x1440: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 3440x1440: Spotlight horizontally centered (x=1380, expect 1380)
+PASS: 3440x1440: Spotlight top = 20% workarea clamped/4px (308, expect 308, preferred 308)
+PASS: 3440x1440: Spotlight card inside work area (top=308, bottom=692, workarea y=28..1440)
+PASS: 3440x1440: Spotlight bottom safety margin >=8px (bottom=692, wa_bottom=1440)
+== display 3840x2160 ==
+PASS: 3840x2160: GNOME Shell Wayland socket ready
+PASS: 3840x2160: harness D-Bus ready
+PASS: 3840x2160: monitor logical size 3840x2160
+PASS: 3840x2160: work area available 3840x2132 @(0,28)
+PASS: 3840x2160: top bar app name label visible
+PASS: 3840x2160: app name panel button visible x=0 y=0 w=256 h=28
+PASS: 3840x2160: clock button visible x=1853 y=0 w=134 h=28
+PASS: 3840x2160: global menu titles visible in top bar (3)
+PASS: 3840x2160: top bar height 28px (app button h=28.0)
+PASS: 3840x2160: clock centered (clock center=1920.0, screen mid=1920.0)
+PASS: 3840x2160: left group (4 items) clears clock (right=425, clock left=1853)
+PASS: 3840x2160: long app name truncated to responsive cap 240px (got 240)
+PASS: 3840x2160: right status area clears clock (status left=3772)
+PASS: 3840x2160: Spotlight card visible x=1580 y=452 w=680 h=384
+PASS: 3840x2160: Spotlight shows 7 suggestion rows for max-height case (7)
+PASS: 3840x2160: Spotlight width = min(680, 90% workarea)=680 (got 680)
+PASS: 3840x2160: Spotlight horizontally centered (x=1580, expect 1580)
+PASS: 3840x2160: Spotlight top = 20% workarea clamped/4px (452, expect 452, preferred 452)
+PASS: 3840x2160: Spotlight card inside work area (top=452, bottom=836, workarea y=28..2160)
+PASS: 3840x2160: Spotlight bottom safety margin >=8px (bottom=836, wa_bottom=2160)
+DISPLAY COMPAT SUMMARY: 300 passed, 0 failed
+DISPLAY COMPAT VERIFY: ALL PASS
+A connection to the bus can't be made
+gnome-shell-calendar-server[117929]: Lost (or failed to acquire) the name org.gnome.Shell.CalendarServer - exiting
+
+(evolution-calendar-factory:117978): libedbus-private-WARNING **: 15:40:09.109: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)
+
+(evolution-addressbook-factory:118020): libedbus-private-WARNING **: 15:40:09.109: Error setting property 'ConnectionStatus' on interface org.gnome.evolution.dataserver.Source: The connection is closed (g-io-error-quark, 18)

@@ -1,0 +1,55 @@
+== environment ==
+NAME=Ubuntu VERSION_ID=26.04
+PASS: Ubuntu 26.04
+gnome-shell: GNOME Shell 50.1
+== package files ==
+PASS: exists: macos-top-bar@macos-ui.local/metadata.json
+PASS: exists: macos-top-bar@macos-ui.local/extension.js
+PASS: exists: macos-top-bar@macos-ui.local/stylesheet.css
+PASS: exists: macos-spotlight@macos-ui.local/metadata.json
+PASS: exists: macos-spotlight@macos-ui.local/extension.js
+PASS: exists: macos-spotlight@macos-ui.local/stylesheet.css
+PASS: exists: macos-magic-lamp@macos-ui.local/metadata.json
+PASS: exists: macos-magic-lamp@macos-ui.local/extension.js
+PASS: exists: macos-magic-lamp@macos-ui.local/stylesheet.css
+PASS: exists: macos-global-menu@macos-ui.local/metadata.json
+PASS: exists: macos-global-menu@macos-ui.local/extension.js
+PASS: exists: macos-global-menu@macos-ui.local/stylesheet.css
+PASS: exists: macos-gestures@macos-ui.local/metadata.json
+PASS: exists: macos-gestures@macos-ui.local/extension.js
+PASS: exists: macos-gestures@macos-ui.local/stylesheet.css
+PASS: exists: /usr/share/glib-2.0/schemas/99-macos-ui-shell.gschema.override
+PASS: exists: /usr/share/glib-2.0/schemas/org.gnome.shell.extensions.macos-spotlight.gschema.xml
+== metadata ==
+PASS: metadata uuid matches directory (macos-top-bar@macos-ui.local)
+PASS: metadata shell-version declares 50 (macos-top-bar@macos-ui.local)
+PASS: metadata uuid matches directory (macos-spotlight@macos-ui.local)
+PASS: metadata shell-version declares 50 (macos-spotlight@macos-ui.local)
+PASS: metadata uuid matches directory (macos-magic-lamp@macos-ui.local)
+PASS: metadata shell-version declares 50 (macos-magic-lamp@macos-ui.local)
+PASS: metadata uuid matches directory (macos-global-menu@macos-ui.local)
+PASS: metadata shell-version declares 50 (macos-global-menu@macos-ui.local)
+PASS: metadata uuid matches directory (macos-gestures@macos-ui.local)
+PASS: metadata shell-version declares 50 (macos-gestures@macos-ui.local)
+PASS: spotlight metadata declares settings-schema
+== package ownership / no upstream file takeover ==
+PASS: package does not ship modes/ubuntu.json
+PASS: /usr/share/gnome-shell/modes/ubuntu.json still owned by gnome-shell-common
+== schema / defaults ==
+PASS: glib-compile-schemas --strict
+PASS: spotlight toggle keybinding default <Super>space (['<Super>space'])
+PASS: default enabled-extensions includes macos-top-bar@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-top-bar@macos-ui.local
+PASS: default enabled-extensions includes macos-spotlight@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-spotlight@macos-ui.local
+PASS: default enabled-extensions includes macos-magic-lamp@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-magic-lamp@macos-ui.local
+PASS: default enabled-extensions includes macos-global-menu@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-global-menu@macos-ui.local
+PASS: default enabled-extensions includes macos-gestures@macos-ui.local
+PASS: ubuntu-mode enabled-extensions includes macos-gestures@macos-ui.local
+== dependency range ==
+PASS: Depends gnome-shell (>= 50~)
+PASS: Depends gnome-shell (<< 51~)
+
+SHELL INSTALL VERIFY: ALL PASS

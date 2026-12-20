@@ -1,0 +1,21 @@
+Source: macos-ui-defaults
+Section: gnome
+Priority: optional
+Maintainer: macOS-style GNOME UI Maintainers <macos-ui@localhost>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: macos-ui-defaults
+Architecture: all
+Depends: dconf-cli, libglib2.0-bin, gsettings-desktop-schemas, gnome-shell-common, gnome-shell-extension-ubuntu-dock, ${misc:Depends}
+Description: System-wide macOS-style defaults for Ubuntu 26.04 GNOME 50 (L0 layer)
+ Data-only configuration package that sets system-wide GSettings defaults
+ (left-aligned window controls) and installs user-level CSS blocks for
+ libadwaita/GTK4 and GTK3 CSD titlebar traffic-light controls for every
+ user on Ubuntu 26.04 LTS (GNOME 50, Wayland).
+ .
+ It does not patch or replace any GNOME/GTK/libadwaita binaries. Explicit
+ per-user dconf values always take precedence over the shipped defaults.
+ .
+ This package implements FEAT-2026-12-18-001 and FEAT-2026-12-18-002.
